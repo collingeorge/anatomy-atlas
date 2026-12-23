@@ -1,41 +1,68 @@
+// Headless render test for the viewer. Serves the CDN modules from a local copy of the
+// three@0.170.0 npm package so the test runs offline, loads the page, exercises region,
+// system, cut, explode and selection controls, screenshots each state and fails on any
+// console error or page error.
+//
+//   python3 -m http.server 8765 --directory viewer &
+//   THREE_DIR=vendor/three node tools/render-test.js
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
-const V = process.env.THREE_DIR || 'vendor/three/';  // extracted npm package three@0.170.0, served in place of the CDN
-(async () => {
-  const b = await chromium.launch(); const ctx = await b.newContext({ viewport: { width: 1400, height: 900 }, deviceScaleFactor: 1 });
-  const p = await ctx.newPage(); const errs = [];
-  p.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') errs.push(m.type() + ': ' + m.text().slice(0, 200)); });
-  p.on('pageerror', e => errs.push('pageerror: ' + e.message));
-  await p.route('https://cdn.jsdelivr.net/**', r => {
-    const u = new URL(r.request().url()); const rel = u.pathname.replace(/^\/npm\/three@0\.170\.0\//, '');
-    const f = path.join(V, rel);
-    if (fs.existsSync(f)) r.fulfill({ status: 200, contentType: 'application/javascript', body: fs.readFileSync(f) }); else r.fulfill({ status: 404, body: 'nf ' + f });
+const V = process.env.THREE_DIR || 'vendor/three/';  // extracted npm package three@0.170.0
+const BASE = process.env.VIEWER_URL || 'http://localhost:8765/index.html';
+const OUT = process.env.SHOT_DIR || 'test-output';
+fs.mkdirSync(OUT, { recursive: true });
+
+function routeCdn(page) {
+  return page.route('https://cdn.jsdelivr.net/**', r => {
+    const u = new URL(r.request().url()); const f = path.join(V, u.pathname.replace(/^\/npm\/three@0\.170\.0\//, ''));
+    if (fs.existsSync(f)) r.fulfill({ status: 200, contentType: 'application/javascript', body: fs.readFileSync(f) });
+    else r.fulfill({ status: 404, body: 'not found: ' + f });
   });
-  await p.goto('http://localhost:8765/index.html');
-  await p.waitForFunction(() => /structures/.test(document.getElementById('status').textContent), null, { timeout: 90000 });
-  await p.waitForTimeout(1500);
-  await p.screenshot({ path: 'shot-front.png' });
-  // click the heart: project its approximate screen position via a click near centre
+}
+const settled = (p) => p.waitForFunction(() => /structures/.test(document.getElementById('status').textContent), null, { timeout: 120000 });
+
+(async () => {
+  const b = await chromium.launch(); const errs = [];
+  const ctx = await b.newContext({ viewport: { width: 1400, height: 900 }, deviceScaleFactor: 1 });
+  const p = await ctx.newPage();
+  p.on('console', m => { if (m.type() === 'error') errs.push('console: ' + m.text().slice(0, 300)); });
+  p.on('pageerror', e => errs.push('pageerror: ' + e.message));
+  await routeCdn(p);
+  await p.goto(BASE); await settled(p); await p.waitForTimeout(2500);
+  const status = async () => (await p.textContent('#status')).trim();
+  console.log('whole body:', await status());
+  await p.screenshot({ path: `${OUT}/01-body.png` });
+
+  await p.click('.chip[data-region="thorax"]'); await p.waitForTimeout(2500);
+  console.log('thorax:', await status());
+  await p.screenshot({ path: `${OUT}/02-thorax.png` });
+
+  await p.check('#focusOnly'); await p.click('.seg__btn[data-axis="z"]'); await p.check('#flip'); await p.fill('#cut', '45'); await p.dispatchEvent('#cut', 'input'); await p.waitForTimeout(800);
+  await p.screenshot({ path: `${OUT}/03-thorax-cut.png` });
+
+  await p.click('.seg__btn[data-axis="none"]'); await p.click('.chip[data-region="abdomen"]'); await p.waitForTimeout(2500);
+  await p.fill('#explode', '60'); await p.dispatchEvent('#explode', 'input'); await p.click('#side'); await p.waitForTimeout(1200);
+  await p.screenshot({ path: `${OUT}/04-abdomen-explode.png` });
+
+  await p.click('#reset'); await p.waitForTimeout(2000);
+  await p.click('.chip[data-region="head"]'); await p.waitForTimeout(2500);
   await p.mouse.click(700, 440); await p.waitForTimeout(600);
-  await p.screenshot({ path: 'shot-select.png' });
-  console.log('selected:', await p.textContent('#infoName'), '|', await p.textContent('#infoFacts'));
-  // coronal cut from the front
-  await p.click('.seg__btn[data-axis="z"]'); await p.check('#flip'); await p.fill('#cut', '45'); await p.dispatchEvent('#cut', 'input'); await p.waitForTimeout(600);
-  await p.screenshot({ path: 'shot-cut.png' });
-  // explode
-  await p.click('.seg__btn[data-axis="none"]'); await p.fill('#explode', '70'); await p.dispatchEvent('#explode', 'input'); await p.click('#side'); await p.waitForTimeout(1200);
-  await p.screenshot({ path: 'shot-explode.png' });
-  // isolate lungs: uncheck others
-  await p.click('#reset'); await p.waitForTimeout(1000);
-  for (const s of ['skeletal','digestive','muscular','lymphatic']) await p.uncheck('#sys-' + s);
-  await p.fill('#op-cardiovascular', '35'); await p.dispatchEvent('#op-cardiovascular', 'input'); await p.waitForTimeout(600);
-  await p.screenshot({ path: 'shot-lungs.png' });
-  console.log('errors:', JSON.stringify(errs.slice(0, 8)));
-  // phone
+  console.log('head click selected:', (await p.textContent('#infoName')).trim(), '|', (await p.textContent('#infoFacts')).replace(/\s+/g, ' ').trim());
+  await p.screenshot({ path: `${OUT}/05-head-select.png` });
+
+  await p.click('#reset'); await p.waitForTimeout(1500);
+  for (const s of ['skeletal']) await p.uncheck('#sys-' + s);
+  await p.waitForTimeout(800); await p.screenshot({ path: `${OUT}/06-viscera.png` });
+  console.log('viscera only:', await status());
+
+  await p.selectOption('#detail', 'lo'); await p.waitForTimeout(2000); console.log('low detail:', await status());
+
   const m = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true });
-  const q = await m.newPage(); await q.route('https://cdn.jsdelivr.net/**', r => { const u = new URL(r.request().url()); const f = path.join(V, u.pathname.replace(/^\/npm\/three@0\.170\.0\//, '')); r.fulfill({ status: 200, contentType: 'application/javascript', body: fs.readFileSync(f) }); });
-  await q.goto('http://localhost:8765/index.html'); await q.waitForFunction(() => /structures/.test(document.getElementById('status').textContent), null, { timeout: 90000 }); await q.waitForTimeout(800);
-  await q.screenshot({ path: 'shot-phone.png', fullPage: false });
-  console.log('phone scrollWidth', await q.evaluate(() => document.documentElement.scrollWidth));
+  const q = await m.newPage(); q.on('pageerror', e => errs.push('phone pageerror: ' + e.message)); await routeCdn(q);
+  await q.goto(BASE); await settled(q); await q.waitForTimeout(2500);
+  console.log('phone:', (await q.textContent('#status')).trim(), '| scrollWidth', await q.evaluate(() => document.documentElement.scrollWidth));
+  await q.screenshot({ path: `${OUT}/07-phone.png` });
   await b.close();
+  console.log('errors:', errs.length ? JSON.stringify(errs, null, 1) : 'none');
+  process.exit(errs.length ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });

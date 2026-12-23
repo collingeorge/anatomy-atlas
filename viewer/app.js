@@ -1,23 +1,25 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 
-// ---------- palette (per system, with vessel overrides) ----------
+// ---------- palette ----------
 const SYSTEM_COLOR = {
-  skeletal: 0xe6dcc3, cardiovascular: 0xb0413e, respiratory: 0xd99a94,
-  digestive: 0xa5634d, muscular: 0x9c4f48, lymphatic: 0x7a3f5e,
+  skeletal: 0xe6dcc3, cardiovascular: 0xb0413e, respiratory: 0xd99a94, alimentary: 0xa5634d,
+  urinary: 0xc9a046, genital: 0xb07a9a, endocrine: 0xd4a24c, lymphoid: 0x7a3f5e,
+  nervous: 0xe3c25a, sense: 0x6b8fb5, muscular: 0x9c4f48, integumentary: 0xe0b8a0,
 };
 const PART_COLOR = {
-  FMA7274: 0xa33a3a,                       // wall of heart
-  FMA4720: 0x3f5f9e, FMA10951: 0x3f5f9e,   // SVC, IVC
-  FMA66643: 0x4a6cae, FMA4706: 0x4a6cae, FMA4707: 0x4a6cae, // pulmonary vein, coronary sinus, great cardiac vein
-  FMA7394: 0xd8c6ad, FMA7409: 0xd8c6ad,    // trachea, bronchus
-  FMA7197: 0x7d3a2b,                       // liver
-  FMA7148: 0xd9a48c, FMA7131: 0xc7907e,    // stomach, esophagus
-  FMA7196: 0x6d2d48,                       // spleen
-  FMA71194: 0xd8b9c2, FMA71195: 0xd8b9c2,  // thymus
+  FMA7274: 0xa33a3a, FMA7394: 0xd8c6ad, FMA7409: 0xd8c6ad, FMA7197: 0x7d3a2b,
+  FMA7148: 0xd9a48c, FMA7131: 0xc7907e, FMA7196: 0x6d2d48, FMA71194: 0xd8b9c2, FMA71195: 0xd8b9c2,
 };
-const SYSTEMS = ['skeletal', 'cardiovascular', 'respiratory', 'digestive', 'muscular', 'lymphatic'];
+const VEIN = /\b(vein|veins|vena|venous|sinus)\b/i, ARTERY = /\b(artery|arteries|aorta|arterial|trunk)\b/i;
+function colorFor(id, name, system) {
+  if (PART_COLOR[id]) return PART_COLOR[id];
+  if (system === 'cardiovascular') { if (VEIN.test(name)) return 0x3f5f9e; if (ARTERY.test(name)) return 0xb83b3b; }
+  return SYSTEM_COLOR[system] ?? 0x999999;
+}
+const REGION_LABEL = { head: 'Head', neck: 'Neck', thorax: 'Thorax', abdomen: 'Abdomen', pelvis: 'Pelvis', 'upper-limb': 'Upper limb', 'lower-limb': 'Lower limb' };
 
 // ---------- renderer / scene ----------
 const canvas = document.getElementById('view');
@@ -25,106 +27,162 @@ const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true 
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 renderer.localClippingEnabled = true;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
-
 const scene = new THREE.Scene();
-const camera = new THREE.PerspectiveCamera(38, 1, 1, 1000);
+const camera = new THREE.PerspectiveCamera(38, 1, 1, 2000);
 const controls = new OrbitControls(camera, canvas);
-controls.enableDamping = true; controls.dampingFactor = 0.08;
-controls.minDistance = 8; controls.maxDistance = 260;
-
+controls.enableDamping = true; controls.dampingFactor = 0.08; controls.minDistance = 5; controls.maxDistance = 600;
 scene.add(new THREE.HemisphereLight(0xffffff, 0xb9c2c8, 1.1));
 const key = new THREE.DirectionalLight(0xffffff, 1.6); key.position.set(40, 60, 90); scene.add(key);
 const fill = new THREE.DirectionalLight(0xdbe6f0, 0.6); fill.position.set(-60, 20, -40); scene.add(fill);
-
 const root = new THREE.Group(); scene.add(root);
-const cutPlane = new THREE.Plane(new THREE.Vector3(1, 0, 0), 0);
-const parts = new Map();   // id -> { mesh, system, base: Vector3, dir: Vector3, info }
-const systemGroups = {};   // system -> { visible, opacity }
-let manifest = { parts: [] };
-let bbox = new THREE.Box3();
-let center = new THREE.Vector3();
-let selected = null;
-let isolated = false;
+const loader = new GLTFLoader(); loader.setMeshoptDecoder(MeshoptDecoder);
 
+// ---------- state ----------
+let manifest = null;
+const parts = new Map();      // id -> { info, meshes: {hi, lo}, wrap, dir, bbox }
+const loaded = new Set();     // "region|system|lod"
+const loading = new Map();    // same key -> Promise
+const systemState = {};       // system -> { visible, opacity }
+let focusRegion = 'all';
+let focusOnly = false;
+let detailMode = 'auto';
+let selected = null, isolated = false;
+let bodyBox = new THREE.Box3(), bodyCenter = new THREE.Vector3();
 const status = (t) => { document.getElementById('status').textContent = t; };
+const prefersLow = () => innerWidth < 900;  // phones and narrow windows get the low-detail set
+const activeLod = (region) => detailMode === 'lo' ? 'lo' : detailMode === 'hi' ? 'hi'
+  : prefersLow() ? 'lo' : (focusRegion === 'all' || focusRegion === region) ? 'hi' : 'lo';
 
 // ---------- loading ----------
-async function load() {
+function fileKey(f) { return `${f.region}|${f.system}|${f.lod}`; }
+function ensure(region, system, lod) {
+  const f = manifest.files.find(x => x.region === region && x.system === system && x.lod === lod);
+  if (!f) return Promise.resolve();
+  const k = fileKey(f);
+  if (loaded.has(k)) return Promise.resolve();
+  if (loading.has(k)) return loading.get(k);
+  const p = new Promise((res, rej) => loader.load(`models/${f.path}`, (g) => {
+    const found = []; g.scene.traverse(o => { if (o.isMesh) found.push({ o, id: o.name || o.parent?.name }); });
+    found.forEach(({ o, id }) => {
+      const part = parts.get(id); if (!part) return;
+      o.geometry.computeVertexNormals();
+      o.material = new THREE.MeshStandardMaterial({ color: colorFor(id, part.info.name, system), roughness: 0.62, metalness: 0, side: THREE.DoubleSide, transparent: true, opacity: 1, clippingPlanes: [] });
+      o.userData = { id, system, info: part.info, lod };
+      part.meshes[lod] = o; part.wrap.add(o);
+      if (!part.bbox) part.bbox = new THREE.Box3().setFromObject(o);
+    });
+    loaded.add(k); loading.delete(k); applyVisibility(); updateStatus(); res();
+  }, undefined, (e) => { loading.delete(k); rej(e); }));
+  loading.set(k, p); return p;
+}
+async function loadForView() {
+  const regions = Object.keys(manifest.regions);
+  const lods = new Set(regions.map(r => activeLod(r)));
+  // low detail everywhere first so the body appears quickly, then the detail the view wants
+  if (lods.has('hi')) await Promise.all(regions.flatMap(r => manifest.systems.map(s => ensure(r, s, 'lo'))));
+  await Promise.all(regions.flatMap(r => manifest.systems.filter(s => systemState[s].visible).map(s => ensure(r, s, activeLod(r)))));
+  applyVisibility();
+}
+async function init() {
   manifest = await (await fetch('models/manifest.json')).json();
-  const byId = Object.fromEntries(manifest.parts.map(p => [p.id, p]));
-  const loader = new GLTFLoader();
-  let done = 0;
-  await Promise.all(SYSTEMS.map(sys => new Promise((res, rej) => {
-    loader.load(`models/${sys}.glb`, (g) => {
-      const found = [];
-      g.scene.traverse(o => { if (o.isMesh) found.push({ o, id: o.name || o.parent?.name }); });
-      found.forEach(({ o, id }) => {
-        const info = byId[id] || { id, name: id, system: sys, extentCm: [0, 0, 0] };
-        o.geometry.computeVertexNormals();
-        o.material = new THREE.MeshStandardMaterial({
-          color: PART_COLOR[id] ?? SYSTEM_COLOR[sys], roughness: 0.62, metalness: 0.0,
-          side: THREE.DoubleSide, transparent: true, opacity: 1, clippingPlanes: [],
-        });
-        o.userData = { id, system: sys, info };
-        o.matrixAutoUpdate = true;
-        const wrap = new THREE.Group(); wrap.add(o); root.add(wrap);
-        parts.set(id, { mesh: o, wrap, system: sys, info, base: new THREE.Vector3(), dir: new THREE.Vector3(), bbox: new THREE.Box3().setFromObject(o) });
-      });
-      done++; status(`Loaded ${done} of ${SYSTEMS.length} systems`); res();
-    }, undefined, rej);
-  })));
-  bbox = new THREE.Box3();
-  parts.forEach(p => bbox.union(p.bbox));
-  bbox.getCenter(center);
+  manifest.systems.forEach(s => systemState[s] = { visible: true, opacity: 1 });
+  manifest.parts.forEach(p => {
+    const wrap = new THREE.Group(); root.add(wrap);
+    parts.set(p.id, { info: p, meshes: {}, wrap, dir: new THREE.Vector3(), bbox: null });
+  });
+  const R = Object.values(manifest.regions);
+  bodyBox = new THREE.Box3(new THREE.Vector3(...R.reduce((a, r) => a.map((v, i) => Math.min(v, r.bbox[0][i])), [1e9, 1e9, 1e9])),
+                           new THREE.Vector3(...R.reduce((a, r) => a.map((v, i) => Math.max(v, r.bbox[1][i])), [-1e9, -1e9, -1e9])));
+  bodyBox.getCenter(bodyCenter);
   parts.forEach(p => {
-    const c = p.bbox.getCenter(new THREE.Vector3());
-    p.dir.copy(c).sub(center); p.dir.y *= 0.35; // peel outward more than up/down
+    const c = new THREE.Vector3(...p.info.center); p.dir.copy(c).sub(bodyCenter); p.dir.y *= 0.35;
     const d = p.dir.length(); p.dir.normalize().multiplyScalar(6 + d * 0.25);
   });
-  SYSTEMS.forEach(s => systemGroups[s] = { visible: true, opacity: 1 });
-  buildSystemsUI(); buildPartList();
-  status(`${parts.size} structures · ${manifest.parts.reduce((a, p) => a + p.faces, 0).toLocaleString()} triangles`);
-  viewFront(true);
+  buildRegionChips(); buildSystemsUI(); buildPartList();
+  const h = location.hash.replace('#', '');
+  setRegion(manifest.regions[h] ? h : 'all', true);
+  await loadForView();
+}
+function updateStatus() {
+  let tris = 0, n = 0;
+  parts.forEach(p => { const m = p.meshes[activeLod(p.info.region)] || p.meshes.lo || p.meshes.hi; if (m && m.visible) { tris += m.geometry.index ? m.geometry.index.count / 3 : m.geometry.attributes.position.count / 3; n++; } });
+  status(`${n} of ${parts.size} structures · ${Math.round(tris).toLocaleString()} triangles · ${manifest.subjectHeightCm} cm subject`);
 }
 
-// ---------- UI: systems ----------
+// ---------- visibility ----------
+function applyVisibility() {
+  parts.forEach(p => {
+    const want = activeLod(p.info.region);
+    const show = p.meshes[want] || p.meshes[want === 'hi' ? 'lo' : 'hi'];
+    const sys = systemState[p.info.system];
+    const inRegion = focusRegion === 'all' || !focusOnly || p.info.region === focusRegion;
+    const vis = isolated ? (selected && p.meshes.hi === selected || p.meshes.lo === selected) : (sys.visible && inRegion);
+    for (const m of Object.values(p.meshes)) {
+      m.visible = vis && m === show;
+      m.material.opacity = sys.opacity; m.material.depthWrite = sys.opacity > 0.55;
+      if (selected && (m === selected)) { /* keep highlight on whichever lod is shown */ }
+    }
+    if (selected && (p.meshes.hi === selected || p.meshes.lo === selected) && show !== selected) { selected.material.emissive.setHex(0); selected = show; show.material.emissive.setHex(0x6a4f1a); }
+  });
+  updateStatus();
+}
+
+// ---------- regions ----------
+function buildRegionChips() {
+  const nav = document.getElementById('regions');
+  const mk = (id, label) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.dataset.region = id; b.textContent = label; b.addEventListener('click', () => { setRegion(id); flyToRegion(id); loadForView(); }); return b; };
+  nav.append(mk('all', 'Whole body'), ...Object.keys(manifest.regions).map(r => mk(r, REGION_LABEL[r] || r)));
+}
+function setRegion(id, silent) {
+  focusRegion = id;
+  document.querySelectorAll('.chip').forEach(c => c.classList.toggle('is-on', c.dataset.region === id));
+  if (!silent) history.replaceState(null, '', id === 'all' ? location.pathname : '#' + id);
+  applyVisibility();
+}
+function regionBox(id) {
+  if (id === 'all') return bodyBox.clone();
+  const r = manifest.regions[id]; return new THREE.Box3(new THREE.Vector3(...r.bbox[0]), new THREE.Vector3(...r.bbox[1]));
+}
+function frameDistance(box) { const s = box.getSize(new THREE.Vector3()); const h = Math.max(s.y, s.x / camera.aspect, s.z) * 1.15; return h / 2 / Math.tan(camera.fov * Math.PI / 360) + s.z / 2; }
+function flyToRegion(id, instant) {
+  const box = regionBox(id); const c = box.getCenter(new THREE.Vector3()); const d = frameDistance(box);
+  const pos = new THREE.Vector3(c.x, c.y + d * 0.05, c.z + d);
+  if (instant) { camera.position.copy(pos); controls.target.copy(c); controls.update(); } else moveCamera(pos, c);
+}
+document.getElementById('focusOnly').addEventListener('change', e => { focusOnly = e.target.checked; applyVisibility(); });
+document.getElementById('detail').addEventListener('change', e => { detailMode = e.target.value; loadForView(); });
+addEventListener('hashchange', () => { const h = location.hash.replace('#', ''); if (manifest && (h === '' || manifest.regions[h])) { setRegion(h || 'all', true); flyToRegion(h || 'all'); loadForView(); } });
+
+// ---------- systems UI ----------
 function buildSystemsUI() {
   const ul = document.getElementById('systems');
-  SYSTEMS.forEach(sys => {
-    const n = [...parts.values()].filter(p => p.system === sys).length;
+  manifest.systems.forEach(sys => {
+    const n = manifest.parts.filter(p => p.system === sys).length;
     const li = document.createElement('li');
     const sw = document.createElement('span'); sw.className = 'swatch'; sw.style.background = '#' + SYSTEM_COLOR[sys].toString(16).padStart(6, '0');
     const lab = document.createElement('label');
     const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = true; cb.id = 'sys-' + sys;
-    cb.addEventListener('change', () => { systemGroups[sys].visible = cb.checked; applyVisibility(); });
+    cb.addEventListener('change', () => { systemState[sys].visible = cb.checked; applyVisibility(); if (cb.checked) loadForView(); });
     lab.append(cb, document.createTextNode(`${sys} (${n})`));
     const op = document.createElement('input'); op.type = 'range'; op.min = 0; op.max = 100; op.value = 100; op.id = 'op-' + sys; op.title = 'Opacity';
-    op.addEventListener('input', () => { systemGroups[sys].opacity = op.value / 100; applyVisibility(); });
+    op.addEventListener('input', () => { systemState[sys].opacity = op.value / 100; applyVisibility(); });
     li.append(sw, lab, op); ul.append(li);
   });
 }
-function applyVisibility() {
-  parts.forEach(p => {
-    const g = systemGroups[p.system];
-    const vis = isolated ? (selected && p.mesh === selected) : g.visible;
-    p.mesh.visible = vis;
-    p.mesh.material.opacity = g.opacity;
-    p.mesh.material.depthWrite = g.opacity > 0.55;
-  });
-}
 
-// ---------- UI: part list ----------
+// ---------- part list ----------
 function buildPartList() {
   const ul = document.getElementById('partList');
   const items = [...parts.values()].sort((a, b) => a.info.name.localeCompare(b.info.name));
   document.getElementById('count').textContent = items.length;
   const render = (q = '') => {
-    ul.replaceChildren(...items.filter(p => p.info.name.toLowerCase().includes(q)).map(p => {
+    ul.replaceChildren(...items.filter(p => p.info.name.toLowerCase().includes(q)).slice(0, 400).map(p => {
       const li = document.createElement('li'); li.dataset.id = p.info.id;
-      const dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = '#' + (PART_COLOR[p.info.id] ?? SYSTEM_COLOR[p.system]).toString(16).padStart(6, '0');
-      li.append(dot, document.createTextNode(p.info.name));
-      if (selected === p.mesh) li.classList.add('is-sel');
-      li.addEventListener('click', () => select(p.mesh));
+      const dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = '#' + colorFor(p.info.id, p.info.name, p.info.system).toString(16).padStart(6, '0');
+      const tag = document.createElement('small'); tag.textContent = REGION_LABEL[p.info.region] || p.info.region;
+      li.append(dot, document.createTextNode(p.info.name + ' '), tag);
+      if (selected && selected.userData.id === p.info.id) li.classList.add('is-sel');
+      li.addEventListener('click', async () => { await ensure(p.info.region, p.info.system, activeLod(p.info.region)); const m = p.meshes[activeLod(p.info.region)] || p.meshes.lo || p.meshes.hi; if (m) { select(m); flyTo(m); } });
       return li;
     }));
   };
@@ -133,43 +191,32 @@ function buildPartList() {
 }
 
 // ---------- selection, hover, labels ----------
-const ray = new THREE.Raycaster();
-const ndc = new THREE.Vector2();
-const labelsEl = document.getElementById('labels');
-const hoverEl = document.getElementById('hover');
-let labelEl = null;
-let downAt = null;
-
+const ray = new THREE.Raycaster(); const ndc = new THREE.Vector2();
+const labelsEl = document.getElementById('labels'), hoverEl = document.getElementById('hover');
+let labelEl = null, downAt = null;
+function visibleMeshes() { const out = []; parts.forEach(p => { for (const m of Object.values(p.meshes)) if (m.visible && m.material.opacity > 0.05) out.push(m); }); return out; }
 function pick(ev) {
   const r = canvas.getBoundingClientRect();
   ndc.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1);
   ray.setFromCamera(ndc, camera);
-  const vis = [...parts.values()].filter(p => p.mesh.visible && p.mesh.material.opacity > 0.05).map(p => p.mesh);
-  const hits = ray.intersectObjects(vis, false);
-  // honour the cut plane: skip points on the removed side
-  for (const h of hits) {
+  for (const h of ray.intersectObjects(visibleMeshes(), false)) {
     if (!h.object.material.clippingPlanes.length || cutPlane.distanceToPoint(h.point) >= 0) return h.object;
   }
   return null;
 }
 canvas.addEventListener('pointerdown', e => { downAt = [e.clientX, e.clientY]; });
-canvas.addEventListener('pointerup', e => {
-  if (!downAt || Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 4) return;
-  const m = pick(e); if (m) select(m); else if (!isolated) select(null);
-});
+canvas.addEventListener('pointerup', e => { if (!downAt || Math.hypot(e.clientX - downAt[0], e.clientY - downAt[1]) > 4) return; const m = pick(e); if (m) select(m); else if (!isolated) select(null); });
 canvas.addEventListener('pointermove', e => {
   if (matchMedia('(hover: none)').matches) return;
-  const m = pick(e);
-  if (m) { hoverEl.hidden = false; hoverEl.textContent = m.userData.info.name; hoverEl.style.left = (e.clientX - canvas.getBoundingClientRect().left) + 'px'; hoverEl.style.top = (e.clientY - canvas.getBoundingClientRect().top) + 'px'; canvas.style.cursor = 'pointer'; }
+  const m = pick(e); const r = canvas.getBoundingClientRect();
+  if (m) { hoverEl.hidden = false; hoverEl.textContent = m.userData.info.name; hoverEl.style.left = (e.clientX - r.left) + 'px'; hoverEl.style.top = (e.clientY - r.top) + 'px'; canvas.style.cursor = 'pointer'; }
   else { hoverEl.hidden = true; canvas.style.cursor = ''; }
 });
 canvas.addEventListener('pointerleave', () => { hoverEl.hidden = true; });
-
 function select(mesh) {
-  if (selected) selected.material.emissive.setHex(0x000000);
+  if (selected) selected.material.emissive.setHex(0);
   selected = mesh;
   if (isolated && !mesh) { isolated = false; applyVisibility(); }
-  const info = document.getElementById('info');
   const facts = document.getElementById('infoFacts'), btns = document.getElementById('infoBtns');
   document.querySelectorAll('#partList li').forEach(li => li.classList.toggle('is-sel', !!mesh && li.dataset.id === mesh.userData.id));
   if (!mesh) {
@@ -180,13 +227,12 @@ function select(mesh) {
   mesh.material.emissive.setHex(0x6a4f1a);
   const p = mesh.userData.info;
   document.getElementById('infoName').textContent = p.name;
-  document.getElementById('infoSys').textContent = `${p.system} system`;
-  const [x, y, z] = p.extentCm;  // source axes: x left–right, y front–back, z head–foot
-  document.getElementById('fx').textContent = `${x} cm`;
-  document.getElementById('fz').textContent = `${y} cm`;
-  document.getElementById('fy').textContent = `${z} cm`;
+  document.getElementById('infoSys').textContent = p.systems.join(', ') + (p.systems.length > 1 ? ' systems' : ' system');
+  const [x, y, z] = p.extentCm;
+  document.getElementById('freg').textContent = REGION_LABEL[p.region] || p.region;
+  document.getElementById('fx').textContent = `${x} cm`; document.getElementById('fz').textContent = `${y} cm`; document.getElementById('fy').textContent = `${z} cm`;
   document.getElementById('fid').textContent = p.id.replace('nsn', '');
-  document.getElementById('ffaces').textContent = `${p.faces.toLocaleString()} triangles (from ${p.srcFaces.toLocaleString()})`;
+  document.getElementById('ffaces').textContent = `${p.faces[mesh.userData.lod].toLocaleString()} triangles (${mesh.userData.lod === 'hi' ? 'high' : 'low'} detail, from ${p.srcFaces.toLocaleString()})`;
   facts.hidden = false; btns.hidden = false;
   if (!labelEl) { labelEl = document.createElement('div'); labelEl.className = 'label'; labelsEl.append(labelEl); }
   labelEl.textContent = p.name;
@@ -194,13 +240,9 @@ function select(mesh) {
 }
 function updateLabel() {
   if (!labelEl || !selected) return;
-  const p = parts.get(selected.userData.id);
-  const top = new THREE.Vector3(); p.mesh.getWorldPosition(top);
-  const b = new THREE.Box3().setFromObject(p.mesh); b.getCenter(top); top.y = b.max.y;
-  top.project(camera);
+  const b = new THREE.Box3().setFromObject(selected); const top = b.getCenter(new THREE.Vector3()); top.y = b.max.y; top.project(camera);
   const r = canvas.getBoundingClientRect();
-  labelEl.style.left = ((top.x + 1) / 2 * r.width) + 'px';
-  labelEl.style.top = ((1 - top.y) / 2 * r.height) + 'px';
+  labelEl.style.left = ((top.x + 1) / 2 * r.width) + 'px'; labelEl.style.top = ((1 - top.y) / 2 * r.height) + 'px';
   labelEl.style.display = (top.z < 1 && selected.visible) ? '' : 'none';
 }
 document.getElementById('clear').addEventListener('click', () => { isolated = false; select(null); applyVisibility(); });
@@ -208,116 +250,86 @@ document.getElementById('isolate').addEventListener('click', () => { isolated = 
 document.getElementById('focus').addEventListener('click', () => { if (selected) flyTo(selected); });
 
 // ---------- cutaway ----------
+const cutPlane = new THREE.Plane(new THREE.Vector3(1, 0, 0), 0);
 let cutAxis = 'none', cutFlip = false;
 const cutInput = document.getElementById('cut');
-document.querySelectorAll('.seg__btn').forEach(b => b.addEventListener('click', () => {
-  document.querySelectorAll('.seg__btn').forEach(x => x.classList.toggle('is-on', x === b));
-  cutAxis = b.dataset.axis; applyCut();
-}));
+document.querySelectorAll('.seg__btn').forEach(b => b.addEventListener('click', () => { document.querySelectorAll('.seg__btn').forEach(x => x.classList.toggle('is-on', x === b)); cutAxis = b.dataset.axis; applyCut(); }));
 cutInput.addEventListener('input', applyCut);
 document.getElementById('flip').addEventListener('change', e => { cutFlip = e.target.checked; applyCut(); });
 function applyCut() {
   const on = cutAxis !== 'none';
   if (on) {
-    const n = new THREE.Vector3(cutAxis === 'x' ? 1 : 0, cutAxis === 'y' ? 1 : 0, cutAxis === 'z' ? 1 : 0);
-    if (cutFlip) n.negate();
-    const lo = bbox.min[cutAxis], hi = bbox.max[cutAxis];
-    const t = cutInput.value / 100;
+    const box = regionBox(focusRegion);
+    const n = new THREE.Vector3(cutAxis === 'x' ? 1 : 0, cutAxis === 'y' ? 1 : 0, cutAxis === 'z' ? 1 : 0); if (cutFlip) n.negate();
+    const lo = box.min[cutAxis], hi = box.max[cutAxis], t = cutInput.value / 100;
     const pos = cutFlip ? hi - t * (hi - lo) : lo + t * (hi - lo);
     cutPlane.set(n, -pos * (cutFlip ? -1 : 1));
   }
-  parts.forEach(p => { p.mesh.material.clippingPlanes = on ? [cutPlane] : []; p.mesh.material.needsUpdate = false; });
+  parts.forEach(p => { for (const m of Object.values(p.meshes)) m.material.clippingPlanes = on ? [cutPlane] : []; });
 }
 
 // ---------- explode ----------
 const explodeInput = document.getElementById('explode');
 explodeInput.addEventListener('input', applyExplode);
 function applyExplode() {
-  const k = explodeInput.value / 100;
-  parts.forEach(p => p.wrap.position.copy(p.dir).multiplyScalar(k));
+  const k = explodeInput.value / 100; const c = regionBox(focusRegion).getCenter(new THREE.Vector3());
+  parts.forEach(p => {
+    if (focusRegion !== 'all' && p.info.region !== focusRegion) { p.wrap.position.copy(p.dir).multiplyScalar(k); return; }
+    const d = new THREE.Vector3(...p.info.center).sub(c); d.y *= 0.5; const L = d.length(); d.normalize().multiplyScalar(4 + L * 0.3);
+    p.wrap.position.copy(d).multiplyScalar(k);
+  });
 }
 
 // ---------- camera moves and tour ----------
-let tween = null;   // { fromP, toP, fromT, toT, t0, dur }
-function moveCamera(pos, target, dur = 900) {
-  tween = { fromP: camera.position.clone(), toP: pos.clone(), fromT: controls.target.clone(), toT: target.clone(), t0: performance.now(), dur };
-}
-function viewFront(instant) {
-  const d = 95;
-  if (instant) { camera.position.set(0, center.y + 4, center.z + d); controls.target.copy(center); controls.update(); return; }
-  moveCamera(new THREE.Vector3(0, center.y + 4, center.z + d), center);
-}
-document.getElementById('front').addEventListener('click', () => viewFront());
-document.getElementById('side').addEventListener('click', () => moveCamera(new THREE.Vector3(center.x + 95, center.y + 4, center.z), center));
-document.getElementById('back').addEventListener('click', () => moveCamera(new THREE.Vector3(0, center.y + 4, center.z - 95), center));
+let tween = null;
+function moveCamera(pos, target, dur = 900) { tween = { fromP: camera.position.clone(), toP: pos.clone(), fromT: controls.target.clone(), toT: target.clone(), t0: performance.now(), dur }; }
+function viewFrom(dx, dz) { const box = regionBox(focusRegion); const c = box.getCenter(new THREE.Vector3()); const d = frameDistance(box); moveCamera(new THREE.Vector3(c.x + dx * d, c.y + d * 0.05, c.z + dz * d), c); }
+document.getElementById('front').addEventListener('click', () => viewFrom(0, 1));
+document.getElementById('side').addEventListener('click', () => viewFrom(1, 0));
+document.getElementById('back').addEventListener('click', () => viewFrom(0, -1));
 document.getElementById('reset').addEventListener('click', () => {
-  stopTour(); explodeInput.value = 0; applyExplode();
-  document.querySelector('.seg__btn[data-axis="none"]').click();
-  SYSTEMS.forEach(s => { systemGroups[s] = { visible: true, opacity: 1 }; document.getElementById('sys-' + s).checked = true; document.getElementById('op-' + s).value = 100; });
-  isolated = false; select(null); applyVisibility(); viewFront();
+  stopTour(); explodeInput.value = 0; applyExplode(); document.querySelector('.seg__btn[data-axis="none"]').click(); document.getElementById('flip').checked = false; cutFlip = false;
+  manifest.systems.forEach(s => { systemState[s] = { visible: true, opacity: 1 }; document.getElementById('sys-' + s).checked = true; document.getElementById('op-' + s).value = 100; });
+  isolated = false; select(null); document.getElementById('focusOnly').checked = false; focusOnly = false; setRegion('all'); flyToRegion('all'); loadForView();
 });
 function flyTo(mesh) {
-  const b = new THREE.Box3().setFromObject(mesh); const c = b.getCenter(new THREE.Vector3());
-  const size = b.getSize(new THREE.Vector3()).length();
+  const b = new THREE.Box3().setFromObject(mesh); const c = b.getCenter(new THREE.Vector3()); const size = b.getSize(new THREE.Vector3()).length();
   const dir = camera.position.clone().sub(controls.target).normalize();
-  moveCamera(c.clone().add(dir.multiplyScalar(Math.max(12, size * 1.6))), c, 1100);
+  moveCamera(c.clone().add(dir.multiplyScalar(Math.max(10, size * 1.6))), c, 1100);
 }
-
-let tour = null;
-const tourBtn = document.getElementById('tour');
+let tour = null; const tourBtn = document.getElementById('tour');
 tourBtn.addEventListener('click', () => tour ? stopTour() : startTour());
 controls.addEventListener('start', () => { tween = null; if (tour) stopTour(); });
 function startTour() {
-  const h = parts.get('FMA7274'); const heart = h ? h.bbox.getCenter(new THREE.Vector3()) : center.clone();
-  const c = center;
+  const box = regionBox(focusRegion); const c = box.getCenter(new THREE.Vector3()); const d = frameDistance(box);
   const path = new THREE.CatmullRomCurve3([
-    new THREE.Vector3(0, c.y + 4, c.z + 95),
-    new THREE.Vector3(70, c.y + 30, c.z + 60),
-    new THREE.Vector3(90, c.y + 10, c.z - 20),
-    new THREE.Vector3(20, c.y + 45, c.z - 80),
-    new THREE.Vector3(-80, c.y + 15, c.z - 30),
-    new THREE.Vector3(-60, c.y - 20, c.z + 55),
-    new THREE.Vector3(0, c.y + 2, c.z + 60),
-    heart.clone().add(new THREE.Vector3(0, 0, 24)),   // dive toward the heart through a coronal cut
+    new THREE.Vector3(c.x, c.y + d * 0.05, c.z + d), new THREE.Vector3(c.x + d * 0.75, c.y + d * 0.3, c.z + d * 0.6),
+    new THREE.Vector3(c.x + d, c.y + d * 0.1, c.z - d * 0.2), new THREE.Vector3(c.x + d * 0.2, c.y + d * 0.45, c.z - d * 0.85),
+    new THREE.Vector3(c.x - d * 0.85, c.y + d * 0.15, c.z - d * 0.3), new THREE.Vector3(c.x - d * 0.6, c.y - d * 0.2, c.z + d * 0.6),
+    new THREE.Vector3(c.x, c.y, c.z + d * 0.6), new THREE.Vector3(c.x, c.y, c.z + d * 0.25),
   ], false, 'centripetal', 0.5);
-  tour = { path, t0: performance.now(), dur: 26000, heart };
-  tourBtn.textContent = 'Stop'; tourBtn.classList.add('is-on');
-  document.querySelector('.seg__btn[data-axis="none"]').click();
+  tour = { path, t0: performance.now(), dur: 26000, c };
+  tourBtn.textContent = 'Stop'; tourBtn.classList.add('is-on'); document.querySelector('.seg__btn[data-axis="none"]').click();
 }
 function stopTour() { tour = null; tourBtn.textContent = 'Fly-through'; tourBtn.classList.remove('is-on'); }
 function tickTour(now) {
-  const u = Math.min(1, (now - tour.t0) / tour.dur);
-  const e = u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;
-  camera.position.copy(tour.path.getPointAt(e));
-  controls.target.lerpVectors(center, tour.heart, Math.max(0, (u - 0.7) / 0.3));
-  if (u > 0.72) {  // open a coronal cut as we approach
-    const k = Math.min(1, (u - 0.72) / 0.22);
-    if (cutAxis !== 'z') { document.querySelector('.seg__btn[data-axis="z"]').click(); document.getElementById('flip').checked = true; cutFlip = true; }
-    cutInput.value = Math.round(k * 45); applyCut();
-  }
+  const u = Math.min(1, (now - tour.t0) / tour.dur); const e = u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;
+  camera.position.copy(tour.path.getPointAt(e)); controls.target.copy(tour.c);
+  if (u > 0.72) { const k = Math.min(1, (u - 0.72) / 0.22); if (cutAxis !== 'z') { document.querySelector('.seg__btn[data-axis="z"]').click(); document.getElementById('flip').checked = true; cutFlip = true; } cutInput.value = Math.round(k * 45); applyCut(); }
   if (u >= 1) stopTour();
 }
 
 // ---------- loop ----------
 function resize() {
-  const w = canvas.clientWidth, h = canvas.clientHeight;
-  if (canvas.width !== Math.floor(w * renderer.getPixelRatio()) || canvas.height !== Math.floor(h * renderer.getPixelRatio())) {
-    renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
-  }
+  const w = canvas.clientWidth, h = canvas.clientHeight, pr = renderer.getPixelRatio();
+  if (canvas.width !== Math.floor(w * pr) || canvas.height !== Math.floor(h * pr)) { renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
 }
 function frame(now) {
   resize();
-  if (tween) {
-    const u = Math.min(1, (now - tween.t0) / tween.dur), e = 1 - Math.pow(1 - u, 3);
-    camera.position.lerpVectors(tween.fromP, tween.toP, e);
-    controls.target.lerpVectors(tween.fromT, tween.toT, e);
-    if (u >= 1) tween = null;
-  }
+  if (tween) { const u = Math.min(1, (now - tween.t0) / tween.dur), e = 1 - Math.pow(1 - u, 3); camera.position.lerpVectors(tween.fromP, tween.toP, e); controls.target.lerpVectors(tween.fromT, tween.toT, e); if (u >= 1) tween = null; }
   if (tour) tickTour(now);
-  controls.update();
-  renderer.render(scene, camera);
-  updateLabel();
+  controls.update(); renderer.render(scene, camera); updateLabel();
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
-load().catch(err => { console.error(err); status('Could not load the meshes: ' + err.message); });
+init().then(() => flyToRegion(focusRegion, true)).catch(err => { console.error(err); status('Could not load the atlas: ' + err.message); });

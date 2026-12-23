@@ -2,7 +2,7 @@
 
 An open, browser-based 3D atlas of human anatomy for study: click any structure to name and measure it, show or hide organ systems, cut the body with sliding planes, separate the parts, and fly through regions on guided tours. Built on **BodyParts3D**, an MRI-segmented whole-body dataset with about 2,000 structures labelled with Foundational Model of Anatomy (FMA) terms, so shapes, sizes and positions are those of a real adult body and names come from a controlled vocabulary rather than from the author.
 
-**Status: v0.1, a thorax demonstration.** 80 structures, six systems. Open `viewer/index.html` over HTTP (`python3 -m http.server --directory viewer`) or see the hosted copy once the site integration lands.
+**Status: v0.2, whole-body skeleton and viscera.** 413 structures in eight systems and seven body regions, two detail levels, meshopt-compressed, loaded by region. Open `viewer/index.html` over HTTP (`python3 -m http.server --directory viewer`) or see the hosted copy once the site integration lands.
 
 Educational tool. Not clinical guidance, not a medical device, and not a substitute for a dissection course or a reviewed textbook. One male subject; see *Limits*.
 
@@ -47,6 +47,10 @@ Educational tool. Not clinical guidance, not a medical device, and not a substit
 
 Every mesh resolves to a name and at least one system; none is unclassified. Coverage is strongest for bone, skeletal muscle and the viscera, thinnest for peripheral nerves, lymphatics and small vessels.
 
+**Loaded in v0.2:** the 413 meshes whose systems include skeletal, cardiovascular, respiratory, alimentary, urinary, genital, endocrine or lymphoid. By region after classification: head 74, neck 13, thorax 126, abdomen 53, pelvis 15, upper limb 64, lower limb 68. The subject measures 164.2 cm from skull vertex to sole.
+
+**Region assignment.** A structure takes its region from the part-of tree (head, neck, thorax, abdomen, pelvis, upper limb, lower limb). Where the tree lists several, the most specific wins (hip bones and sacrum, filed under abdomen, lower limb and pelvis, go to pelvis; a clavicle filed under thorax and upper limb goes to thorax). Vertebrae filed only under "back" go by level. The 68 structures with no region in the tree (costal cartilages, abdominal vessels, the pituitary, the appendix) take the region of the nearest classified bone by centroid. Pelvic viscera that the tree files under a limb go to pelvis. A structure that the source lists in more than one system (the nasal bones are both skeletal and respiratory) is drawn with its primary system and the panel shows all of them.
+
 **Coordinate system.** Source units are millimetres, z up, +x to the subject's left. The pipeline converts to centimetres, y up, centred on the loaded set, and keeps handedness, so the subject's right appears on the viewer's left when facing the model, as in a clinical view.
 
 **Measurements.** Width, depth and height per structure are the axis-aligned extents of the source mesh before decimation, in centimetres. They are measurements of one subject, not population norms, and the panel says so.
@@ -54,32 +58,31 @@ Every mesh resolves to a name and at least one system; none is unclassified. Cov
 ## 3. Pipeline (`tools/`)
 
 1. **Fetch.** Blobless clone of the mirror; check out only the meshes a build needs.
-2. **Classify.** Map each FMA id to systems and a region from `conventional_part_of.txt`; write `manifest.json` with id, name, systems, region, source triangle count, extents and centroid.
-3. **Decimate.** Quadric simplification (`fast_simplification`) to a per-mesh budget set by the mesh's role: 24,000 triangles for large viscera, 9,000 for bones, 4,000 for small muscles and vessels; a second low-detail set at a quarter of each budget for phones.
-4. **Package.** One glTF binary per region and system (so "thorax, cardiovascular" is one file), meshopt-compressed with `gltfpack`, decoded in a worker.
-5. **Check.** Every mesh has a name and system; extents fall inside plausible human ranges; every file loads; per-file and total size budgets hold; a headless render test (`tools/render-test.js`) screenshots the viewer and fails on console errors.
+2. **Classify** (`tools/classify.py`). Map each FMA id to systems and candidate regions from `conventional_part_of.txt`.
+3. **Build** (`tools/build.py`). Load the selected STL meshes, record source extents, resolve one region and one primary system per mesh, decimate with quadric simplification (`fast_simplification`) to a high and a low triangle budget by system (bones 9,000 and 1,250; large viscera 16,000 and 2,800; vessels 8,000 and 1,300; heart wall and liver 24,000 and 4,000), convert to centimetres, y up, centred, and write one glTF binary per region, system and detail level (so `thorax-cardiovascular.hi.glb` is one file), compressed with `gltfpack` (meshopt, `-cc -kn -km`) and decoded in the browser by three.js's meshopt decoder. Writes `manifest.json`: regions with bounding boxes, the file list with sizes, and every part's id, name, systems, region, extents, centroid and triangle counts.
+4. **Check** (end of `build.py`). Every mesh has a name, a system and a region; extents fall inside plausible human ranges; no file exceeds 20 MB; totals are printed against the budgets. `tools/render-test.js` then loads the viewer headlessly, walks the region, system, cut, explode and selection controls on desktop and phone viewports, screenshots each state and fails on any console or page error.
 
-`tools/convert.py` is the v0.1 version of steps 2 to 4 without compression and region splitting.
+`tools/convert.py` is the v0.1 single-region version, kept for reference.
 
 ## 4. Budgets
 
-| Item | Budget | v0.1 actual |
+| Item | Budget | v0.2 actual (413 parts) |
 |---|---|---|
-| Any one file | ≤ 20 MB (host limit 25 MB) | 7.6 MB |
-| First paint (skeleton, low detail) | ≤ 4 MB | not yet split |
-| Whole atlas, high detail | ≤ 120 MB, loaded by region | 15 MB for 80 parts |
-| Triangles on screen, desktop | ≤ 2.5 M | 0.85 M |
-| Triangles on screen, phone | ≤ 0.6 M | same set |
-| Time to interactive, desktop | ≤ 3 s on 50 Mbit/s | about 2 s |
+| Any one file | ≤ 20 MB (host limit 25 MB) | 2.6 MB (thorax skeleton, high) |
+| First paint (whole body, low detail, all systems) | ≤ 4 MB | 3.3 MB |
+| Whole atlas, high detail | ≤ 120 MB, loaded by region | 11.2 MB |
+| Triangles on screen, desktop (whole body, high) | ≤ 2.5 M | 2.15 M |
+| Triangles on screen, phone (whole body, low) | ≤ 0.6 M | 0.59 M |
+| Time to interactive, desktop | ≤ 3 s on 50 Mbit/s | about 1 s for the low set, high detail streams in behind it |
 
-Meshopt typically cuts geometry to a quarter to a third of the raw size, which is what makes the whole-body figure feasible.
+Meshopt compression and vertex quantisation take the glTF files to roughly a third of their raw size. The remaining 524 meshes (muscular, nervous, sense organs, skin) will add an estimated 25 to 35 MB at high detail, well inside the budget.
 
 ## 5. Viewer architecture (`viewer/`)
 
-Plain ES modules, no bundler, three.js vendored into the site so the page runs under a `script-src 'self'` policy. Modules:
+Plain ES modules, no bundler; three.js is loaded from a CDN in the repository copy and will be vendored into the site so the page runs under a `script-src 'self'` policy. `viewer/app.js` currently holds these concerns in one file; they split into modules in 0.3:
 
 - `scene`: renderer, lights, camera, controls, resize, frame loop
-- `loader`: manifest, region and system files on demand, low and high detail swap
+- `loader`: manifest, region and system files on demand; low detail for the whole body first, then high detail for the whole body on wide screens or for the focused region, swapped per part as files arrive
 - `parts`: registry of structures, materials, per-system palette and vessel overrides
 - `select`: raycasting that respects cut planes, hover, pinned labels, info panel
 - `systems`: visibility, opacity, peel order
@@ -87,7 +90,7 @@ Plain ES modules, no bundler, three.js vendored into the site so the page runs u
 - `explode`: per-region offsets
 - `tours`: keyframed camera paths with timed labels
 - `search`: name and synonym index, keyboard handling
-- `state`: URL hash encode and decode
+- `state`: the focused region in the URL hash (`#thorax`), full view state in 0.4
 
 Palette and type follow collinbgeorge.com (navy, gold, Georgia headings, Inter text), with a dark theme from the same tokens.
 
@@ -104,7 +107,7 @@ The atlas is its own repository, pinned by the CM-2026 site builder like the oth
 | Version | Scope | Done when |
 |---|---|---|
 | 0.1 | Thorax demo: 80 parts, six systems, select, label, measure, toggles, cut planes, explode, one tour | This commit |
-| 0.2 | Whole-body skeleton and viscera, region files, meshopt, low and high detail, URL state | Full skeleton and all viscera load on a phone within budget |
+| 0.2 | Whole-body skeleton and viscera, region files, meshopt, low and high detail, region in the URL | Done: 413 parts, 50 files, low set 0.59 M triangles on a phone, render test green |
 | 0.3 | Muscular, nervous and vascular systems; peel order; search with synonyms | All 937 mirror meshes in; every system toggles |
 | 0.4 | Cut caps, tours per region, compare mode, keyboard and screen-reader pass | Tours for six regions; accessibility checklist passes |
 | 0.5 | Sourced notes for the first 150 structures; licence and citation pages | Notes verified and keyed |
@@ -132,14 +135,18 @@ The pipeline, viewer and this plan were drafted and built with Claude Code under
 python3 -m http.server 8765 --directory viewer
 ```
 
-Rebuild the meshes (needs a checkout of the BodyParts3D mirror and `pip install trimesh fast_simplification numpy`):
+Rebuild the meshes (needs a checkout of the BodyParts3D mirror, `pip install trimesh fast_simplification numpy`, and `npm install gltfpack`):
 
 ```bash
-python3 tools/convert.py /path/to/BodyParts3D_data viewer/models
+python3 tools/classify.py /path/to/BodyParts3D_data stl-ids.txt classes.json
+python3 tools/build.py /path/to/BodyParts3D_data classes.json select.txt viewer/models node_modules/.bin/gltfpack
 ```
 
-Headless render test (needs Playwright and an extracted copy of the `three@0.170.0` npm package in `vendor/three/`, served in place of the CDN):
+`tools/stl-ids.txt` lists the mesh ids in the mirror's `stl/` folder; `tools/select-0.2.txt` lists the ids built (v0.2: every id whose systems include skeletal, cardiovascular, respiratory, alimentary, urinary, genital, endocrine or lymphoid).
+
+Headless render test (needs Playwright and an extracted copy of the `three@0.170.0` npm package, served in place of the CDN):
 
 ```bash
-node tools/render-test.js
+python3 -m http.server 8765 --directory viewer &
+THREE_DIR=vendor/three node tools/render-test.js
 ```
