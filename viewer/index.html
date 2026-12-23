@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anatomy atlas</title>
-<meta name="claude:search" content="Interactive 3D atlas of the human skeleton and internal organs built from BodyParts3D MRI-derived meshes. Pick a body region, rotate, zoom and fly around the bones, heart, lungs, liver, intestines, kidneys and glands; click a structure to label it and read its measured size; toggle organ systems, cut the body with sliding planes, and separate parts in an exploded view. A study atlas like a body browser or 3D anatomy app.">
+<meta name="claude:search" content="Interactive 3D atlas of the whole human body built from BodyParts3D MRI-derived meshes: skin, muscles, bones, heart and vessels, lungs, digestive organs, kidneys, glands, brain and nerves. Peel layers from skin to skeleton, pick a body region, rotate, zoom and fly around, click a structure to label it and read its measured size, search by name or common synonym, toggle organ systems, cut the body with sliding planes, and separate parts in an exploded view. A study atlas like a body browser or 3D anatomy app.">
 <link rel="stylesheet" href="style.css">
 <script type="importmap">
 {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
@@ -12,7 +12,7 @@
 </head>
 <body>
 <header class="top">
-  <div class="brand"><span class="eyebrow">Anatomy atlas · 0.2</span><h1>Skeleton and viscera</h1></div>
+  <div class="brand"><span class="eyebrow">Anatomy atlas · 0.3</span><h1>Whole body</h1></div>
   <nav class="chips" id="regions" aria-label="Body region"></nav>
   <div class="status" id="status">Loading…</div>
 </header>
@@ -23,6 +23,12 @@
   <div id="hover" class="hover" hidden></div>
 
   <aside class="panel panel--left">
+    <section>
+      <h2>Layers</h2>
+      <ul class="layers" id="layers"></ul>
+      <label class="slider"><span>Peel</span><input id="peel" type="range" min="0" max="100" value="0" aria-describedby="peelLabel"></label>
+      <p class="meta" id="peelLabel"></p>
+    </section>
     <section>
       <h2>Systems</h2>
       <ul class="systems" id="systems"></ul>
@@ -70,6 +76,7 @@
       <dt>Width</dt><dd id="fx"></dd>
       <dt>Depth</dt><dd id="fz"></dd>
       <dt>Height</dt><dd id="fy"></dd>
+      <dt>Also called</dt><dd id="faka"></dd>
       <dt>Source id</dt><dd id="fid"></dd>
       <dt>Mesh</dt><dd id="ffaces"></dd>
     </dl>
@@ -78,16 +85,16 @@
       <button type="button" id="focus" class="btn">Fly to</button>
       <button type="button" id="clear" class="btn">Clear</button>
     </div>
-    <details class="list">
+    <details class="list" id="listBox">
       <summary>All structures (<span id="count">0</span>)</summary>
-      <input id="search" type="search" placeholder="Search…" aria-label="Search structures">
-      <ul id="partList"></ul>
+      <input id="search" type="search" placeholder="Search by name or synonym (press /)" aria-label="Search structures" role="combobox" aria-controls="partList" aria-expanded="true" autocomplete="off">
+      <ul id="partList" role="listbox"></ul>
     </details>
   </aside>
 </main>
 
 <footer class="foot">
-  <p>Meshes: <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>, © The Database Center for Life Science, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en">CC Attribution-Share Alike 2.1 Japan</a>; one adult male, segmented from MRI, decimated and compressed for the browser. Sizes are measured from the source meshes. Educational demonstration, not clinical guidance.</p>
+  <p>Meshes: <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>, © The Database Center for Life Science, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en">CC Attribution-Share Alike 2.1 Japan</a>; one adult male, segmented from MRI, decimated and compressed for the browser. Sizes are measured from the source meshes. Synonyms are common and Latin names supplied by the atlas, not by the source. Educational demonstration, not clinical guidance.</p>
 </footer>
 
 <script type="module" src="app.js"></script>
