@@ -1,676 +1,616 @@
 {
 "attribution": "BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan",
 "units": "cm",
+"up": "y",
+"subjectHeightCm": 164.2,
+"systems": [
+"skeletal",
+"cardiovascular",
+"respiratory",
+"alimentary",
+"urinary",
+"genital",
+"endocrine",
+"lymphoid"
+],
+"regions": {
+"head": {
+"bbox": [
+[
+-7.19,
+58.57,
+-11.19
+],
+[
+7.2,
+82.12,
+10.03
+]
+],
+"parts": 74
+},
+"neck": {
+"bbox": [
+[
+-4.17,
+56.02,
+-8.69
+],
+[
+4.26,
+67.36,
+-0.88
+]
+],
+"parts": 13
+},
+"thorax": {
+"bbox": [
+[
+-14.94,
+14.3,
+-10.97
+],
+[
+14.94,
+59.99,
+9.8
+]
+],
+"parts": 126
+},
+"abdomen": {
+"bbox": [
+[
+-11.73,
+-12.25,
+-8.5
+],
+[
+11.71,
+38.73,
+8.58
+]
+],
+"parts": 53
+},
+"pelvis": {
+"bbox": [
+[
+-13.05,
+-12.74,
+-10.41
+],
+[
+13.26,
+15.02,
+9.12
+]
+],
+"parts": 17
+},
+"upper-limb": {
+"bbox": [
+[
+-32.4,
+-15.38,
+-12.11
+],
+[
+32.4,
+54.29,
+8.21
+]
+],
+"parts": 64
+},
+"lower-limb": {
+"bbox": [
+[
+-14.57,
+-82.12,
+-10.06
+],
+[
+14.56,
+2.61,
+12.11
+]
+],
+"parts": 66
+}
+},
+"files": [
+{
+"region": "abdomen",
+"system": "alimentary",
+"lod": "hi",
+"path": "abdomen-alimentary.hi.glb",
+"bytes": 929216,
+"faces": 174962,
+"parts": 13
+},
+{
+"region": "abdomen",
+"system": "alimentary",
+"lod": "lo",
+"path": "abdomen-alimentary.lo.glb",
+"bytes": 214496,
+"faces": 37600,
+"parts": 13
+},
+{
+"region": "abdomen",
+"system": "cardiovascular",
+"lod": "hi",
+"path": "abdomen-cardiovascular.hi.glb",
+"bytes": 71940,
+"faces": 11874,
+"parts": 15
+},
+{
+"region": "abdomen",
+"system": "cardiovascular",
+"lod": "lo",
+"path": "abdomen-cardiovascular.lo.glb",
+"bytes": 68308,
+"faces": 11174,
+"parts": 15
+},
+{
+"region": "abdomen",
+"system": "endocrine",
+"lod": "hi",
+"path": "abdomen-endocrine.hi.glb",
+"bytes": 60764,
+"faces": 12000,
+"parts": 2
+},
+{
+"region": "abdomen",
+"system": "endocrine",
+"lod": "lo",
+"path": "abdomen-endocrine.lo.glb",
+"bytes": 12116,
+"faces": 2000,
+"parts": 2
+},
+{
+"region": "abdomen",
+"system": "genital",
+"lod": "hi",
+"path": "abdomen-genital.hi.glb",
+"bytes": 129920,
+"faces": 22920,
+"parts": 7
+},
+{
+"region": "abdomen",
+"system": "genital",
+"lod": "lo",
+"path": "abdomen-genital.lo.glb",
+"bytes": 55708,
+"faces": 9164,
+"parts": 7
+},
+{
+"region": "abdomen",
+"system": "lymphoid",
+"lod": "hi",
+"path": "abdomen-lymphoid.hi.glb",
+"bytes": 47876,
+"faces": 9016,
+"parts": 1
+},
+{
+"region": "abdomen",
+"system": "lymphoid",
+"lod": "lo",
+"path": "abdomen-lymphoid.lo.glb",
+"bytes": 12248,
+"faces": 2000,
+"parts": 1
+},
+{
+"region": "abdomen",
+"system": "skeletal",
+"lod": "hi",
+"path": "abdomen-skeletal.hi.glb",
+"bytes": 472312,
+"faces": 87946,
+"parts": 10
+},
+{
+"region": "abdomen",
+"system": "skeletal",
+"lod": "lo",
+"path": "abdomen-skeletal.lo.glb",
+"bytes": 75144,
+"faces": 12500,
+"parts": 10
+},
+{
+"region": "abdomen",
+"system": "urinary",
+"lod": "hi",
+"path": "abdomen-urinary.hi.glb",
+"bytes": 169712,
+"faces": 32452,
+"parts": 5
+},
+{
+"region": "abdomen",
+"system": "urinary",
+"lod": "lo",
+"path": "abdomen-urinary.lo.glb",
+"bytes": 57748,
+"faces": 10000,
+"parts": 5
+},
+{
+"region": "head",
+"system": "alimentary",
+"lod": "hi",
+"path": "head-alimentary.hi.glb",
+"bytes": 313408,
+"faces": 63198,
+"parts": 6
+},
+{
+"region": "head",
+"system": "alimentary",
+"lod": "lo",
+"path": "head-alimentary.lo.glb",
+"bytes": 89444,
+"faces": 16800,
+"parts": 6
+},
+{
+"region": "head",
+"system": "endocrine",
+"lod": "hi",
+"path": "head-endocrine.hi.glb",
+"bytes": 40820,
+"faces": 7588,
+"parts": 2
+},
+{
+"region": "head",
+"system": "endocrine",
+"lod": "lo",
+"path": "head-endocrine.lo.glb",
+"bytes": 12352,
+"faces": 2000,
+"parts": 2
+},
+{
+"region": "head",
+"system": "respiratory",
+"lod": "hi",
+"path": "head-respiratory.hi.glb",
+"bytes": 1424244,
+"faces": 293328,
+"parts": 40
+},
+{
+"region": "head",
+"system": "respiratory",
+"lod": "lo",
+"path": "head-respiratory.lo.glb",
+"bytes": 561636,
+"faces": 110144,
+"parts": 40
+},
+{
+"region": "head",
+"system": "skeletal",
+"lod": "hi",
+"path": "head-skeletal.hi.glb",
+"bytes": 814104,
+"faces": 156650,
+"parts": 26
+},
+{
+"region": "head",
+"system": "skeletal",
+"lod": "lo",
+"path": "head-skeletal.lo.glb",
+"bytes": 181436,
+"faces": 31914,
+"parts": 26
+},
+{
+"region": "lower-limb",
+"system": "skeletal",
+"lod": "hi",
+"path": "lower-limb-skeletal.hi.glb",
+"bytes": 1011516,
+"faces": 195602,
+"parts": 66
+},
+{
+"region": "lower-limb",
+"system": "skeletal",
+"lod": "lo",
+"path": "lower-limb-skeletal.lo.glb",
+"bytes": 372948,
+"faces": 67910,
+"parts": 66
+},
+{
+"region": "neck",
+"system": "skeletal",
+"lod": "hi",
+"path": "neck-skeletal.hi.glb",
+"bytes": 313652,
+"faces": 59026,
+"parts": 13
+},
+{
+"region": "neck",
+"system": "skeletal",
+"lod": "lo",
+"path": "neck-skeletal.lo.glb",
+"bytes": 93820,
+"faces": 16250,
+"parts": 13
+},
+{
+"region": "pelvis",
+"system": "alimentary",
+"lod": "hi",
+"path": "pelvis-alimentary.hi.glb",
+"bytes": 24960,
+"faces": 4358,
+"parts": 2
+},
+{
+"region": "pelvis",
+"system": "alimentary",
+"lod": "lo",
+"path": "pelvis-alimentary.lo.glb",
+"bytes": 20432,
+"faces": 3490,
+"parts": 2
+},
+{
+"region": "pelvis",
+"system": "cardiovascular",
+"lod": "hi",
+"path": "pelvis-cardiovascular.hi.glb",
+"bytes": 32784,
+"faces": 5406,
+"parts": 4
+},
+{
+"region": "pelvis",
+"system": "cardiovascular",
+"lod": "lo",
+"path": "pelvis-cardiovascular.lo.glb",
+"bytes": 31728,
+"faces": 5188,
+"parts": 4
+},
+{
+"region": "pelvis",
+"system": "genital",
+"lod": "hi",
+"path": "pelvis-genital.hi.glb",
+"bytes": 77032,
+"faces": 13476,
+"parts": 7
+},
+{
+"region": "pelvis",
+"system": "genital",
+"lod": "lo",
+"path": "pelvis-genital.lo.glb",
+"bytes": 33864,
+"faces": 5362,
+"parts": 7
+},
+{
+"region": "pelvis",
+"system": "skeletal",
+"lod": "hi",
+"path": "pelvis-skeletal.hi.glb",
+"bytes": 152684,
+"faces": 27000,
+"parts": 3
+},
+{
+"region": "pelvis",
+"system": "skeletal",
+"lod": "lo",
+"path": "pelvis-skeletal.lo.glb",
+"bytes": 24476,
+"faces": 3750,
+"parts": 3
+},
+{
+"region": "pelvis",
+"system": "urinary",
+"lod": "hi",
+"path": "pelvis-urinary.hi.glb",
+"bytes": 8144,
+"faces": 1186,
+"parts": 1
+},
+{
+"region": "pelvis",
+"system": "urinary",
+"lod": "lo",
+"path": "pelvis-urinary.lo.glb",
+"bytes": 8144,
+"faces": 1186,
+"parts": 1
+},
+{
+"region": "thorax",
+"system": "alimentary",
+"lod": "hi",
+"path": "thorax-alimentary.hi.glb",
+"bytes": 15940,
+"faces": 2642,
+"parts": 1
+},
+{
+"region": "thorax",
+"system": "alimentary",
+"lod": "lo",
+"path": "thorax-alimentary.lo.glb",
+"bytes": 15940,
+"faces": 2642,
+"parts": 1
+},
+{
+"region": "thorax",
+"system": "cardiovascular",
+"lod": "hi",
+"path": "thorax-cardiovascular.hi.glb",
+"bytes": 961540,
+"faces": 180714,
+"parts": 46
+},
+{
+"region": "thorax",
+"system": "cardiovascular",
+"lod": "lo",
+"path": "thorax-cardiovascular.lo.glb",
+"bytes": 318432,
+"faces": 55880,
+"parts": 46
+},
+{
+"region": "thorax",
+"system": "lymphoid",
+"lod": "hi",
+"path": "thorax-lymphoid.hi.glb",
+"bytes": 126492,
+"faces": 24000,
+"parts": 2
+},
+{
+"region": "thorax",
+"system": "lymphoid",
+"lod": "lo",
+"path": "thorax-lymphoid.lo.glb",
+"bytes": 23520,
+"faces": 4000,
+"parts": 2
+},
+{
+"region": "thorax",
+"system": "respiratory",
+"lod": "hi",
+"path": "thorax-respiratory.hi.glb",
+"bytes": 673028,
+"faces": 125870,
+"parts": 8
+},
+{
+"region": "thorax",
+"system": "respiratory",
+"lod": "lo",
+"path": "thorax-respiratory.lo.glb",
+"bytes": 130196,
+"faces": 22400,
+"parts": 8
+},
+{
+"region": "thorax",
+"system": "skeletal",
+"lod": "hi",
+"path": "thorax-skeletal.hi.glb",
+"bytes": 2572412,
+"faces": 503726,
+"parts": 69
+},
+{
+"region": "thorax",
+"system": "skeletal",
+"lod": "lo",
+"path": "thorax-skeletal.lo.glb",
+"bytes": 486632,
+"faces": 86250,
+"parts": 69
+},
+{
+"region": "upper-limb",
+"system": "skeletal",
+"lod": "hi",
+"path": "upper-limb-skeletal.hi.glb",
+"bytes": 733552,
+"faces": 138974,
+"parts": 64
+},
+{
+"region": "upper-limb",
+"system": "skeletal",
+"lod": "lo",
+"path": "upper-limb-skeletal.lo.glb",
+"bytes": 374140,
+"faces": 67036,
+"parts": 64
+}
+],
 "parts": [
 {
-"id": "FMA7486",
-"name": "manubrium",
+"id": "BP24",
+"name": "left costal cartilage",
+"systems": [
+"skeletal"
+],
 "system": "skeletal",
-"faces": 9000,
-"srcFaces": 11882,
+"region": "thorax",
 "extentCm": [
-5.5,
-5.1,
-5.2
+8.2,
+8.9,
+12.0
 ],
 "center": [
--0.0,
-2.1,
-5.62
-]
+8.18,
+25.79,
+4.82
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 18942
 },
 {
-"id": "FMA7487",
-"name": "body of sternum",
+"id": "BP28",
+"name": "right costal cartilage",
+"systems": [
+"skeletal"
+],
 "system": "skeletal",
-"faces": 9000,
-"srcFaces": 19916,
+"region": "thorax",
 "extentCm": [
-4.7,
-4.2,
-11.6
+8.2,
+8.8,
+12.0
 ],
 "center": [
--0.0,
--5.43,
-8.81
-]
+-8.21,
+25.8,
+4.88
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
 },
-{
-"id": "FMA7488",
-"name": "xiphoid process",
-"system": "skeletal",
-"faces": 4086,
-"srcFaces": 4086,
-"extentCm": [
-2.1,
-1.5,
-2.2
-],
-"center": [
--0.0,
--11.91,
-10.05
-]
-},
-{
-"id": "FMA13322",
-"name": "right clavicle",
-"system": "skeletal",
-"faces": 5112,
-"srcFaces": 5112,
-"extentCm": [
-13.9,
-10.0,
-3.5
-],
-"center": [
--8.01,
-5.02,
--0.06
-]
-},
-{
-"id": "FMA13323",
-"name": "left clavicle",
-"system": "skeletal",
-"faces": 5140,
-"srcFaces": 5140,
-"extentCm": [
-13.9,
-10.0,
-3.5
-],
-"center": [
-8.01,
-5.02,
--0.06
-]
-},
-{
-"id": "FMA13395",
-"name": "right scapula",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 113256,
-"extentCm": [
-10.9,
-11.0,
-15.8
-],
-"center": [
--11.34,
--1.84,
--5.38
-]
-},
-{
-"id": "FMA13396",
-"name": "left scapula",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 121816,
-"extentCm": [
-10.9,
-11.0,
-15.8
-],
-"center": [
-11.33,
--1.84,
--5.37
-]
-},
-{
-"id": "FMA7987",
-"name": "left first rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 15464,
-"extentCm": [
-5.4,
-6.8,
-5.7
-],
-"center": [
-4.09,
-5.98,
-0.2
-]
-},
-{
-"id": "FMA8012",
-"name": "left second rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 25304,
-"extentCm": [
-8.0,
-10.9,
-9.0
-],
-"center": [
-5.54,
-3.52,
-1.04
-]
-},
-{
-"id": "FMA8039",
-"name": "left third rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 31212,
-"extentCm": [
-9.2,
-13.5,
-10.2
-],
-"center": [
-6.17,
-0.81,
-0.68
-]
-},
-{
-"id": "FMA8148",
-"name": "left fourth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 37922,
-"extentCm": [
-10.6,
-16.4,
-11.4
-],
-"center": [
-6.73,
--1.87,
-0.79
-]
-},
-{
-"id": "FMA8093",
-"name": "left fifth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 41568,
-"extentCm": [
-11.2,
-18.3,
-12.2
-],
-"center": [
-7.0,
--4.92,
-0.74
-]
-},
-{
-"id": "FMA8202",
-"name": "left sixth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 44434,
-"extentCm": [
-11.9,
-19.0,
-13.4
-],
-"center": [
-7.38,
--7.77,
-0.1
-]
-},
-{
-"id": "FMA8256",
-"name": "left seventh rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 44062,
-"extentCm": [
-12.1,
-17.6,
-14.0
-],
-"center": [
-7.55,
--10.8,
--0.52
-]
-},
-{
-"id": "FMA8310",
-"name": "left eighth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 37134,
-"extentCm": [
-11.4,
-15.8,
-14.7
-],
-"center": [
-7.29,
--13.96,
--1.4
-]
-},
-{
-"id": "FMA8391",
-"name": "left ninth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 36020,
-"extentCm": [
-11.2,
-12.8,
-15.0
-],
-"center": [
-7.24,
--16.83,
--2.6
-]
-},
-{
-"id": "FMA8472",
-"name": "left tenth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 31758,
-"extentCm": [
-10.9,
-10.6,
-15.2
-],
-"center": [
-7.16,
--19.78,
--2.93
-]
-},
-{
-"id": "FMA8532",
-"name": "left eleventh rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 22826,
-"extentCm": [
-9.7,
-7.9,
-12.8
-],
-"center": [
-6.66,
--22.29,
--3.62
-]
-},
-{
-"id": "FMA8534",
-"name": "left twelfth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 13726,
-"extentCm": [
-6.4,
-4.3,
-9.5
-],
-"center": [
-5.07,
--24.19,
--4.42
-]
-},
-{
-"id": "FMA7857",
-"name": "right first rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 14194,
-"extentCm": [
-5.3,
-6.8,
-5.8
-],
-"center": [
--4.23,
-5.97,
-0.2
-]
-},
-{
-"id": "FMA7882",
-"name": "right second rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 23694,
-"extentCm": [
-8.0,
-10.8,
-8.8
-],
-"center": [
--5.64,
-3.44,
-1.06
-]
-},
-{
-"id": "FMA7909",
-"name": "right third rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 30860,
-"extentCm": [
-9.2,
-13.5,
-10.2
-],
-"center": [
--6.27,
-0.81,
-0.69
-]
-},
-{
-"id": "FMA7957",
-"name": "right fourth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 38488,
-"extentCm": [
-10.6,
-16.4,
-11.3
-],
-"center": [
--6.83,
--1.85,
-0.79
-]
-},
-{
-"id": "FMA8066",
-"name": "right fifth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 41634,
-"extentCm": [
-11.2,
-18.3,
-12.2
-],
-"center": [
--7.1,
--4.93,
-0.75
-]
-},
-{
-"id": "FMA8175",
-"name": "right sixth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 44634,
-"extentCm": [
-11.9,
-19.0,
-13.4
-],
-"center": [
--7.48,
--7.77,
-0.1
-]
-},
-{
-"id": "FMA8229",
-"name": "right seventh rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 43146,
-"extentCm": [
-12.1,
-17.6,
-14.0
-],
-"center": [
--7.65,
--10.8,
--0.52
-]
-},
-{
-"id": "FMA8283",
-"name": "right eighth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 36646,
-"extentCm": [
-11.4,
-15.8,
-14.7
-],
-"center": [
--7.39,
--13.96,
--1.4
-]
-},
-{
-"id": "FMA8364",
-"name": "right ninth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 34278,
-"extentCm": [
-11.2,
-12.8,
-15.0
-],
-"center": [
--7.33,
--16.83,
--2.6
-]
-},
-{
-"id": "FMA8445",
-"name": "right tenth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 31010,
-"extentCm": [
-10.9,
-10.6,
-15.2
-],
-"center": [
--7.26,
--19.78,
--2.93
-]
-},
-{
-"id": "FMA8531",
-"name": "right eleventh rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 22428,
-"extentCm": [
-9.7,
-7.9,
-12.8
-],
-"center": [
--6.75,
--22.29,
--3.62
-]
-},
-{
-"id": "FMA8533",
-"name": "right twelfth rib",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 13262,
-"extentCm": [
-6.4,
-4.3,
-9.5
-],
-"center": [
--5.07,
--24.19,
--4.42
-]
-},
-{
-"id": "FMA9165",
-"name": "first thoracic vertebra",
-"system": "skeletal",
-"faces": 5614,
-"srcFaces": 5614,
-"extentCm": [
-7.2,
-7.0,
-3.0
-],
-"center": [
--0.18,
-8.01,
--4.57
-]
-},
-{
-"id": "FMA9187",
-"name": "second thoracic vertebra",
-"system": "skeletal",
-"faces": 8360,
-"srcFaces": 8360,
-"extentCm": [
-7.0,
-7.1,
-3.5
-],
-"center": [
--0.13,
-6.32,
--5.09
-]
-},
-{
-"id": "FMA9209",
-"name": "third thoracic vertebra",
-"system": "skeletal",
-"faces": 8910,
-"srcFaces": 8910,
-"extentCm": [
-6.4,
-7.6,
-4.0
-],
-"center": [
--0.14,
-4.22,
--5.92
-]
-},
-{
-"id": "FMA9248",
-"name": "fourth thoracic vertebra",
-"system": "skeletal",
-"faces": 8930,
-"srcFaces": 8930,
-"extentCm": [
-6.9,
-7.0,
-4.4
-],
-"center": [
-0.0,
-2.05,
--6.27
-]
-},
-{
-"id": "FMA9922",
-"name": "fifth thoracic vertebra",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 9834,
-"extentCm": [
-7.0,
-6.5,
-5.2
-],
-"center": [
--0.18,
--0.76,
--6.4
-]
-},
-{
-"id": "FMA9945",
-"name": "sixth thoracic vertebra",
-"system": "skeletal",
-"faces": 4896,
-"srcFaces": 4896,
-"extentCm": [
-7.0,
-6.5,
-6.1
-],
-"center": [
--0.18,
--3.92,
--6.44
-]
-},
-{
-"id": "FMA9968",
-"name": "seventh thoracic vertebra",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 10740,
-"extentCm": [
-7.2,
-6.4,
-6.0
-],
-"center": [
--0.12,
--6.66,
--6.26
-]
-},
-{
-"id": "FMA9991",
-"name": "eighth thoracic vertebra",
-"system": "skeletal",
-"faces": 5206,
-"srcFaces": 5206,
-"extentCm": [
-6.7,
-7.1,
-6.0
-],
-"center": [
--0.04,
--9.57,
--6.11
-]
+"srcFaces": 19156
 },
 {
 "id": "FMA10014",
 "name": "ninth thoracic vertebra",
+"systems": [
+"skeletal"
+],
 "system": "skeletal",
-"faces": 9000,
-"srcFaces": 11286,
+"region": "thorax",
 "extentCm": [
 6.9,
 7.3,
@@ -678,16 +618,23 @@
 ],
 "center": [
 -0.06,
--12.27,
--5.65
-]
+35.94,
+-6.87
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 11286
 },
 {
 "id": "FMA10037",
 "name": "tenth thoracic vertebra",
+"systems": [
+"skeletal"
+],
 "system": "skeletal",
-"faces": 9000,
-"srcFaces": 11928,
+"region": "thorax",
 "extentCm": [
 7.0,
 7.5,
@@ -695,16 +642,23 @@
 ],
 "center": [
 -0.12,
--15.27,
--5.12
-]
+32.94,
+-6.33
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 11928
 },
 {
 "id": "FMA10059",
 "name": "eleventh thoracic vertebra",
+"systems": [
+"skeletal"
+],
 "system": "skeletal",
-"faces": 5652,
-"srcFaces": 5652,
+"region": "thorax",
 "extentCm": [
 5.5,
 7.7,
@@ -712,16 +666,23 @@
 ],
 "center": [
 -0.06,
--18.0,
--4.33
-]
+30.21,
+-5.54
+],
+"faces": {
+"hi": 5652,
+"lo": 1250
+},
+"srcFaces": 5652
 },
 {
 "id": "FMA10081",
 "name": "twelfth thoracic vertebra",
+"systems": [
+"skeletal"
+],
 "system": "skeletal",
-"faces": 6038,
-"srcFaces": 6038,
+"region": "thorax",
 "extentCm": [
 4.5,
 7.8,
@@ -729,220 +690,72 @@
 ],
 "center": [
 0.0,
--20.94,
--3.53
-]
-},
-{
-"id": "FMA52734",
-"name": "frontal bone",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 33062,
-"extentCm": [
-11.8,
-6.7,
-10.3
+27.27,
+-4.74
 ],
-"center": [
-0.0,
-28.15,
-5.12
-]
+"faces": {
+"hi": 6038,
+"lo": 1250
+},
+"srcFaces": 6038
 },
 {
-"id": "FMA52788",
-"name": "right parietal bone",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 29734,
-"extentCm": [
-7.7,
-13.5,
-11.2
+"id": "FMA10419",
+"name": "pancreatic duct",
+"systems": [
+"alimentary",
+"endocrine"
 ],
-"center": [
--3.32,
-28.31,
--2.94
-]
-},
-{
-"id": "FMA52789",
-"name": "left parietal bone",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 30250,
+"system": "alimentary",
+"region": "abdomen",
 "extentCm": [
-7.9,
-13.9,
-11.2
-],
-"center": [
-3.25,
-28.31,
--2.77
-]
-},
-{
-"id": "FMA52735",
-"name": "occipital bone",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 27812,
-"extentCm": [
-11.6,
-11.2,
-10.1
-],
-"center": [
--0.0,
-23.99,
--4.36
-]
-},
-{
-"id": "FMA52738",
-"name": "right temporal bone",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 11274,
-"extentCm": [
-5.9,
-9.3,
-7.2
-],
-"center": [
--4.07,
-22.34,
--0.31
-]
-},
-{
-"id": "FMA52739",
-"name": "left temporal bone",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 11208,
-"extentCm": [
-5.9,
-9.3,
-7.2
-],
-"center": [
-4.07,
-22.34,
--0.32
-]
-},
-{
-"id": "FMA52748",
-"name": "mandible",
-"system": "skeletal",
-"faces": 9000,
-"srcFaces": 21658,
-"extentCm": [
-10.0,
-7.9,
-8.0
-],
-"center": [
--0.0,
-17.64,
-4.16
-]
-},
-{
-"id": "FMA7274",
-"name": "wall of heart",
-"system": "cardiovascular",
-"faces": 24000,
-"srcFaces": 331592,
-"extentCm": [
-11.6,
-11.0,
-10.5
-],
-"center": [
-2.21,
--6.21,
-2.42
-]
-},
-{
-"id": "FMA3736",
-"name": "ascending aorta",
-"system": "cardiovascular",
-"faces": 2156,
-"srcFaces": 2156,
-"extentCm": [
-3.5,
-3.4,
+11.7,
+3.1,
 5.1
 ],
 "center": [
-0.99,
--2.17,
-2.48
-]
+0.24,
+24.88,
+1.6
+],
+"faces": {
+"hi": 4128,
+"lo": 2800
+},
+"srcFaces": 4128
 },
 {
-"id": "FMA3768",
-"name": "arch of aorta",
-"system": "cardiovascular",
-"faces": 3282,
-"srcFaces": 3282,
+"id": "FMA10458",
+"name": "intervertebral disk of first thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
 "extentCm": [
-4.0,
-8.3,
-3.8
+3.0,
+1.9,
+1.1
 ],
 "center": [
-1.24,
-2.16,
--0.16
-]
+-0.12,
+54.95,
+-3.68
+],
+"faces": {
+"hi": 4280,
+"lo": 1250
 },
-{
-"id": "FMA3784",
-"name": "descending aorta",
-"system": "cardiovascular",
-"faces": 23808,
-"srcFaces": 23808,
-"extentCm": [
-3.1,
-8.4,
-34.3
-],
-"center": [
-1.52,
--16.75,
--0.75
-]
-},
-{
-"id": "FMA4720",
-"name": "superior vena cava",
-"system": "cardiovascular",
-"faces": 1532,
-"srcFaces": 1532,
-"extentCm": [
-2.3,
-2.4,
-3.5
-],
-"center": [
--1.47,
-0.35,
-1.78
-]
+"srcFaces": 4280
 },
 {
 "id": "FMA10951",
 "name": "inferior vena cava",
+"systems": [
+"cardiovascular"
+],
 "system": "cardiovascular",
-"faces": 7686,
-"srcFaces": 7686,
+"region": "thorax",
 "extentCm": [
 2.4,
 3.0,
@@ -950,356 +763,337 @@
 ],
 "center": [
 -1.43,
--21.82,
-2.08
-]
+26.39,
+0.87
+],
+"faces": {
+"hi": 7686,
+"lo": 1300
+},
+"srcFaces": 7686
 },
 {
-"id": "FMA66326",
-"name": "pulmonary artery",
-"system": "cardiovascular",
-"faces": 24000,
-"srcFaces": 116948,
+"id": "FMA12513",
+"name": "eyeball",
+"systems": [
+"sense",
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
 "extentCm": [
-24.7,
-16.1,
-23.3
+8.7,
+3.3,
+3.1
 ],
 "center": [
--0.02,
--4.82,
-0.57
-]
-},
-{
-"id": "FMA66643",
-"name": "pulmonary vein",
-"system": "cardiovascular",
-"faces": 24000,
-"srcFaces": 72548,
-"extentCm": [
-24.7,
-14.9,
-23.5
+0.0,
+71.03,
+4.92
 ],
-"center": [
-0.07,
--4.81,
--0.08
-]
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 16330
 },
 {
-"id": "FMA3802",
-"name": "trunk of right coronary artery",
-"system": "cardiovascular",
-"faces": 5154,
-"srcFaces": 5154,
-"extentCm": [
-4.3,
-6.9,
-7.3
+"id": "FMA12519",
+"name": "atlas",
+"systems": [
+"skeletal"
 ],
-"center": [
-0.01,
--6.46,
-3.03
-]
-},
-{
-"id": "FMA4685",
-"name": "stem of left coronary artery",
-"system": "cardiovascular",
-"faces": 252,
-"srcFaces": 252,
+"system": "skeletal",
+"region": "neck",
 "extentCm": [
-1.1,
-0.6,
-0.7
-],
-"center": [
-2.96,
--3.17,
-2.28
-]
-},
-{
-"id": "FMA3895",
-"name": "circumflex branch of left coronary artery",
-"system": "cardiovascular",
-"faces": 3542,
-"srcFaces": 3542,
-"extentCm": [
-4.3,
-5.6,
-6.9
-],
-"center": [
-5.64,
--6.71,
-1.73
-]
-},
-{
-"id": "FMA3862nsn",
-"name": "anterior interventricular branch of left coronary artery",
-"system": "cardiovascular",
-"faces": 9220,
-"srcFaces": 9220,
-"extentCm": [
-5.1,
-5.3,
-7.8
-],
-"center": [
-5.48,
--7.06,
-4.86
-]
-},
-{
-"id": "FMA3818",
-"name": "marginal branch of right coronary artery",
-"system": "cardiovascular",
-"faces": 4908,
-"srcFaces": 4908,
-"extentCm": [
-7.7,
-2.9,
-8.1
-],
-"center": [
-1.82,
--7.06,
-6.43
-]
-},
-{
-"id": "FMA4706",
-"name": "coronary sinus",
-"system": "cardiovascular",
-"faces": 1922,
-"srcFaces": 1922,
-"extentCm": [
-4.9,
-3.5,
+8.4,
+4.8,
 1.9
 ],
 "center": [
-1.95,
--8.2,
-0.07
-]
-},
-{
-"id": "FMA4707",
-"name": "great cardiac vein",
-"system": "cardiovascular",
-"faces": 7476,
-"srcFaces": 7476,
-"extentCm": [
-3.6,
-9.1,
-7.4
+0.05,
+66.38,
+-3.27
 ],
-"center": [
-5.71,
--7.25,
-2.97
-]
+"faces": {
+"hi": 6172,
+"lo": 1250
+},
+"srcFaces": 6172
 },
 {
-"id": "FMA7246",
-"name": "pulmonary valve",
-"system": "cardiovascular",
-"faces": 18202,
-"srcFaces": 18202,
-"extentCm": [
-3.2,
-3.2,
-2.0
+"id": "FMA12520",
+"name": "axis",
+"systems": [
+"skeletal"
 ],
-"center": [
-2.55,
--3.39,
-4.6
-]
-},
-{
-"id": "FMA7394",
-"name": "trachea",
-"system": "respiratory",
-"faces": 13870,
-"srcFaces": 13870,
+"system": "skeletal",
+"region": "neck",
 "extentCm": [
-2.6,
-4.2,
-11.8
+5.2,
+5.1,
+4.2
 ],
 "center": [
 0.01,
-5.89,
-0.07
-]
+65.14,
+-3.7
+],
+"faces": {
+"hi": 6870,
+"lo": 1250
+},
+"srcFaces": 6870
 },
 {
-"id": "FMA7409",
-"name": "bronchus",
-"system": "respiratory",
-"faces": 24000,
-"srcFaces": 115630,
+"id": "FMA12521",
+"name": "third cervical vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "neck",
 "extentCm": [
-24.4,
-15.6,
-24.5
+5.5,
+5.2,
+2.6
 ],
 "center": [
-0.21,
--5.16,
-0.5
-]
+0.02,
+62.84,
+-3.79
+],
+"faces": {
+"hi": 5278,
+"lo": 1250
+},
+"srcFaces": 5278
 },
 {
-"id": "FMA7333",
-"name": "upper lobe of right lung",
-"system": "respiratory",
-"faces": 24000,
-"srcFaces": 30398,
+"id": "FMA12522",
+"name": "fourth cervical vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "neck",
 "extentCm": [
-10.9,
-15.4,
-18.9
+5.6,
+5.1,
+2.4
 ],
 "center": [
--6.09,
--2.13,
-0.65
-]
+-0.01,
+61.56,
+-3.76
+],
+"faces": {
+"hi": 4224,
+"lo": 1250
+},
+"srcFaces": 4224
 },
 {
-"id": "FMA7383",
-"name": "middle lobe of right lung",
-"system": "respiratory",
-"faces": 23478,
-"srcFaces": 23478,
+"id": "FMA12523",
+"name": "fifth cervical vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "neck",
 "extentCm": [
-11.6,
-14.6,
-10.5
+5.9,
+5.5,
+2.2
 ],
 "center": [
--6.29,
--8.56,
-2.67
-]
+-0.04,
+60.31,
+-4.06
+],
+"faces": {
+"hi": 4754,
+"lo": 1250
+},
+"srcFaces": 4754
 },
 {
-"id": "FMA7337",
-"name": "lower lobe of right lung",
-"system": "respiratory",
-"faces": 24000,
-"srcFaces": 65592,
+"id": "FMA12524",
+"name": "sixth cervical vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "neck",
 "extentCm": [
-12.6,
-17.4,
-17.9
+5.9,
+6.2,
+2.4
 ],
 "center": [
--6.42,
--9.16,
-0.59
-]
+-0.02,
+58.94,
+-4.59
+],
+"faces": {
+"hi": 6350,
+"lo": 1250
+},
+"srcFaces": 6350
 },
 {
-"id": "FMA7370",
-"name": "upper lobe of left lung",
-"system": "respiratory",
-"faces": 24000,
-"srcFaces": 40652,
+"id": "FMA12525",
+"name": "seventh cervical vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "neck",
 "extentCm": [
-11.4,
-16.8,
-20.8
+6.6,
+6.8,
+2.7
 ],
 "center": [
-6.28,
--2.96,
-1.54
-]
+-0.12,
+57.62,
+-5.27
+],
+"faces": {
+"hi": 5222,
+"lo": 1250
+},
+"srcFaces": 5222
 },
 {
-"id": "FMA7371",
-"name": "lower lobe of left lung",
-"system": "respiratory",
-"faces": 24000,
-"srcFaces": 44288,
+"id": "FMA13072",
+"name": "first lumbar vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "abdomen",
 "extentCm": [
-10.9,
-17.8,
-19.3
+6.9,
+8.0,
+5.8
 ],
 "center": [
-7.14,
--8.78,
-0.88
-]
+-0.13,
+23.87,
+-4.02
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 12946
 },
 {
-"id": "FMA7131",
-"name": "esophagus",
-"system": "digestive",
-"faces": 2642,
-"srcFaces": 2642,
+"id": "FMA13073",
+"name": "second lumbar vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "abdomen",
 "extentCm": [
-2.6,
-4.5,
-24.9
+7.9,
+8.1,
+4.8
 ],
 "center": [
-0.35,
--0.82,
--1.17
-]
+-0.12,
+21.05,
+-3.53
+],
+"faces": {
+"hi": 6946,
+"lo": 1250
+},
+"srcFaces": 6946
 },
 {
-"id": "FMA7197",
-"name": "liver",
-"system": "digestive",
-"faces": 19416,
-"srcFaces": 19416,
+"id": "FMA13074",
+"name": "third lumbar vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "abdomen",
 "extentCm": [
-19.9,
-15.0,
-17.4
+8.0,
+8.3,
+4.6
 ],
 "center": [
--1.78,
--18.18,
-1.98
-]
+-0.04,
+18.1,
+-3.45
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 14750
 },
 {
-"id": "FMA7148",
-"name": "stomach",
-"system": "digestive",
-"faces": 9384,
-"srcFaces": 9384,
+"id": "FMA13075",
+"name": "fourth lumbar vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "abdomen",
 "extentCm": [
-14.2,
-11.5,
-12.0
+8.6,
+8.2,
+4.3
 ],
 "center": [
-4.4,
--17.73,
-4.03
-]
+-0.01,
+15.35,
+-3.51
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 15426
+},
+{
+"id": "FMA13076",
+"name": "fifth lumbar vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "abdomen",
+"extentCm": [
+10.1,
+8.0,
+4.9
+],
+"center": [
+-0.08,
+12.16,
+-4.02
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 17282
 },
 {
 "id": "FMA13295",
 "name": "diaphragm",
-"system": "muscular",
-"faces": 24000,
-"srcFaces": 210666,
+"systems": [
+"muscular",
+"respiratory"
+],
+"system": "respiratory",
+"region": "thorax",
 "extentCm": [
 24.3,
 16.4,
@@ -1307,33 +1101,7193 @@
 ],
 "center": [
 -0.04,
--19.81,
-1.72
-]
+28.41,
+0.51
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 210666
 },
 {
-"id": "FMA7196",
-"name": "spleen",
-"system": "lymphatic",
-"faces": 9016,
-"srcFaces": 9016,
+"id": "FMA13322",
+"name": "right clavicle",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
 "extentCm": [
-7.4,
-9.9,
-8.4
+13.9,
+10.0,
+3.5
+],
+"center": [
+-8.01,
+53.23,
+-1.28
+],
+"faces": {
+"hi": 5112,
+"lo": 1250
+},
+"srcFaces": 5112
+},
+{
+"id": "FMA13323",
+"name": "left clavicle",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+13.9,
+10.0,
+3.5
 ],
 "center": [
 8.01,
--18.61,
-0.02
-]
+53.23,
+-1.28
+],
+"faces": {
+"hi": 5140,
+"lo": 1250
+},
+"srcFaces": 5140
+},
+{
+"id": "FMA13395",
+"name": "right scapula",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+10.9,
+11.0,
+15.8
+],
+"center": [
+-11.33,
+46.36,
+-6.59
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 113256
+},
+{
+"id": "FMA13396",
+"name": "left scapula",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+10.9,
+11.0,
+15.8
+],
+"center": [
+11.34,
+46.37,
+-6.59
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 121816
+},
+{
+"id": "FMA13495",
+"name": "intervertebral disk of second thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+3.1,
+2.2,
+1.3
+],
+"center": [
+-0.13,
+53.0,
+-4.37
+],
+"faces": {
+"hi": 4970,
+"lo": 1250
+},
+"srcFaces": 4970
+},
+{
+"id": "FMA13500",
+"name": "intervertebral disk of third thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+3.0,
+2.5,
+1.2
+],
+"center": [
+-0.13,
+50.99,
+-5.16
+],
+"faces": {
+"hi": 5174,
+"lo": 1250
+},
+"srcFaces": 5174
+},
+{
+"id": "FMA13501",
+"name": "intervertebral disk of fourth thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+2.9,
+2.9,
+1.3
+],
+"center": [
+-0.11,
+48.77,
+-5.78
+],
+"faces": {
+"hi": 6308,
+"lo": 1250
+},
+"srcFaces": 6308
+},
+{
+"id": "FMA13502",
+"name": "intervertebral disk of fifth thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+2.9,
+3.1,
+1.1
+],
+"center": [
+-0.1,
+46.31,
+-6.01
+],
+"faces": {
+"hi": 7336,
+"lo": 1250
+},
+"srcFaces": 7336
+},
+{
+"id": "FMA13503",
+"name": "intervertebral disk of sixth thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+3.1,
+3.4,
+0.9
+],
+"center": [
+-0.11,
+43.71,
+-6.12
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 9058
+},
+{
+"id": "FMA13504",
+"name": "intervertebral disk of seventh thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+3.2,
+3.6,
+1.3
+],
+"center": [
+-0.11,
+40.97,
+-5.86
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 10386
+},
+{
+"id": "FMA13505",
+"name": "intervertebral disk of eighth thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+3.5,
+3.4,
+1.3
+],
+"center": [
+-0.12,
+38.37,
+-5.44
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 10202
+},
+{
+"id": "FMA13506",
+"name": "intervertebral disk of ninth thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+3.6,
+3.5,
+1.6
+],
+"center": [
+-0.01,
+35.54,
+-4.92
+],
+"faces": {
+"hi": 5040,
+"lo": 1250
+},
+"srcFaces": 5040
+},
+{
+"id": "FMA13507",
+"name": "intervertebral disk of tenth thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+3.9,
+3.6,
+1.6
+],
+"center": [
+-0.02,
+32.79,
+-4.13
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 11534
+},
+{
+"id": "FMA13508",
+"name": "intervertebral disk of eleventh thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+4.0,
+3.9,
+1.7
+],
+"center": [
+-0.05,
+29.79,
+-3.29
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 14280
+},
+{
+"id": "FMA13509",
+"name": "intervertebral disk of twelfth thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+4.3,
+3.9,
+1.8
+],
+"center": [
+0.01,
+26.63,
+-2.45
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 14538
+},
+{
+"id": "FMA13889",
+"name": "pituitary gland",
+"systems": [
+"endocrine"
+],
+"system": "endocrine",
+"region": "head",
+"extentCm": [
+1.2,
+0.9,
+1.2
+],
+"center": [
+0.0,
+72.02,
+0.46
+],
+"faces": {
+"hi": 5052,
+"lo": 1000
+},
+"srcFaces": 5052
+},
+{
+"id": "FMA13896",
+"name": "intervertebral disk of third cervical vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "neck",
+"extentCm": [
+2.3,
+1.6,
+0.8
+],
+"center": [
+-0.02,
+62.51,
+-1.96
+],
+"faces": {
+"hi": 3032,
+"lo": 1250
+},
+"srcFaces": 3032
+},
+{
+"id": "FMA13897",
+"name": "intervertebral disk of fourth cervical vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "neck",
+"extentCm": [
+2.6,
+1.5,
+1.1
+],
+"center": [
+-0.02,
+60.89,
+-2.01
+],
+"faces": {
+"hi": 3516,
+"lo": 1250
+},
+"srcFaces": 3516
+},
+{
+"id": "FMA13898",
+"name": "intervertebral disk of fifth cervical vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "neck",
+"extentCm": [
+2.8,
+1.5,
+1.2
+],
+"center": [
+-0.13,
+59.36,
+-2.2
+],
+"faces": {
+"hi": 3444,
+"lo": 1250
+},
+"srcFaces": 3444
+},
+{
+"id": "FMA13899",
+"name": "intervertebral disk of sixth cervical vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "neck",
+"extentCm": [
+2.8,
+1.7,
+1.1
+],
+"center": [
+-0.08,
+57.95,
+-2.61
+],
+"faces": {
+"hi": 3238,
+"lo": 1250
+},
+"srcFaces": 3238
+},
+{
+"id": "FMA13900",
+"name": "intervertebral disk of seventh cervical vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "neck",
+"extentCm": [
+3.0,
+1.7,
+1.2
+],
+"center": [
+-0.13,
+56.62,
+-3.07
+],
+"faces": {
+"hi": 3912,
+"lo": 1250
+},
+"srcFaces": 3912
+},
+{
+"id": "FMA14331",
+"name": "splenic vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+10.8,
+4.7,
+3.2
+],
+"center": [
+4.22,
+27.16,
+-0.14
+],
+"faces": {
+"hi": 1352,
+"lo": 1300
+},
+"srcFaces": 1352
+},
+{
+"id": "FMA14332",
+"name": "superior mesenteric vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+1.0,
+2.5,
+2.3
+],
+"center": [
+-0.18,
+23.83,
+2.83
+],
+"faces": {
+"hi": 202,
+"lo": 202
+},
+"srcFaces": 202
+},
+{
+"id": "FMA14335",
+"name": "right renal vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+5.2,
+4.6,
+1.8
+],
+"center": [
+-3.95,
+23.28,
+-0.58
+],
+"faces": {
+"hi": 1538,
+"lo": 1300
+},
+"srcFaces": 1538
+},
+{
+"id": "FMA14336",
+"name": "left renal vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+6.3,
+5.4,
+2.5
+],
+"center": [
+1.7,
+23.82,
+-0.34
+],
+"faces": {
+"hi": 574,
+"lo": 574
+},
+"srcFaces": 574
+},
+{
+"id": "FMA14542",
+"name": "appendix",
+"systems": [
+"alimentary"
+],
+"system": "alimentary",
+"region": "pelvis",
+"extentCm": [
+4.8,
+1.1,
+1.7
+],
+"center": [
+-5.91,
+8.12,
+2.13
+],
+"faces": {
+"hi": 690,
+"lo": 690
+},
+"srcFaces": 690
+},
+{
+"id": "FMA14543nsn",
+"name": "colon",
+"systems": [
+"alimentary"
+],
+"system": "alimentary",
+"region": "abdomen",
+"extentCm": [
+21.8,
+12.7,
+24.1
+],
+"center": [
+0.25,
+14.97,
+1.54
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 69516
+},
+{
+"id": "FMA14544",
+"name": "rectum",
+"systems": [
+"alimentary"
+],
+"system": "alimentary",
+"region": "abdomen",
+"extentCm": [
+4.3,
+6.1,
+13.2
+],
+"center": [
+-0.01,
+0.51,
+-5.43
+],
+"faces": {
+"hi": 8824,
+"lo": 2800
+},
+"srcFaces": 8824
+},
+{
+"id": "FMA14749",
+"name": "superior mesenteric artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+0.9,
+3.7,
+2.7
+],
+"center": [
+0.75,
+23.95,
+2.34
+],
+"faces": {
+"hi": 350,
+"lo": 350
+},
+"srcFaces": 350
+},
+{
+"id": "FMA14750",
+"name": "inferior mesenteric artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+1.0,
+2.4,
+5.4
+],
+"center": [
+0.84,
+16.46,
+2.6
+],
+"faces": {
+"hi": 602,
+"lo": 602
+},
+"srcFaces": 602
+},
+{
+"id": "FMA14752",
+"name": "right renal artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+7.4,
+4.4,
+2.2
+],
+"center": [
+-2.08,
+23.79,
+-0.92
+],
+"faces": {
+"hi": 1754,
+"lo": 1300
+},
+"srcFaces": 1754
+},
+{
+"id": "FMA14753",
+"name": "left renal artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+4.7,
+4.2,
+2.8
+],
+"center": [
+3.03,
+24.35,
+-0.79
+],
+"faces": {
+"hi": 1308,
+"lo": 1300
+},
+"srcFaces": 1308
+},
+{
+"id": "FMA14765",
+"name": "right common iliac artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+5.0,
+2.0,
+6.0
+],
+"center": [
+-1.23,
+12.95,
+1.02
+],
+"faces": {
+"hi": 896,
+"lo": 896
+},
+"srcFaces": 896
+},
+{
+"id": "FMA14766",
+"name": "left common iliac artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+3.9,
+2.3,
+6.4
+],
+"center": [
+1.9,
+12.78,
+0.89
+],
+"faces": {
+"hi": 806,
+"lo": 806
+},
+"srcFaces": 806
+},
+{
+"id": "FMA14768",
+"name": "left gastric artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+1.2,
+1.3,
+0.8
+],
+"center": [
+0.79,
+26.76,
+2.71
+],
+"faces": {
+"hi": 232,
+"lo": 232
+},
+"srcFaces": 232
+},
+{
+"id": "FMA14771",
+"name": "common hepatic artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+2.0,
+1.7,
+3.1
+],
+"center": [
+-0.47,
+27.71,
+2.69
+],
+"faces": {
+"hi": 808,
+"lo": 808
+},
+"srcFaces": 808
+},
+{
+"id": "FMA14773",
+"name": "splenic artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+8.8,
+5.3,
+3.3
+],
+"center": [
+4.26,
+27.73,
+-0.01
+],
+"faces": {
+"hi": 3326,
+"lo": 1300
+},
+"srcFaces": 3326
+},
+{
+"id": "FMA15571",
+"name": "right ureter",
+"systems": [
+"urinary"
+],
+"system": "urinary",
+"region": "abdomen",
+"extentCm": [
+6.0,
+7.1,
+27.7
+],
+"center": [
+-4.53,
+13.45,
+-1.91
+],
+"faces": {
+"hi": 2210,
+"lo": 2000
+},
+"srcFaces": 2210
+},
+{
+"id": "FMA15572",
+"name": "left ureter",
+"systems": [
+"urinary"
+],
+"system": "urinary",
+"region": "abdomen",
+"extentCm": [
+5.6,
+7.4,
+28.7
+],
+"center": [
+4.26,
+14.08,
+-2.12
+],
+"faces": {
+"hi": 2226,
+"lo": 2000
+},
+"srcFaces": 2226
+},
+{
+"id": "FMA15629",
+"name": "right adrenal gland",
+"systems": [
+"endocrine"
+],
+"system": "endocrine",
+"region": "abdomen",
+"extentCm": [
+3.5,
+2.5,
+4.5
+],
+"center": [
+-4.06,
+27.56,
+-4.2
+],
+"faces": {
+"hi": 6000,
+"lo": 1000
+},
+"srcFaces": 9874
+},
+{
+"id": "FMA15630",
+"name": "left adrenal gland",
+"systems": [
+"endocrine"
+],
+"system": "endocrine",
+"region": "abdomen",
+"extentCm": [
+3.1,
+3.3,
+5.5
+],
+"center": [
+3.49,
+28.74,
+-3.72
+],
+"faces": {
+"hi": 6000,
+"lo": 1000
+},
+"srcFaces": 19788
+},
+{
+"id": "FMA15900",
+"name": "urinary bladder",
+"systems": [
+"urinary"
+],
+"system": "urinary",
+"region": "abdomen",
+"extentCm": [
+7.3,
+8.3,
+5.2
+],
+"center": [
+0.0,
+-0.17,
+-1.24
+],
+"faces": {
+"hi": 4016,
+"lo": 2000
+},
+"srcFaces": 4016
+},
+{
+"id": "FMA16033",
+"name": "intervertebral disk of first lumbar vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "abdomen",
+"extentCm": [
+4.2,
+3.7,
+1.5
+],
+"center": [
+0.01,
+23.53,
+-1.65
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 14152
+},
+{
+"id": "FMA16034",
+"name": "intervertebral disk of second lumbar vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "abdomen",
+"extentCm": [
+4.5,
+3.7,
+1.0
+],
+"center": [
+0.03,
+20.24,
+-1.25
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 13602
+},
+{
+"id": "FMA16035",
+"name": "intervertebral disk of third lumbar vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "abdomen",
+"extentCm": [
+4.5,
+3.7,
+1.3
+],
+"center": [
+0.01,
+16.71,
+-1.22
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 14270
+},
+{
+"id": "FMA16036",
+"name": "intervertebral disk of fourth lumbar vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "abdomen",
+"extentCm": [
+5.0,
+3.8,
+1.9
+],
+"center": [
+0.06,
+13.44,
+-1.72
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 14490
+},
+{
+"id": "FMA16037",
+"name": "intervertebral disk of fifth lumbar vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "abdomen",
+"extentCm": [
+5.2,
+3.9,
+2.9
+],
+"center": [
+0.15,
+10.14,
+-2.66
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 16178
+},
+{
+"id": "FMA16202",
+"name": "sacrum",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "pelvis",
+"extentCm": [
+12.2,
+8.9,
+14.5
+],
+"center": [
+0.16,
+4.63,
+-5.96
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 44416
+},
+{
+"id": "FMA16586",
+"name": "right hip bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "pelvis",
+"extentCm": [
+12.8,
+13.8,
+20.8
+],
+"center": [
+-6.67,
+4.58,
+-2.67
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 9716
+},
+{
+"id": "FMA16587",
+"name": "left hip bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "pelvis",
+"extentCm": [
+12.8,
+13.8,
+20.8
+],
+"center": [
+6.87,
+4.63,
+-2.67
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 9470
+},
+{
+"id": "FMA18247",
+"name": "glans penis",
+"systems": [
+"genital"
+],
+"system": "genital",
+"region": "pelvis",
+"extentCm": [
+3.0,
+2.5,
+3.1
+],
+"center": [
+0.0,
+-9.41,
+7.88
+],
+"faces": {
+"hi": 5252,
+"lo": 1400
+},
+"srcFaces": 5252
+},
+{
+"id": "FMA18256",
+"name": "right epididymis",
+"systems": [
+"genital"
+],
+"system": "genital",
+"region": "pelvis",
+"extentCm": [
+1.1,
+2.0,
+2.5
+],
+"center": [
+-2.09,
+-10.41,
+3.96
+],
+"faces": {
+"hi": 120,
+"lo": 120
+},
+"srcFaces": 120
+},
+{
+"id": "FMA18257",
+"name": "left epididymis",
+"systems": [
+"genital"
+],
+"system": "genital",
+"region": "pelvis",
+"extentCm": [
+1.1,
+2.0,
+2.6
+],
+"center": [
+1.92,
+-10.48,
+3.97
+],
+"faces": {
+"hi": 484,
+"lo": 484
+},
+"srcFaces": 484
+},
+{
+"id": "FMA18806",
+"name": "right external iliac artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "pelvis",
+"extentCm": [
+2.6,
+5.7,
+9.5
+],
+"center": [
+-3.98,
+5.71,
+2.16
+],
+"faces": {
+"hi": 1344,
+"lo": 1300
+},
+"srcFaces": 1344
+},
+{
+"id": "FMA18807",
+"name": "left external iliac artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "pelvis",
+"extentCm": [
+2.7,
+6.2,
+9.1
+],
+"center": [
+4.15,
+5.5,
+1.82
+],
+"faces": {
+"hi": 1288,
+"lo": 1288
+},
+"srcFaces": 1288
+},
+{
+"id": "FMA18809",
+"name": "right internal iliac artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+1.2,
+8.3,
+6.2
+],
+"center": [
+-2.55,
+7.28,
+-3.09
+],
+"faces": {
+"hi": 458,
+"lo": 458
+},
+"srcFaces": 458
+},
+{
+"id": "FMA18810",
+"name": "left internal iliac artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+1.5,
+9.0,
+6.5
+],
+"center": [
+2.73,
+7.19,
+-3.77
+],
+"faces": {
+"hi": 500,
+"lo": 500
+},
+"srcFaces": 500
+},
+{
+"id": "FMA18885",
+"name": "right external iliac vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "pelvis",
+"extentCm": [
+2.1,
+6.2,
+9.1
+],
+"center": [
+-3.16,
+5.48,
+1.31
+],
+"faces": {
+"hi": 1326,
+"lo": 1300
+},
+"srcFaces": 1326
+},
+{
+"id": "FMA18886",
+"name": "left external iliac vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "pelvis",
+"extentCm": [
+3.0,
+7.0,
+9.0
+],
+"center": [
+2.93,
+5.42,
+0.91
+],
+"faces": {
+"hi": 1448,
+"lo": 1300
+},
+"srcFaces": 1448
+},
+{
+"id": "FMA18887",
+"name": "right internal iliac vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+0.9,
+6.3,
+5.8
+],
+"center": [
+-2.62,
+7.29,
+-3.71
+],
+"faces": {
+"hi": 530,
+"lo": 530
+},
+"srcFaces": 530
+},
+{
+"id": "FMA18888",
+"name": "left internal iliac vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+1.2,
+6.1,
+5.9
+],
+"center": [
+2.07,
+7.3,
+-3.79
+],
+"faces": {
+"hi": 478,
+"lo": 478
+},
+"srcFaces": 478
+},
+{
+"id": "FMA19235",
+"name": "right deferent duct",
+"systems": [
+"genital"
+],
+"system": "genital",
+"region": "abdomen",
+"extentCm": [
+7.6,
+10.3,
+16.7
+],
+"center": [
+-4.09,
+-3.93,
+-0.65
+],
+"faces": {
+"hi": 1504,
+"lo": 1400
+},
+"srcFaces": 1504
+},
+{
+"id": "FMA19236",
+"name": "left deferent duct",
+"systems": [
+"genital"
+],
+"system": "genital",
+"region": "abdomen",
+"extentCm": [
+7.6,
+10.3,
+16.6
+],
+"center": [
+4.09,
+-3.92,
+-0.65
+],
+"faces": {
+"hi": 1498,
+"lo": 1400
+},
+"srcFaces": 1498
+},
+{
+"id": "FMA19387",
+"name": "right seminal vesicle",
+"systems": [
+"genital"
+],
+"system": "genital",
+"region": "abdomen",
+"extentCm": [
+3.2,
+2.0,
+3.0
+],
+"center": [
+-1.88,
+-1.34,
+-4.48
+],
+"faces": {
+"hi": 1084,
+"lo": 1084
+},
+"srcFaces": 1084
+},
+{
+"id": "FMA19388",
+"name": "left seminal vesicle",
+"systems": [
+"genital"
+],
+"system": "genital",
+"region": "abdomen",
+"extentCm": [
+3.2,
+2.0,
+3.0
+],
+"center": [
+1.89,
+-1.33,
+-4.48
+],
+"faces": {
+"hi": 1080,
+"lo": 1080
+},
+"srcFaces": 1080
+},
+{
+"id": "FMA19617nsn",
+"name": "corpus spongiosum of penis",
+"systems": [
+"genital"
+],
+"system": "genital",
+"region": "pelvis",
+"extentCm": [
+2.2,
+11.2,
+7.1
+],
+"center": [
+0.0,
+-7.24,
+2.14
+],
+"faces": {
+"hi": 2202,
+"lo": 1400
+},
+"srcFaces": 2202
+},
+{
+"id": "FMA19618",
+"name": "corpus cavernosum of penis",
+"systems": [
+"genital"
+],
+"system": "genital",
+"region": "pelvis",
+"extentCm": [
+6.4,
+13.1,
+8.1
+],
+"center": [
+-0.0,
+-6.83,
+2.04
+],
+"faces": {
+"hi": 4860,
+"lo": 1400
+},
+"srcFaces": 4860
+},
+{
+"id": "FMA19667",
+"name": "urethra",
+"systems": [
+"urinary"
+],
+"system": "urinary",
+"region": "pelvis",
+"extentCm": [
+1.6,
+12.2,
+11.4
+],
+"center": [
+0.01,
+-6.31,
+1.41
+],
+"faces": {
+"hi": 1186,
+"lo": 1186
+},
+"srcFaces": 1186
+},
+{
+"id": "FMA21387",
+"name": "right common iliac vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+3.0,
+3.1,
+6.3
+],
+"center": [
+-1.81,
+12.8,
+0.28
+],
+"faces": {
+"hi": 886,
+"lo": 886
+},
+"srcFaces": 886
+},
+{
+"id": "FMA21388",
+"name": "left common iliac vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "abdomen",
+"extentCm": [
+4.3,
+3.4,
+6.5
+],
+"center": [
+0.49,
+12.73,
+0.13
+],
+"faces": {
+"hi": 992,
+"lo": 992
+},
+"srcFaces": 992
+},
+{
+"id": "FMA21930",
+"name": "external anal sphincter",
+"systems": [
+"alimentary",
+"genital",
+"muscular"
+],
+"system": "alimentary",
+"region": "pelvis",
+"extentCm": [
+2.3,
+2.2,
+2.1
+],
+"center": [
+0.0,
+-4.48,
+-6.67
+],
+"faces": {
+"hi": 3668,
+"lo": 2800
+},
+"srcFaces": 3668
+},
+{
+"id": "FMA230986",
+"name": "middle phalanx of right little toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+0.8,
+0.8,
+0.6
+],
+"center": [
+-14.05,
+-81.75,
+6.92
+],
+"faces": {
+"hi": 294,
+"lo": 294
+},
+"srcFaces": 294
+},
+{
+"id": "FMA230988",
+"name": "middle phalanx of left little toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+0.8,
+0.8,
+0.6
+],
+"center": [
+14.06,
+-81.76,
+6.92
+],
+"faces": {
+"hi": 302,
+"lo": 302
+},
+"srcFaces": 302
+},
+{
+"id": "FMA23130",
+"name": "right humerus",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+10.1,
+5.0,
+30.7
+],
+"center": [
+-19.04,
+37.62,
+-3.78
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 16268
+},
+{
+"id": "FMA23131",
+"name": "left humerus",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+10.1,
+5.0,
+30.7
+],
+"center": [
+19.05,
+37.62,
+-3.78
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 16492
+},
+{
+"id": "FMA23464",
+"name": "right radius",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+6.0,
+6.7,
+22.9
+],
+"center": [
+-24.96,
+11.37,
+-1.93
+],
+"faces": {
+"hi": 2804,
+"lo": 1250
+},
+"srcFaces": 2804
+},
+{
+"id": "FMA23465",
+"name": "left radius",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+6.0,
+6.7,
+22.9
+],
+"center": [
+24.96,
+11.37,
+-1.93
+],
+"faces": {
+"hi": 2714,
+"lo": 1250
+},
+"srcFaces": 2714
+},
+{
+"id": "FMA23467",
+"name": "right ulna",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+5.1,
+8.0,
+24.8
+],
+"center": [
+-22.2,
+12.21,
+-2.95
+],
+"faces": {
+"hi": 3592,
+"lo": 1250
+},
+"srcFaces": 3592
+},
+{
+"id": "FMA23468",
+"name": "left ulna",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+5.1,
+8.0,
+24.8
+],
+"center": [
+22.21,
+12.21,
+-2.95
+],
+"faces": {
+"hi": 3538,
+"lo": 1250
+},
+"srcFaces": 3538
+},
+{
+"id": "FMA23707",
+"name": "interosseous membrane of right forearm",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+2.2,
+4.8,
+15.6
+],
+"center": [
+-23.98,
+9.29,
+-1.93
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 14414
+},
+{
+"id": "FMA23708",
+"name": "interosseous membrane of left forearm",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+2.2,
+4.8,
+15.6
+],
+"center": [
+23.98,
+9.28,
+-1.92
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 13808
+},
+{
+"id": "FMA23725",
+"name": "right trapezoid",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.1,
+1.5,
+1.3
+],
+"center": [
+-26.77,
+-1.77,
+0.76
+],
+"faces": {
+"hi": 616,
+"lo": 616
+},
+"srcFaces": 616
+},
+{
+"id": "FMA23938",
+"name": "middle phalanx of left index finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.5,
+2.1,
+2.1
+],
+"center": [
+30.17,
+-12.56,
+4.82
+],
+"faces": {
+"hi": 1138,
+"lo": 1138
+},
+"srcFaces": 1138
+},
+{
+"id": "FMA23940",
+"name": "middle phalanx of left middle finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.4,
+2.3,
+2.5
+],
+"center": [
+27.34,
+-13.16,
+5.59
+],
+"faces": {
+"hi": 1496,
+"lo": 1250
+},
+"srcFaces": 1496
+},
+{
+"id": "FMA23942",
+"name": "middle phalanx of left ring finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.2,
+2.4,
+2.4
+],
+"center": [
+24.86,
+-12.5,
+5.51
+],
+"faces": {
+"hi": 1344,
+"lo": 1250
+},
+"srcFaces": 1344
+},
+{
+"id": "FMA23944",
+"name": "middle phalanx of left little finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.2,
+1.7,
+2.0
+],
+"center": [
+22.47,
+-10.94,
+4.97
+],
+"faces": {
+"hi": 884,
+"lo": 884
+},
+"srcFaces": 884
+},
+{
+"id": "FMA23951",
+"name": "distal phalanx of left thumb",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.4,
+1.6,
+2.3
+],
+"center": [
+31.71,
+-7.6,
+5.18
+],
+"faces": {
+"hi": 988,
+"lo": 988
+},
+"srcFaces": 988
+},
+{
+"id": "FMA23953",
+"name": "distal phalanx of left index finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.0,
+1.7,
+1.4
+],
+"center": [
+30.63,
+-13.8,
+6.47
+],
+"faces": {
+"hi": 650,
+"lo": 650
+},
+"srcFaces": 650
+},
+{
+"id": "FMA23955",
+"name": "distal phalanx of left middle finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.0,
+1.7,
+1.4
+],
+"center": [
+27.62,
+-14.7,
+7.33
+],
+"faces": {
+"hi": 634,
+"lo": 634
+},
+"srcFaces": 634
+},
+{
+"id": "FMA23957",
+"name": "distal phalanx of left ring finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+0.8,
+1.6,
+0.9
+],
+"center": [
+24.95,
+-13.74,
+7.3
+],
+"faces": {
+"hi": 448,
+"lo": 448
+},
+"srcFaces": 448
+},
+{
+"id": "FMA23959",
+"name": "distal phalanx of left little finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+0.8,
+1.4,
+1.3
+],
+"center": [
+22.31,
+-12.38,
+6.19
+],
+"faces": {
+"hi": 454,
+"lo": 454
+},
+"srcFaces": 454
+},
+{
+"id": "FMA24435",
+"name": "right scaphoid",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+2.4,
+1.5,
+1.6
+],
+"center": [
+-26.12,
+-0.27,
+0.56
+],
+"faces": {
+"hi": 1074,
+"lo": 1074
+},
+"srcFaces": 1074
+},
+{
+"id": "FMA24436",
+"name": "left scaphoid",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+2.4,
+1.5,
+1.6
+],
+"center": [
+26.12,
+-0.27,
+0.56
+],
+"faces": {
+"hi": 1070,
+"lo": 1070
+},
+"srcFaces": 1070
+},
+{
+"id": "FMA24437",
+"name": "right lunate",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.7,
+1.7,
+1.3
+],
+"center": [
+-24.45,
+-0.31,
+0.54
+],
+"faces": {
+"hi": 864,
+"lo": 864
+},
+"srcFaces": 864
+},
+{
+"id": "FMA24438",
+"name": "left lunate",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.7,
+1.7,
+1.3
+],
+"center": [
+24.45,
+-0.31,
+0.54
+],
+"faces": {
+"hi": 866,
+"lo": 866
+},
+"srcFaces": 866
+},
+{
+"id": "FMA24439",
+"name": "right triquetral",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.1,
+1.6,
+1.4
+],
+"center": [
+-23.72,
+-1.1,
+0.87
+],
+"faces": {
+"hi": 704,
+"lo": 704
+},
+"srcFaces": 704
+},
+{
+"id": "FMA24440",
+"name": "left triquetral",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.1,
+1.6,
+1.4
+],
+"center": [
+23.71,
+-1.1,
+0.87
+],
+"faces": {
+"hi": 698,
+"lo": 698
+},
+"srcFaces": 698
+},
+{
+"id": "FMA24441",
+"name": "right pisiform",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+0.9,
+1.1,
+1.2
+],
+"center": [
+-23.6,
+-1.12,
+1.89
+],
+"faces": {
+"hi": 396,
+"lo": 396
+},
+"srcFaces": 396
+},
+{
+"id": "FMA24442",
+"name": "left pisiform",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+0.9,
+1.1,
+1.2
+],
+"center": [
+23.6,
+-1.12,
+1.89
+],
+"faces": {
+"hi": 396,
+"lo": 396
+},
+"srcFaces": 396
+},
+{
+"id": "FMA24443",
+"name": "right trapezium",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.7,
+1.7,
+2.0
+],
+"center": [
+-27.33,
+-1.09,
+1.27
+],
+"faces": {
+"hi": 1026,
+"lo": 1026
+},
+"srcFaces": 1026
+},
+{
+"id": "FMA24444",
+"name": "left trapezium",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.7,
+1.7,
+2.0
+],
+"center": [
+27.33,
+-1.1,
+1.27
+],
+"faces": {
+"hi": 1058,
+"lo": 1058
+},
+"srcFaces": 1058
+},
+{
+"id": "FMA24445",
+"name": "left trapezoid",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.1,
+1.5,
+1.3
+],
+"center": [
+26.77,
+-1.77,
+0.76
+],
+"faces": {
+"hi": 612,
+"lo": 612
+},
+"srcFaces": 612
+},
+{
+"id": "FMA24446",
+"name": "right capitate",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.6,
+1.8,
+2.3
+],
+"center": [
+-25.64,
+-1.34,
+0.56
+],
+"faces": {
+"hi": 1284,
+"lo": 1250
+},
+"srcFaces": 1284
+},
+{
+"id": "FMA24447",
+"name": "left capitate",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.6,
+1.8,
+2.3
+],
+"center": [
+25.63,
+-1.34,
+0.56
+],
+"faces": {
+"hi": 1278,
+"lo": 1250
+},
+"srcFaces": 1278
+},
+{
+"id": "FMA24448",
+"name": "right hamate",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.6,
+2.3,
+2.0
+],
+"center": [
+-24.41,
+-1.58,
+0.92
+],
+"faces": {
+"hi": 1150,
+"lo": 1150
+},
+"srcFaces": 1150
+},
+{
+"id": "FMA24449",
+"name": "left hamate",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.6,
+2.3,
+1.9
+],
+"center": [
+24.41,
+-1.58,
+0.92
+],
+"faces": {
+"hi": 1130,
+"lo": 1130
+},
+"srcFaces": 1130
+},
+{
+"id": "FMA24450",
+"name": "proximal phalanx of right thumb",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+2.0,
+2.2,
+3.2
+],
+"center": [
+-30.87,
+-5.54,
+4.02
+],
+"faces": {
+"hi": 1368,
+"lo": 1250
+},
+"srcFaces": 1368
+},
+{
+"id": "FMA24451",
+"name": "proximal phalanx of right index finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+2.2,
+2.3,
+3.8
+],
+"center": [
+-29.18,
+-10.22,
+3.21
+],
+"faces": {
+"hi": 1664,
+"lo": 1250
+},
+"srcFaces": 1664
+},
+{
+"id": "FMA24452",
+"name": "proximal phalanx of right middle finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.8,
+2.9,
+4.1
+],
+"center": [
+-26.83,
+-10.21,
+3.63
+],
+"faces": {
+"hi": 1968,
+"lo": 1250
+},
+"srcFaces": 1968
+},
+{
+"id": "FMA24453",
+"name": "proximal phalanx of right ring finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.4,
+2.6,
+3.9
+],
+"center": [
+-24.71,
+-9.72,
+3.53
+],
+"faces": {
+"hi": 1620,
+"lo": 1250
+},
+"srcFaces": 1620
+},
+{
+"id": "FMA24454",
+"name": "proximal phalanx of right little finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.5,
+2.1,
+3.3
+],
+"center": [
+-22.93,
+-8.7,
+3.56
+],
+"faces": {
+"hi": 1208,
+"lo": 1208
+},
+"srcFaces": 1208
+},
+{
+"id": "FMA24455",
+"name": "middle phalanx of right index finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.5,
+2.1,
+2.1
+],
+"center": [
+-30.17,
+-12.56,
+4.82
+],
+"faces": {
+"hi": 1140,
+"lo": 1140
+},
+"srcFaces": 1140
+},
+{
+"id": "FMA24456",
+"name": "middle phalanx of right middle finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.4,
+2.3,
+2.5
+],
+"center": [
+-27.34,
+-13.16,
+5.59
+],
+"faces": {
+"hi": 1476,
+"lo": 1250
+},
+"srcFaces": 1476
+},
+{
+"id": "FMA24457",
+"name": "middle phalanx of right ring finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.2,
+2.4,
+2.4
+],
+"center": [
+-24.86,
+-12.5,
+5.51
+],
+"faces": {
+"hi": 1350,
+"lo": 1250
+},
+"srcFaces": 1350
+},
+{
+"id": "FMA24458",
+"name": "middle phalanx of right little finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.2,
+1.7,
+2.0
+],
+"center": [
+-22.47,
+-10.94,
+4.97
+],
+"faces": {
+"hi": 900,
+"lo": 900
+},
+"srcFaces": 900
+},
+{
+"id": "FMA24459",
+"name": "distal phalanx of right thumb",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.4,
+1.6,
+2.3
+],
+"center": [
+-31.71,
+-7.6,
+5.18
+],
+"faces": {
+"hi": 1040,
+"lo": 1040
+},
+"srcFaces": 1040
+},
+{
+"id": "FMA24460",
+"name": "distal phalanx of right index finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.0,
+1.7,
+1.4
+],
+"center": [
+-30.63,
+-13.8,
+6.47
+],
+"faces": {
+"hi": 656,
+"lo": 656
+},
+"srcFaces": 656
+},
+{
+"id": "FMA24461",
+"name": "distal phalanx of right middle finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.0,
+1.7,
+1.4
+],
+"center": [
+-27.62,
+-14.7,
+7.33
+],
+"faces": {
+"hi": 640,
+"lo": 640
+},
+"srcFaces": 640
+},
+{
+"id": "FMA24462",
+"name": "distal phalanx of right ring finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+0.8,
+1.6,
+0.9
+],
+"center": [
+-24.95,
+-13.74,
+7.31
+],
+"faces": {
+"hi": 452,
+"lo": 452
+},
+"srcFaces": 452
+},
+{
+"id": "FMA24463",
+"name": "distal phalanx of right little finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+0.8,
+1.4,
+1.3
+],
+"center": [
+-22.3,
+-12.38,
+6.19
+],
+"faces": {
+"hi": 466,
+"lo": 466
+},
+"srcFaces": 466
+},
+{
+"id": "FMA24464",
+"name": "right first metacarpal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+3.8,
+3.1,
+3.7
+],
+"center": [
+-29.1,
+-2.79,
+2.51
+],
+"faces": {
+"hi": 2434,
+"lo": 1250
+},
+"srcFaces": 2434
+},
+{
+"id": "FMA24465",
+"name": "left first metacarpal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+3.8,
+3.1,
+3.7
+],
+"center": [
+29.1,
+-2.79,
+2.51
+],
+"faces": {
+"hi": 2480,
+"lo": 1250
+},
+"srcFaces": 2480
+},
+{
+"id": "FMA24466",
+"name": "right second metacarpal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+3.1,
+2.6,
+6.8
+],
+"center": [
+-27.72,
+-5.38,
+1.65
+],
+"faces": {
+"hi": 3218,
+"lo": 1250
+},
+"srcFaces": 3218
+},
+{
+"id": "FMA24467",
+"name": "left second metacarpal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+3.1,
+2.6,
+6.8
+],
+"center": [
+27.72,
+-5.38,
+1.65
+],
+"faces": {
+"hi": 3264,
+"lo": 1250
+},
+"srcFaces": 3264
+},
+{
+"id": "FMA24468",
+"name": "right third metacarpal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+2.0,
+3.1,
+6.5
+],
+"center": [
+-26.24,
+-5.38,
+1.42
+],
+"faces": {
+"hi": 3018,
+"lo": 1250
+},
+"srcFaces": 3018
+},
+{
+"id": "FMA24469",
+"name": "left third metacarpal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+2.0,
+3.1,
+6.5
+],
+"center": [
+26.24,
+-5.38,
+1.42
+],
+"faces": {
+"hi": 3040,
+"lo": 1250
+},
+"srcFaces": 3040
+},
+{
+"id": "FMA24470",
+"name": "right fourth metacarpal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.3,
+2.6,
+6.0
+],
+"center": [
+-24.76,
+-5.16,
+1.55
+],
+"faces": {
+"hi": 2306,
+"lo": 1250
+},
+"srcFaces": 2306
+},
+{
+"id": "FMA24471",
+"name": "left fourth metacarpal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.3,
+2.6,
+6.0
+],
+"center": [
+24.76,
+-5.16,
+1.56
+],
+"faces": {
+"hi": 2270,
+"lo": 1250
+},
+"srcFaces": 2270
+},
+{
+"id": "FMA24472",
+"name": "right fifth metacarpal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+2.0,
+2.5,
+5.5
+],
+"center": [
+-23.53,
+-4.72,
+1.88
+],
+"faces": {
+"hi": 2178,
+"lo": 1250
+},
+"srcFaces": 2178
+},
+{
+"id": "FMA24473",
+"name": "left fifth metacarpal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+2.0,
+2.5,
+5.5
+],
+"center": [
+23.53,
+-4.73,
+1.88
+],
+"faces": {
+"hi": 2146,
+"lo": 1250
+},
+"srcFaces": 2146
+},
+{
+"id": "FMA24474",
+"name": "right femur",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+11.1,
+7.6,
+44.0
+],
+"center": [
+-8.84,
+-19.4,
+-3.15
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 12990
+},
+{
+"id": "FMA24475",
+"name": "left femur",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+11.1,
+7.6,
+44.0
+],
+"center": [
+8.84,
+-19.4,
+-3.16
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 13202
+},
+{
+"id": "FMA24477",
+"name": "right tibia",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+7.6,
+6.6,
+34.7
+],
+"center": [
+-7.63,
+-58.42,
+-3.99
+],
+"faces": {
+"hi": 6850,
+"lo": 1250
+},
+"srcFaces": 6850
+},
+{
+"id": "FMA24478",
+"name": "left tibia",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+7.6,
+6.6,
+34.7
+],
+"center": [
+7.63,
+-58.42,
+-3.99
+],
+"faces": {
+"hi": 6822,
+"lo": 1250
+},
+"srcFaces": 6822
+},
+{
+"id": "FMA24480",
+"name": "right fibula",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+3.4,
+3.2,
+35.1
+],
+"center": [
+-10.91,
+-60.12,
+-5.37
+],
+"faces": {
+"hi": 4622,
+"lo": 1250
+},
+"srcFaces": 4622
+},
+{
+"id": "FMA24481",
+"name": "left fibula",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+3.4,
+3.2,
+35.1
+],
+"center": [
+10.91,
+-60.12,
+-5.38
+],
+"faces": {
+"hi": 4544,
+"lo": 1250
+},
+"srcFaces": 4544
+},
+{
+"id": "FMA24482",
+"name": "right talus",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+4.1,
+5.7,
+3.5
+],
+"center": [
+-7.6,
+-76.46,
+-4.72
+],
+"faces": {
+"hi": 5962,
+"lo": 1250
+},
+"srcFaces": 5962
+},
+{
+"id": "FMA24483",
+"name": "left talus",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+4.1,
+5.7,
+3.5
+],
+"center": [
+7.6,
+-76.46,
+-4.72
+],
+"faces": {
+"hi": 5924,
+"lo": 1250
+},
+"srcFaces": 5924
+},
+{
+"id": "FMA24486",
+"name": "right patella",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+4.2,
+2.2,
+4.0
+],
+"center": [
+-8.36,
+-40.01,
+-0.47
+],
+"faces": {
+"hi": 1334,
+"lo": 1250
+},
+"srcFaces": 1334
+},
+{
+"id": "FMA24487",
+"name": "left patella",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+4.2,
+2.2,
+4.0
+],
+"center": [
+8.36,
+-40.01,
+-0.47
+],
+"faces": {
+"hi": 1338,
+"lo": 1250
+},
+"srcFaces": 1338
+},
+{
+"id": "FMA24497",
+"name": "right calcaneus",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+4.6,
+7.3,
+5.0
+],
+"center": [
+-7.97,
+-79.44,
+-6.39
+],
+"faces": {
+"hi": 5448,
+"lo": 1250
+},
+"srcFaces": 5448
+},
+{
+"id": "FMA24498",
+"name": "left calcaneus",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+4.6,
+7.3,
+5.0
+],
+"center": [
+7.98,
+-79.44,
+-6.39
+],
+"faces": {
+"hi": 5652,
+"lo": 1250
+},
+"srcFaces": 5652
+},
+{
+"id": "FMA24500",
+"name": "navicular bone of right foot",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+4.0,
+2.3,
+2.5
+],
+"center": [
+-7.44,
+-76.94,
+-1.49
+],
+"faces": {
+"hi": 3022,
+"lo": 1250
+},
+"srcFaces": 3022
+},
+{
+"id": "FMA24501",
+"name": "navicular bone of left foot",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+4.0,
+2.3,
+2.5
+],
+"center": [
+7.44,
+-76.94,
+-1.48
+],
+"faces": {
+"hi": 3096,
+"lo": 1250
+},
+"srcFaces": 3096
+},
+{
+"id": "FMA24507",
+"name": "right first metatarsal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.1,
+6.2,
+4.4
+],
+"center": [
+-7.28,
+-79.44,
+3.91
+],
+"faces": {
+"hi": 4886,
+"lo": 1250
+},
+"srcFaces": 4886
+},
+{
+"id": "FMA24508",
+"name": "left first metatarsal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.1,
+6.2,
+4.3
+],
+"center": [
+7.28,
+-79.44,
+3.91
+],
+"faces": {
+"hi": 4860,
+"lo": 1250
+},
+"srcFaces": 4860
+},
+{
+"id": "FMA24509",
+"name": "right second metatarsal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.7,
+6.8,
+4.8
+],
+"center": [
+-9.04,
+-79.3,
+3.65
+],
+"faces": {
+"hi": 3258,
+"lo": 1250
+},
+"srcFaces": 3258
+},
+{
+"id": "FMA24510",
+"name": "left second metatarsal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.7,
+6.8,
+4.8
+],
+"center": [
+9.04,
+-79.3,
+3.65
+],
+"faces": {
+"hi": 3388,
+"lo": 1250
+},
+"srcFaces": 3388
+},
+{
+"id": "FMA24511",
+"name": "right third metatarsal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.2,
+6.6,
+4.3
+],
+"center": [
+-10.13,
+-79.57,
+3.4
+],
+"faces": {
+"hi": 3030,
+"lo": 1250
+},
+"srcFaces": 3030
+},
+{
+"id": "FMA24512",
+"name": "left third metatarsal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.2,
+6.6,
+4.3
+],
+"center": [
+10.13,
+-79.57,
+3.4
+],
+"faces": {
+"hi": 3228,
+"lo": 1250
+},
+"srcFaces": 3228
+},
+{
+"id": "FMA24513",
+"name": "right fourth metatarsal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.9,
+6.6,
+3.6
+],
+"center": [
+-10.95,
+-80.03,
+2.49
+],
+"faces": {
+"hi": 2918,
+"lo": 1250
+},
+"srcFaces": 2918
+},
+{
+"id": "FMA24514",
+"name": "left fourth metatarsal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.9,
+6.6,
+3.6
+],
+"center": [
+10.96,
+-80.03,
+2.49
+],
+"faces": {
+"hi": 3118,
+"lo": 1250
+},
+"srcFaces": 3118
+},
+{
+"id": "FMA24515",
+"name": "right fifth metatarsal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+3.6,
+7.1,
+3.0
+],
+"center": [
+-11.95,
+-80.54,
+1.02
+],
+"faces": {
+"hi": 3432,
+"lo": 1250
+},
+"srcFaces": 3432
+},
+{
+"id": "FMA24516",
+"name": "left fifth metatarsal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+3.6,
+7.1,
+3.0
+],
+"center": [
+11.95,
+-80.54,
+1.02
+],
+"faces": {
+"hi": 3688,
+"lo": 1250
+},
+"srcFaces": 3688
+},
+{
+"id": "FMA24521",
+"name": "right medial cuneiform bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.4,
+3.2,
+3.1
+],
+"center": [
+-7.21,
+-78.03,
+0.31
+],
+"faces": {
+"hi": 4114,
+"lo": 1250
+},
+"srcFaces": 4114
+},
+{
+"id": "FMA24522",
+"name": "left medial cuneiform bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.4,
+3.2,
+3.1
+],
+"center": [
+7.21,
+-78.04,
+0.31
+],
+"faces": {
+"hi": 4210,
+"lo": 1250
+},
+"srcFaces": 4210
+},
+{
+"id": "FMA24523",
+"name": "right intermediate cuneiform bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.9,
+2.2,
+2.3
+],
+"center": [
+-8.46,
+-77.35,
+-0.1
+],
+"faces": {
+"hi": 1948,
+"lo": 1250
+},
+"srcFaces": 1948
+},
+{
+"id": "FMA24524",
+"name": "left intermediate cuneiform bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.9,
+2.2,
+2.3
+],
+"center": [
+8.46,
+-77.35,
+-0.1
+],
+"faces": {
+"hi": 2106,
+"lo": 1250
+},
+"srcFaces": 2106
+},
+{
+"id": "FMA24525",
+"name": "right lateral cuneiform bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.3,
+2.6,
+2.6
+],
+"center": [
+-9.42,
+-77.83,
+-0.52
+],
+"faces": {
+"hi": 2702,
+"lo": 1250
+},
+"srcFaces": 2702
+},
+{
+"id": "FMA24526",
+"name": "left lateral cuneiform bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.3,
+2.6,
+2.6
+],
+"center": [
+9.42,
+-77.83,
+-0.52
+],
+"faces": {
+"hi": 2968,
+"lo": 1250
+},
+"srcFaces": 2968
+},
+{
+"id": "FMA24528",
+"name": "right cuboid bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+3.2,
+3.3,
+3.0
+],
+"center": [
+-9.63,
+-78.73,
+-1.82
+],
+"faces": {
+"hi": 3634,
+"lo": 1250
+},
+"srcFaces": 3634
+},
+{
+"id": "FMA24529",
+"name": "left cuboid bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+3.2,
+3.3,
+3.0
+],
+"center": [
+9.64,
+-78.73,
+-1.81
+],
+"faces": {
+"hi": 3804,
+"lo": 1250
+},
+"srcFaces": 3804
+},
+{
+"id": "FMA25058",
+"name": "intervertebral disk of axis",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "neck",
+"extentCm": [
+2.3,
+1.7,
+0.8
+],
+"center": [
+0.02,
+64.0,
+-2.04
+],
+"faces": {
+"hi": 3014,
+"lo": 1250
+},
+"srcFaces": 3014
+},
+{
+"id": "FMA32634",
+"name": "proximal phalanx of right second toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.7,
+2.9,
+1.3
+],
+"center": [
+-9.64,
+-81.13,
+8.22
+],
+"faces": {
+"hi": 1362,
+"lo": 1250
+},
+"srcFaces": 1362
+},
+{
+"id": "FMA32635",
+"name": "proximal phalanx of left second toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.7,
+2.9,
+1.3
+],
+"center": [
+9.64,
+-81.13,
+8.22
+],
+"faces": {
+"hi": 1416,
+"lo": 1250
+},
+"srcFaces": 1416
+},
+{
+"id": "FMA32636",
+"name": "proximal phalanx of right third toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.6,
+2.9,
+1.2
+],
+"center": [
+-11.1,
+-81.25,
+7.64
+],
+"faces": {
+"hi": 1222,
+"lo": 1222
+},
+"srcFaces": 1222
+},
+{
+"id": "FMA32637",
+"name": "proximal phalanx of left third toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.6,
+2.9,
+1.2
+],
+"center": [
+11.1,
+-81.24,
+7.64
+],
+"faces": {
+"hi": 1258,
+"lo": 1250
+},
+"srcFaces": 1258
+},
+{
+"id": "FMA32638",
+"name": "proximal phalanx of right fourth toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.8,
+2.5,
+1.3
+],
+"center": [
+-12.32,
+-81.38,
+6.69
+],
+"faces": {
+"hi": 1094,
+"lo": 1094
+},
+"srcFaces": 1094
+},
+{
+"id": "FMA32639",
+"name": "proximal phalanx of left fourth toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.8,
+2.5,
+1.3
+],
+"center": [
+12.32,
+-81.38,
+6.7
+],
+"faces": {
+"hi": 1166,
+"lo": 1166
+},
+"srcFaces": 1166
+},
+{
+"id": "FMA32640",
+"name": "proximal phalanx of right little toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.8,
+2.6,
+1.0
+],
+"center": [
+-13.51,
+-81.55,
+5.43
+],
+"faces": {
+"hi": 1148,
+"lo": 1148
+},
+"srcFaces": 1148
+},
+{
+"id": "FMA32641",
+"name": "proximal phalanx of left little toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.8,
+2.6,
+1.0
+],
+"center": [
+13.51,
+-81.55,
+5.43
+],
+"faces": {
+"hi": 1206,
+"lo": 1206
+},
+"srcFaces": 1206
+},
+{
+"id": "FMA32642",
+"name": "middle phalanx of right second toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.2,
+1.7,
+0.9
+],
+"center": [
+-10.16,
+-81.43,
+10.21
+],
+"faces": {
+"hi": 652,
+"lo": 652
+},
+"srcFaces": 652
+},
+{
+"id": "FMA32643",
+"name": "middle phalanx of left second toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.2,
+1.7,
+0.9
+],
+"center": [
+10.17,
+-81.43,
+10.21
+],
+"faces": {
+"hi": 686,
+"lo": 686
+},
+"srcFaces": 686
+},
+{
+"id": "FMA32644",
+"name": "middle phalanx of right third toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.1,
+1.7,
+0.8
+],
+"center": [
+-11.62,
+-81.56,
+9.67
+],
+"faces": {
+"hi": 634,
+"lo": 634
+},
+"srcFaces": 634
+},
+{
+"id": "FMA32645",
+"name": "middle phalanx of left third toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.1,
+1.7,
+0.8
+],
+"center": [
+11.63,
+-81.56,
+9.67
+],
+"faces": {
+"hi": 638,
+"lo": 638
+},
+"srcFaces": 638
+},
+{
+"id": "FMA32646",
+"name": "middle phalanx of right fourth toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.1,
+1.4,
+0.8
+],
+"center": [
+-12.97,
+-81.65,
+8.43
+],
+"faces": {
+"hi": 520,
+"lo": 520
+},
+"srcFaces": 520
+},
+{
+"id": "FMA32647",
+"name": "middle phalanx of left fourth toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.1,
+1.4,
+0.8
+],
+"center": [
+12.97,
+-81.65,
+8.43
+],
+"faces": {
+"hi": 546,
+"lo": 546
+},
+"srcFaces": 546
+},
+{
+"id": "FMA32650",
+"name": "distal phalanx of right big toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.0,
+2.6,
+1.1
+],
+"center": [
+-8.14,
+-81.52,
+10.55
+],
+"faces": {
+"hi": 1606,
+"lo": 1250
+},
+"srcFaces": 1606
+},
+{
+"id": "FMA32651",
+"name": "distal phalanx of left big toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.0,
+2.6,
+1.1
+],
+"center": [
+8.14,
+-81.52,
+10.55
+],
+"faces": {
+"hi": 1594,
+"lo": 1250
+},
+"srcFaces": 1594
+},
+{
+"id": "FMA32652",
+"name": "distal phalanx of right second toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.0,
+1.3,
+0.7
+],
+"center": [
+-10.43,
+-81.73,
+11.45
+],
+"faces": {
+"hi": 466,
+"lo": 466
+},
+"srcFaces": 466
+},
+{
+"id": "FMA32653",
+"name": "distal phalanx of left second toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.0,
+1.3,
+0.7
+],
+"center": [
+10.43,
+-81.73,
+11.45
+],
+"faces": {
+"hi": 482,
+"lo": 482
+},
+"srcFaces": 482
+},
+{
+"id": "FMA32654",
+"name": "distal phalanx of right third toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+0.9,
+1.2,
+0.6
+],
+"center": [
+-11.89,
+-81.8,
+10.85
+],
+"faces": {
+"hi": 334,
+"lo": 334
+},
+"srcFaces": 334
+},
+{
+"id": "FMA32655",
+"name": "distal phalanx of left third toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+0.9,
+1.2,
+0.6
+],
+"center": [
+11.9,
+-81.79,
+10.85
+],
+"faces": {
+"hi": 354,
+"lo": 354
+},
+"srcFaces": 354
+},
+{
+"id": "FMA32656",
+"name": "distal phalanx of right fourth toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+0.9,
+1.1,
+0.7
+],
+"center": [
+-13.19,
+-81.76,
+9.42
+],
+"faces": {
+"hi": 362,
+"lo": 362
+},
+"srcFaces": 362
+},
+{
+"id": "FMA32657",
+"name": "distal phalanx of left fourth toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+0.9,
+1.1,
+0.7
+],
+"center": [
+13.19,
+-81.76,
+9.42
+],
+"faces": {
+"hi": 364,
+"lo": 364
+},
+"srcFaces": 364
+},
+{
+"id": "FMA32658",
+"name": "distal phalanx of right little toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+0.8,
+1.1,
+0.6
+],
+"center": [
+-14.18,
+-81.84,
+7.63
+],
+"faces": {
+"hi": 274,
+"lo": 274
+},
+"srcFaces": 274
+},
+{
+"id": "FMA32659",
+"name": "distal phalanx of left little toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+0.8,
+1.1,
+0.5
+],
+"center": [
+14.19,
+-81.84,
+7.63
+],
+"faces": {
+"hi": 284,
+"lo": 284
+},
+"srcFaces": 284
+},
+{
+"id": "FMA35192",
+"name": "interosseous membrane of right leg",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.2,
+2.1,
+28.3
+],
+"center": [
+-9.61,
+-58.85,
+-4.26
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 64356
+},
+{
+"id": "FMA35193",
+"name": "interosseous membrane of left leg",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.2,
+2.1,
+28.3
+],
+"center": [
+9.61,
+-58.85,
+-4.25
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 63546
+},
+{
+"id": "FMA3736",
+"name": "ascending aorta",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+3.5,
+3.4,
+5.1
+],
+"center": [
+0.99,
+46.04,
+1.27
+],
+"faces": {
+"hi": 2156,
+"lo": 1300
+},
+"srcFaces": 2156
+},
+{
+"id": "FMA3768",
+"name": "arch of aorta",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+4.0,
+8.3,
+3.8
+],
+"center": [
+1.25,
+50.37,
+-1.38
+],
+"faces": {
+"hi": 3282,
+"lo": 1300
+},
+"srcFaces": 3282
+},
+{
+"id": "FMA3784",
+"name": "descending aorta",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+3.1,
+8.4,
+34.3
+],
+"center": [
+1.52,
+31.46,
+-1.97
+],
+"faces": {
+"hi": 8000,
+"lo": 1300
+},
+"srcFaces": 23808
+},
+{
+"id": "FMA3802",
+"name": "trunk of right coronary artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+4.3,
+6.9,
+7.3
+],
+"center": [
+0.02,
+41.75,
+1.82
+],
+"faces": {
+"hi": 5154,
+"lo": 1300
+},
+"srcFaces": 5154
+},
+{
+"id": "FMA3818",
+"name": "marginal branch of right coronary artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+7.7,
+2.9,
+8.1
+],
+"center": [
+1.82,
+41.15,
+5.22
+],
+"faces": {
+"hi": 4908,
+"lo": 1300
+},
+"srcFaces": 4908
+},
+{
+"id": "FMA3840nsn",
+"name": "posterior interventricular branch of right coronary artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+6.8,
+3.8,
+1.7
+],
+"center": [
+3.37,
+37.61,
+2.7
+],
+"faces": {
+"hi": 3086,
+"lo": 1300
+},
+"srcFaces": 3086
+},
+{
+"id": "FMA3862nsn",
+"name": "anterior interventricular branch of left coronary artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+5.1,
+5.3,
+7.8
+],
+"center": [
+5.48,
+41.15,
+3.65
+],
+"faces": {
+"hi": 8000,
+"lo": 1300
+},
+"srcFaces": 9220
+},
+{
+"id": "FMA3895",
+"name": "circumflex branch of left coronary artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+4.3,
+5.6,
+6.9
+],
+"center": [
+5.64,
+41.5,
+0.52
+],
+"faces": {
+"hi": 3542,
+"lo": 1300
+},
+"srcFaces": 3542
+},
+{
+"id": "FMA3932nsn",
+"name": "brachiocephalic artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+3.8,
+1.8,
+3.8
+],
+"center": [
+0.01,
+51.76,
+0.11
+],
+"faces": {
+"hi": 1210,
+"lo": 1210
+},
+"srcFaces": 1210
+},
+{
+"id": "FMA3941",
+"name": "right common carotid artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+1.3,
+1.2,
+4.4
+],
+"center": [
+-1.43,
+54.57,
+0.17
+],
+"faces": {
+"hi": 4424,
+"lo": 1300
+},
+"srcFaces": 4424
+},
+{
+"id": "FMA3953",
+"name": "right subclavian artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+7.3,
+1.8,
+2.3
+],
+"center": [
+-4.53,
+53.64,
+-0.66
+],
+"faces": {
+"hi": 2260,
+"lo": 1300
+},
+"srcFaces": 2260
+},
+{
+"id": "FMA4058",
+"name": "left common carotid artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+1.3,
+1.6,
+6.6
+],
+"center": [
+1.75,
+53.48,
+-0.55
+],
+"faces": {
+"hi": 698,
+"lo": 698
+},
+"srcFaces": 698
+},
+{
+"id": "FMA43253",
+"name": "proximal phalanx of right big toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.6,
+3.3,
+1.7
+],
+"center": [
+-7.55,
+-81.06,
+8.22
+],
+"faces": {
+"hi": 2106,
+"lo": 1250
+},
+"srcFaces": 2106
+},
+{
+"id": "FMA43254",
+"name": "proximal phalanx of left big toe",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+2.5,
+3.3,
+1.7
+],
+"center": [
+7.55,
+-81.06,
+8.22
+],
+"faces": {
+"hi": 2194,
+"lo": 1250
+},
+"srcFaces": 2194
+},
+{
+"id": "FMA44249",
+"name": "right long plantar ligament",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+4.9,
+9.7,
+2.5
+],
+"center": [
+-8.7,
+-79.94,
+-2.86
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 35464
+},
+{
+"id": "FMA44250",
+"name": "left long plantar ligament",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+4.9,
+9.7,
+2.5
+],
+"center": [
+8.71,
+-79.95,
+-2.86
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 35210
+},
+{
+"id": "FMA45097",
+"name": "sesamoid bone of right foot",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.7,
+1.3,
+0.8
+],
+"center": [
+-7.43,
+-81.6,
+5.64
+],
+"faces": {
+"hi": 576,
+"lo": 576
+},
+"srcFaces": 576
+},
+{
+"id": "FMA45098",
+"name": "sesamoid bone of left foot",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "lower-limb",
+"extentCm": [
+1.7,
+1.3,
+0.8
+],
+"center": [
+7.44,
+-81.61,
+5.64
+],
+"faces": {
+"hi": 556,
+"lo": 556
+},
+"srcFaces": 556
+},
+{
+"id": "FMA45854",
+"name": "right pubococcygeus",
+"systems": [
+"genital",
+"muscular"
+],
+"system": "genital",
+"region": "abdomen",
+"extentCm": [
+3.2,
+9.1,
+4.7
+],
+"center": [
+-1.6,
+-1.82,
+-3.97
+],
+"faces": {
+"hi": 8000,
+"lo": 1400
+},
+"srcFaces": 23080
+},
+{
+"id": "FMA45855",
+"name": "left pubococcygeus",
+"systems": [
+"genital",
+"muscular"
+],
+"system": "genital",
+"region": "abdomen",
+"extentCm": [
+3.2,
+9.1,
+4.7
+],
+"center": [
+1.6,
+-1.82,
+-3.96
+],
+"faces": {
+"hi": 8000,
+"lo": 1400
+},
+"srcFaces": 23362
+},
+{
+"id": "FMA46817",
+"name": "right depressor labii inferioris",
+"systems": [
+"alimentary",
+"muscular",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+3.0,
+2.6,
+2.9
+],
+"center": [
+-1.53,
+63.69,
+5.79
+],
+"faces": {
+"hi": 9960,
+"lo": 2800
+},
+"srcFaces": 9960
+},
+{
+"id": "FMA46818",
+"name": "left depressor labii inferioris",
+"systems": [
+"alimentary",
+"muscular",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+3.0,
+2.6,
+2.9
+],
+"center": [
+1.53,
+63.69,
+5.79
+],
+"faces": {
+"hi": 9832,
+"lo": 2800
+},
+"srcFaces": 9832
+},
+{
+"id": "FMA46826",
+"name": "right mentalis",
+"systems": [
+"alimentary",
+"muscular",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+1.3,
+0.7,
+1.4
+],
+"center": [
+-0.73,
+62.76,
+6.45
+],
+"faces": {
+"hi": 1892,
+"lo": 1892
+},
+"srcFaces": 1892
+},
+{
+"id": "FMA46827",
+"name": "left mentalis",
+"systems": [
+"alimentary",
+"muscular",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+1.3,
+0.7,
+1.4
+],
+"center": [
+0.74,
+62.76,
+6.45
+],
+"faces": {
+"hi": 1852,
+"lo": 1852
+},
+"srcFaces": 1852
+},
+{
+"id": "FMA46841",
+"name": "orbicularis oris",
+"systems": [
+"alimentary",
+"muscular",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+6.2,
+2.7,
+4.4
+],
+"center": [
+0.0,
+65.27,
+6.69
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 37614
+},
+{
+"id": "FMA4685",
+"name": "stem of left coronary artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+1.1,
+0.6,
+0.7
+],
+"center": [
+2.96,
+45.04,
+1.06
+],
+"faces": {
+"hi": 252,
+"lo": 252
+},
+"srcFaces": 252
+},
+{
+"id": "FMA4694",
+"name": "left subclavian artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+6.9,
+1.9,
+4.9
+],
+"center": [
+5.28,
+52.62,
+-1.35
+],
+"faces": {
+"hi": 3234,
+"lo": 1300
+},
+"srcFaces": 3234
+},
+{
+"id": "FMA4706",
+"name": "coronary sinus",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+4.9,
+3.5,
+1.9
+],
+"center": [
+1.95,
+40.01,
+-1.14
+],
+"faces": {
+"hi": 1922,
+"lo": 1300
+},
+"srcFaces": 1922
+},
+{
+"id": "FMA4707",
+"name": "great cardiac vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+3.6,
+9.1,
+7.4
+],
+"center": [
+5.71,
+40.96,
+1.76
+],
+"faces": {
+"hi": 7476,
+"lo": 1300
+},
+"srcFaces": 7476
+},
+{
+"id": "FMA4713",
+"name": "middle cardiac vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+6.9,
+4.9,
+3.3
+],
+"center": [
+3.68,
+38.39,
+2.25
+],
+"faces": {
+"hi": 4326,
+"lo": 1300
+},
+"srcFaces": 4326
+},
+{
+"id": "FMA4720",
+"name": "superior vena cava",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+2.3,
+2.4,
+3.5
+],
+"center": [
+-1.47,
+48.56,
+0.57
+],
+"faces": {
+"hi": 1532,
+"lo": 1300
+},
+"srcFaces": 1532
+},
+{
+"id": "FMA4751",
+"name": "right brachiocephalic vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+2.2,
+2.2,
+5.2
+],
+"center": [
+-2.04,
+51.82,
+1.06
+],
+"faces": {
+"hi": 1400,
+"lo": 1300
+},
+"srcFaces": 1400
+},
+{
+"id": "FMA4754",
+"name": "right internal jugular vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+1.0,
+0.9,
+4.1
+],
+"center": [
+-2.58,
+55.54,
+0.77
+],
+"faces": {
+"hi": 580,
+"lo": 580
+},
+"srcFaces": 580
+},
+{
+"id": "FMA4755",
+"name": "right subclavian vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+6.5,
+1.4,
+2.4
+],
+"center": [
+-5.39,
+53.4,
+0.55
+],
+"faces": {
+"hi": 946,
+"lo": 946
+},
+"srcFaces": 946
+},
+{
+"id": "FMA4761",
+"name": "left brachiocephalic vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+5.2,
+2.2,
+5.2
+],
+"center": [
+0.28,
+51.62,
+1.17
+],
+"faces": {
+"hi": 1918,
+"lo": 1300
+},
+"srcFaces": 1918
+},
+{
+"id": "FMA4762",
+"name": "left internal jugular vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+1.3,
+1.1,
+4.3
+],
+"center": [
+2.5,
+55.32,
+0.72
+],
+"faces": {
+"hi": 720,
+"lo": 720
+},
+"srcFaces": 720
+},
+{
+"id": "FMA4763",
+"name": "left subclavian vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+7.5,
+1.6,
+2.8
+],
+"center": [
+5.75,
+53.36,
+0.36
+],
+"faces": {
+"hi": 1112,
+"lo": 1112
+},
+"srcFaces": 1112
+},
+{
+"id": "FMA49001",
+"name": "superficial part of right masseter",
+"systems": [
+"alimentary",
+"muscular"
+],
+"system": "alimentary",
+"region": "head",
+"extentCm": [
+2.6,
+3.4,
+6.3
+],
+"center": [
+-4.67,
+66.7,
+1.41
+],
+"faces": {
+"hi": 10088,
+"lo": 2800
+},
+"srcFaces": 10088
+},
+{
+"id": "FMA49002",
+"name": "superficial part of left masseter",
+"systems": [
+"alimentary",
+"muscular"
+],
+"system": "alimentary",
+"region": "head",
+"extentCm": [
+2.6,
+3.4,
+6.3
+],
+"center": [
+4.67,
+66.7,
+1.41
+],
+"faces": {
+"hi": 10032,
+"lo": 2800
+},
+"srcFaces": 10032
+},
+{
+"id": "FMA49004",
+"name": "deep part of right masseter",
+"systems": [
+"alimentary",
+"muscular"
+],
+"system": "alimentary",
+"region": "head",
+"extentCm": [
+2.6,
+3.8,
+6.0
+],
+"center": [
+-4.78,
+66.43,
+2.39
+],
+"faces": {
+"hi": 14152,
+"lo": 2800
+},
+"srcFaces": 14152
+},
+{
+"id": "FMA49005",
+"name": "deep part of left masseter",
+"systems": [
+"alimentary",
+"muscular"
+],
+"system": "alimentary",
+"region": "head",
+"extentCm": [
+2.6,
+3.8,
+6.0
+],
+"center": [
+4.78,
+66.43,
+2.39
+],
+"faces": {
+"hi": 14114,
+"lo": 2800
+},
+"srcFaces": 14114
+},
+{
+"id": "FMA49012",
+"name": "right medial pterygoid",
+"systems": [
+"alimentary",
+"muscular"
+],
+"system": "alimentary",
+"region": "head",
+"extentCm": [
+6.8,
+3.0,
+4.8
+],
+"center": [
+-0.15,
+67.21,
+1.38
+],
+"faces": {
+"hi": 7444,
+"lo": 2800
+},
+"srcFaces": 7444
+},
+{
+"id": "FMA49013",
+"name": "left medial pterygoid",
+"systems": [
+"alimentary",
+"muscular"
+],
+"system": "alimentary",
+"region": "head",
+"extentCm": [
+2.2,
+3.0,
+4.8
+],
+"center": [
+2.49,
+67.22,
+1.39
+],
+"faces": {
+"hi": 7368,
+"lo": 2800
+},
+"srcFaces": 7368
+},
+{
+"id": "FMA50737",
+"name": "celiac artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+1.3,
+2.4,
+1.1
+],
+"center": [
+0.53,
+26.3,
+1.33
+],
+"faces": {
+"hi": 454,
+"lo": 454
+},
+"srcFaces": 454
+},
+{
+"id": "FMA52734",
+"name": "frontal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+11.8,
+6.7,
+10.3
+],
+"center": [
+0.0,
+76.36,
+3.91
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 33062
+},
+{
+"id": "FMA52735",
+"name": "occipital bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+11.6,
+11.2,
+10.1
+],
+"center": [
+-0.0,
+72.2,
+-5.57
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 27812
+},
+{
+"id": "FMA52736",
+"name": "sphenoid bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+10.5,
+5.2,
+6.6
+],
+"center": [
+0.0,
+70.55,
+1.61
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 15322
+},
+{
+"id": "FMA52738",
+"name": "right temporal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+5.9,
+9.3,
+7.2
+],
+"center": [
+-4.07,
+70.55,
+-1.52
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 11274
+},
+{
+"id": "FMA52739",
+"name": "left temporal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+5.9,
+9.3,
+7.2
+],
+"center": [
+4.07,
+70.55,
+-1.53
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 11208
+},
+{
+"id": "FMA52740",
+"name": "ethmoid",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+3.6,
+4.3,
+3.5
+],
+"center": [
+-0.16,
+70.69,
+4.12
+],
+"faces": {
+"hi": 7774,
+"lo": 1250
+},
+"srcFaces": 7774
+},
+{
+"id": "FMA52748",
+"name": "mandible",
+"systems": [
+"alimentary",
+"respiratory",
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+10.0,
+7.9,
+8.0
+],
+"center": [
+-0.0,
+65.85,
+2.95
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 21658
+},
+{
+"id": "FMA52749",
+"name": "hyoid bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+4.2,
+3.5,
+1.9
+],
+"center": [
+0.0,
+62.35,
+0.85
+],
+"faces": {
+"hi": 5534,
+"lo": 1250
+},
+"srcFaces": 5534
+},
+{
+"id": "FMA52788",
+"name": "right parietal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+7.7,
+13.5,
+11.2
+],
+"center": [
+-3.32,
+76.52,
+-4.16
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 29734
+},
+{
+"id": "FMA52789",
+"name": "left parietal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+7.9,
+13.9,
+11.2
+],
+"center": [
+3.25,
+76.52,
+-3.98
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 30250
+},
+{
+"id": "FMA52892",
+"name": "right zygomatic bone",
+"systems": [
+"alimentary",
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+3.0,
+3.8,
+5.3
+],
+"center": [
+-4.55,
+70.08,
+3.87
+],
+"faces": {
+"hi": 4612,
+"lo": 1250
+},
+"srcFaces": 4612
+},
+{
+"id": "FMA52893",
+"name": "left zygomatic bone",
+"systems": [
+"alimentary",
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+3.0,
+3.8,
+5.3
+],
+"center": [
+4.55,
+70.08,
+3.87
+],
+"faces": {
+"hi": 4560,
+"lo": 1250
+},
+"srcFaces": 4560
+},
+{
+"id": "FMA53645",
+"name": "right lacrimal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+1.0,
+1.4,
+2.4
+],
+"center": [
+-1.14,
+70.53,
+5.48
+],
+"faces": {
+"hi": 1114,
+"lo": 1114
+},
+"srcFaces": 1114
+},
+{
+"id": "FMA53646",
+"name": "left lacrimal bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+1.0,
+1.4,
+2.8
+],
+"center": [
+1.25,
+70.42,
+5.4
+],
+"faces": {
+"hi": 1152,
+"lo": 1152
+},
+"srcFaces": 1152
+},
+{
+"id": "FMA53647",
+"name": "right nasal bone",
+"systems": [
+"respiratory",
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+0.8,
+2.0,
+3.0
+],
+"center": [
+-0.39,
+70.88,
+7.51
+],
+"faces": {
+"hi": 1024,
+"lo": 1024
+},
+"srcFaces": 1024
+},
+{
+"id": "FMA53648",
+"name": "left nasal bone",
+"systems": [
+"respiratory",
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+1.0,
+1.9,
+3.0
+],
+"center": [
+0.28,
+70.93,
+7.43
+],
+"faces": {
+"hi": 1124,
+"lo": 1124
+},
+"srcFaces": 1124
+},
+{
+"id": "FMA53649",
+"name": "right maxilla",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+4.5,
+5.2,
+6.6
+],
+"center": [
+-2.19,
+69.14,
+5.3
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 14148
+},
+{
+"id": "FMA53650",
+"name": "left maxilla",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+4.7,
+5.3,
+6.6
+],
+"center": [
+2.06,
+69.14,
+5.12
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 14506
+},
+{
+"id": "FMA53655",
+"name": "right palatine bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+2.6,
+3.4,
+3.9
+],
+"center": [
+-1.34,
+68.43,
+2.92
+],
+"faces": {
+"hi": 3592,
+"lo": 1250
+},
+"srcFaces": 3592
+},
+{
+"id": "FMA53656",
+"name": "left palatine bone",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+2.6,
+3.9,
+3.8
+],
+"center": [
+1.01,
+68.31,
+2.88
+],
+"faces": {
+"hi": 3642,
+"lo": 1250
+},
+"srcFaces": 3642
+},
+{
+"id": "FMA54737",
+"name": "right inferior nasal concha",
+"systems": [
+"respiratory",
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+1.0,
+3.4,
+2.2
+],
+"center": [
+-0.93,
+68.37,
+4.44
+],
+"faces": {
+"hi": 1616,
+"lo": 1250
+},
+"srcFaces": 1616
+},
+{
+"id": "FMA54738",
+"name": "left inferior nasal concha",
+"systems": [
+"respiratory",
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+1.0,
+3.4,
+1.5
+],
+"center": [
+0.83,
+68.36,
+4.72
+],
+"faces": {
+"hi": 1484,
+"lo": 1250
+},
+"srcFaces": 1484
+},
+{
+"id": "FMA55099",
+"name": "thyroid cartilage",
+"systems": [
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+3.9,
+3.2,
+3.5
+],
+"center": [
+0.0,
+60.34,
+0.36
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 23146
+},
+{
+"id": "FMA55606",
+"name": "right nasalis",
+"systems": [
+"muscular",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+1.3,
+2.1,
+3.9
+],
+"center": [
+-0.79,
+70.3,
+7.45
+],
+"faces": {
+"hi": 7382,
+"lo": 2800
+},
+"srcFaces": 7382
+},
+{
+"id": "FMA55607",
+"name": "left nasalis",
+"systems": [
+"muscular",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+1.3,
+2.1,
+3.9
+],
+"center": [
+0.79,
+70.3,
+7.45
+],
+"faces": {
+"hi": 7326,
+"lo": 2800
+},
+"srcFaces": 7326
+},
+{
+"id": "FMA55610",
+"name": "right procerus",
+"systems": [
+"muscular",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+2.2,
+0.6,
+3.5
+],
+"center": [
+-1.12,
+73.09,
+7.18
+],
+"faces": {
+"hi": 5490,
+"lo": 2800
+},
+"srcFaces": 5490
+},
+{
+"id": "FMA55611",
+"name": "left procerus",
+"systems": [
+"muscular",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+2.2,
+0.6,
+3.5
+],
+"center": [
+1.12,
+73.09,
+7.18
+],
+"faces": {
+"hi": 5482,
+"lo": 2800
+},
+"srcFaces": 5482
+},
+{
+"id": "FMA55680",
+"name": "right upper lateral secondary incisor tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.9,
+1.1,
+2.7
+],
+"center": [
+-1.08,
+66.08,
+7.01
+],
+"faces": {
+"hi": 6842,
+"lo": 2800
+},
+"srcFaces": 6842
+},
+{
+"id": "FMA55681",
+"name": "right upper central secondary incisor tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.8,
+1.2,
+2.5
+],
+"center": [
+-0.43,
+66.03,
+7.23
+],
+"faces": {
+"hi": 6446,
+"lo": 2800
+},
+"srcFaces": 6446
+},
+{
+"id": "FMA55682",
+"name": "left upper central secondary incisor tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.8,
+1.2,
+2.5
+],
+"center": [
+0.43,
+66.03,
+7.23
+],
+"faces": {
+"hi": 6444,
+"lo": 2800
+},
+"srcFaces": 6444
+},
+{
+"id": "FMA55683",
+"name": "left upper lateral secondary incisor tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.9,
+1.1,
+2.7
+],
+"center": [
+1.08,
+66.08,
+7.03
+],
+"faces": {
+"hi": 6896,
+"lo": 2800
+},
+"srcFaces": 6896
+},
+{
+"id": "FMA55686",
+"name": "right lower secondary canine tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.8,
+1.5,
+2.5
+],
+"center": [
+-1.19,
+63.67,
+6.2
+],
+"faces": {
+"hi": 5894,
+"lo": 2800
+},
+"srcFaces": 5894
+},
+{
+"id": "FMA55687",
+"name": "left lower secondary canine tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.8,
+1.5,
+2.5
+],
+"center": [
+1.19,
+63.67,
+6.2
+],
+"faces": {
+"hi": 5906,
+"lo": 2800
+},
+"srcFaces": 5906
+},
+{
+"id": "FMA55688",
+"name": "right upper second secondary premolar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.9,
+0.7,
+2.5
+],
+"center": [
+-2.23,
+66.33,
+5.38
+],
+"faces": {
+"hi": 7330,
+"lo": 2800
+},
+"srcFaces": 7330
+},
+{
+"id": "FMA55689",
+"name": "right upper first secondary premolar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.9,
+0.8,
+2.7
+],
+"center": [
+-1.94,
+66.35,
+5.96
+],
+"faces": {
+"hi": 8054,
+"lo": 2800
+},
+"srcFaces": 8054
+},
+{
+"id": "FMA55690",
+"name": "left upper first secondary premolar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.9,
+0.8,
+2.7
+],
+"center": [
+1.94,
+66.34,
+5.96
+],
+"faces": {
+"hi": 8058,
+"lo": 2800
+},
+"srcFaces": 8058
+},
+{
+"id": "FMA55691",
+"name": "left upper second secondary premolar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.9,
+0.7,
+2.5
+],
+"center": [
+2.23,
+66.33,
+5.38
+],
+"faces": {
+"hi": 7334,
+"lo": 2800
+},
+"srcFaces": 7334
+},
+{
+"id": "FMA55692",
+"name": "left lower second secondary premolar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.8,
+1.3,
+2.2
+],
+"center": [
+1.92,
+64.0,
+5.07
+],
+"faces": {
+"hi": 5620,
+"lo": 2800
+},
+"srcFaces": 5620
+},
+{
+"id": "FMA55693",
+"name": "left lower first secondary premolar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.8,
+1.3,
+2.1
+],
+"center": [
+1.62,
+63.93,
+5.68
+],
+"faces": {
+"hi": 5886,
+"lo": 2800
+},
+"srcFaces": 5886
+},
+{
+"id": "FMA55694",
+"name": "right lower first secondary premolar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.8,
+1.3,
+2.1
+],
+"center": [
+-1.62,
+63.93,
+5.68
+],
+"faces": {
+"hi": 5900,
+"lo": 2800
+},
+"srcFaces": 5900
+},
+{
+"id": "FMA55695",
+"name": "right lower second secondary premolar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.8,
+1.3,
+2.2
+],
+"center": [
+-1.91,
+64.0,
+5.06
+],
+"faces": {
+"hi": 5624,
+"lo": 2800
+},
+"srcFaces": 5624
+},
+{
+"id": "FMA55697",
+"name": "right upper second secondary molar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+1.1,
+0.9,
+2.1
+],
+"center": [
+-2.29,
+66.71,
+3.72
+],
+"faces": {
+"hi": 9254,
+"lo": 2800
+},
+"srcFaces": 9254
+},
+{
+"id": "FMA55698",
+"name": "right upper first secondary molar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+1.1,
+1.1,
+2.3
+],
+"center": [
+-2.33,
+66.46,
+4.54
+],
+"faces": {
+"hi": 10786,
+"lo": 2800
+},
+"srcFaces": 10786
+},
+{
+"id": "FMA55699",
+"name": "left upper first secondary molar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+1.1,
+1.1,
+2.3
+],
+"center": [
+2.33,
+66.46,
+4.54
+],
+"faces": {
+"hi": 10788,
+"lo": 2800
+},
+"srcFaces": 10788
+},
+{
+"id": "FMA55700",
+"name": "left upper second secondary molar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+1.1,
+0.9,
+2.1
+],
+"center": [
+2.29,
+66.71,
+3.72
+],
+"faces": {
+"hi": 9244,
+"lo": 2800
+},
+"srcFaces": 9244
+},
+{
+"id": "FMA55703",
+"name": "left lower second secondary molar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+1.1,
+1.6,
+1.8
+],
+"center": [
+2.53,
+64.92,
+3.24
+],
+"faces": {
+"hi": 8088,
+"lo": 2800
+},
+"srcFaces": 8088
+},
+{
+"id": "FMA55704",
+"name": "left lower first secondary molar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+1.2,
+1.4,
+1.9
+],
+"center": [
+2.19,
+64.46,
+4.36
+],
+"faces": {
+"hi": 8810,
+"lo": 2800
+},
+"srcFaces": 8810
+},
+{
+"id": "FMA55705",
+"name": "right lower first secondary molar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+1.2,
+1.4,
+1.9
+],
+"center": [
+-2.19,
+64.46,
+4.36
+],
+"faces": {
+"hi": 8818,
+"lo": 2800
+},
+"srcFaces": 8818
+},
+{
+"id": "FMA55706",
+"name": "right lower second secondary molar tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+1.1,
+1.6,
+1.8
+],
+"center": [
+-2.52,
+64.92,
+3.24
+],
+"faces": {
+"hi": 8102,
+"lo": 2800
+},
+"srcFaces": 8102
+},
+{
+"id": "FMA55798",
+"name": "right upper secondary canine tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.9,
+0.9,
+3.0
+],
+"center": [
+-1.65,
+66.33,
+6.7
+],
+"faces": {
+"hi": 6966,
+"lo": 2800
+},
+"srcFaces": 6966
+},
+{
+"id": "FMA55799",
+"name": "left upper secondary canine tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.9,
+0.9,
+3.0
+],
+"center": [
+1.65,
+66.33,
+6.7
+],
+"faces": {
+"hi": 6966,
+"lo": 2800
+},
+"srcFaces": 6966
+},
+{
+"id": "FMA57140",
+"name": "right lower lateral secondary incisor tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.7,
+1.6,
+2.4
+],
+"center": [
+-0.76,
+63.7,
+6.52
+],
+"faces": {
+"hi": 4790,
+"lo": 2800
+},
+"srcFaces": 4790
+},
+{
+"id": "FMA57141",
+"name": "left lower lateral secondary incisor tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.7,
+1.6,
+2.4
+],
+"center": [
+0.77,
+63.7,
+6.52
+],
+"faces": {
+"hi": 4804,
+"lo": 2800
+},
+"srcFaces": 4804
+},
+{
+"id": "FMA57142",
+"name": "right lower central secondary incisor tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.6,
+1.7,
+2.4
+],
+"center": [
+-0.29,
+63.69,
+6.52
+],
+"faces": {
+"hi": 4600,
+"lo": 2800
+},
+"srcFaces": 4600
+},
+{
+"id": "FMA57143",
+"name": "left lower central secondary incisor tooth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+0.6,
+1.7,
+2.4
+],
+"center": [
+0.3,
+63.69,
+6.52
+],
+"faces": {
+"hi": 4596,
+"lo": 2800
+},
+"srcFaces": 4596
+},
+{
+"id": "FMA59763",
+"name": "gingiva of upper jaw",
+"systems": [
+"alimentary",
+"respiratory",
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+6.6,
+5.1,
+1.7
+],
+"center": [
+0.0,
+66.5,
+5.13
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 9192
+},
+{
+"id": "FMA59764",
+"name": "gingiva of lower jaw",
+"systems": [
+"alimentary",
+"respiratory",
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+7.1,
+5.1,
+3.4
+],
+"center": [
+0.0,
+64.76,
+4.49
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 9596
+},
+{
+"id": "FMA59815nsn",
+"name": "labial part of mouth",
+"systems": [
+"alimentary",
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+4.6,
+2.1,
+1.7
+],
+"center": [
+-0.0,
+65.01,
+7.6
+],
+"faces": {
+"hi": 6440,
+"lo": 2800
+},
+"srcFaces": 6440
+},
+{
+"id": "FMA62033",
+"name": "pineal body",
+"systems": [
+"endocrine",
+"nervous"
+],
+"system": "endocrine",
+"region": "head",
+"extentCm": [
+0.6,
+1.1,
+0.7
+],
+"center": [
+0.01,
+73.44,
+-3.41
+],
+"faces": {
+"hi": 2536,
+"lo": 1000
+},
+"srcFaces": 2536
+},
+{
+"id": "FMA65470",
+"name": "proximal phalanx of left thumb",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+2.0,
+2.2,
+3.2
+],
+"center": [
+30.87,
+-5.54,
+4.03
+],
+"faces": {
+"hi": 1314,
+"lo": 1250
+},
+"srcFaces": 1314
+},
+{
+"id": "FMA66326",
+"name": "pulmonary artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+24.7,
+16.1,
+23.3
+],
+"center": [
+-0.03,
+43.39,
+-0.64
+],
+"faces": {
+"hi": 8000,
+"lo": 1300
+},
+"srcFaces": 116948
+},
+{
+"id": "FMA66643",
+"name": "pulmonary vein",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+24.7,
+14.8,
+23.5
+],
+"center": [
+0.08,
+43.4,
+-1.29
+],
+"faces": {
+"hi": 8000,
+"lo": 1300
+},
+"srcFaces": 72548
+},
+{
+"id": "FMA66791",
+"name": "proximal phalanx of left little finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.4,
+2.1,
+3.3
+],
+"center": [
+22.94,
+-8.71,
+3.56
+],
+"faces": {
+"hi": 1178,
+"lo": 1178
+},
+"srcFaces": 1178
 },
 {
 "id": "FMA71194",
 "name": "right lobe of thymus",
-"system": "lymphatic",
-"faces": 24000,
-"srcFaces": 32268,
+"systems": [
+"lymphoid"
+],
+"system": "lymphoid",
+"region": "thorax",
 "extentCm": [
 4.6,
 4.7,
@@ -1341,16 +8295,23 @@
 ],
 "center": [
 -0.34,
--1.96,
-4.91
-]
+46.25,
+3.7
+],
+"faces": {
+"hi": 12000,
+"lo": 2000
+},
+"srcFaces": 32268
 },
 {
 "id": "FMA71195",
 "name": "left lobe of thymus",
-"system": "lymphatic",
-"faces": 24000,
-"srcFaces": 45944,
+"systems": [
+"lymphoid"
+],
+"system": "lymphoid",
+"region": "thorax",
 "extentCm": [
 7.3,
 5.7,
@@ -1358,9 +8319,2226 @@
 ],
 "center": [
 3.36,
--0.37,
-4.63
-]
+47.84,
+3.42
+],
+"faces": {
+"hi": 12000,
+"lo": 2000
+},
+"srcFaces": 45944
+},
+{
+"id": "FMA7131",
+"name": "esophagus",
+"systems": [
+"alimentary"
+],
+"system": "alimentary",
+"region": "thorax",
+"extentCm": [
+2.6,
+4.5,
+24.9
+],
+"center": [
+0.35,
+47.39,
+-2.39
+],
+"faces": {
+"hi": 2642,
+"lo": 2642
+},
+"srcFaces": 2642
+},
+{
+"id": "FMA7148",
+"name": "stomach",
+"systems": [
+"alimentary"
+],
+"system": "alimentary",
+"region": "abdomen",
+"extentCm": [
+14.2,
+11.5,
+12.0
+],
+"center": [
+4.4,
+30.47,
+2.82
+],
+"faces": {
+"hi": 9384,
+"lo": 2800
+},
+"srcFaces": 9384
+},
+{
+"id": "FMA71567",
+"name": "set of anterior cardiac veins",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+7.6,
+6.2,
+6.4
+],
+"center": [
+1.77,
+40.38,
+3.57
+],
+"faces": {
+"hi": 5712,
+"lo": 1300
+},
+"srcFaces": 5712
+},
+{
+"id": "FMA71669",
+"name": "set of interventricular septal branches of right coronary artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+2.1,
+1.3,
+2.1
+],
+"center": [
+2.03,
+38.25,
+1.55
+],
+"faces": {
+"hi": 754,
+"lo": 754
+},
+"srcFaces": 754
+},
+{
+"id": "FMA71670",
+"name": "set of interventricular septal branches of left coronary artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+1.4,
+2.9,
+3.8
+],
+"center": [
+4.95,
+41.73,
+4.27
+],
+"faces": {
+"hi": 1214,
+"lo": 1214
+},
+"srcFaces": 1214
+},
+{
+"id": "FMA71704",
+"name": "set of nasal cartilages",
+"systems": [
+"respiratory"
+],
+"system": "respiratory",
+"region": "head",
+"extentCm": [
+2.9,
+4.1,
+3.7
+],
+"center": [
+0.0,
+68.72,
+7.98
+],
+"faces": {
+"hi": 6826,
+"lo": 2800
+},
+"srcFaces": 6826
+},
+{
+"id": "FMA71908",
+"name": "proximal phalanx of left middle finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.8,
+2.9,
+4.1
+],
+"center": [
+26.83,
+-10.21,
+3.63
+],
+"faces": {
+"hi": 1974,
+"lo": 1250
+},
+"srcFaces": 1974
+},
+{
+"id": "FMA71915",
+"name": "proximal phalanx of left index finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+2.2,
+2.3,
+3.8
+],
+"center": [
+29.18,
+-10.22,
+3.21
+],
+"faces": {
+"hi": 1684,
+"lo": 1250
+},
+"srcFaces": 1684
+},
+{
+"id": "FMA71916",
+"name": "proximal phalanx of left ring finger",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "upper-limb",
+"extentCm": [
+1.4,
+2.6,
+3.9
+],
+"center": [
+24.72,
+-9.72,
+3.53
+],
+"faces": {
+"hi": 1616,
+"lo": 1250
+},
+"srcFaces": 1616
+},
+{
+"id": "FMA7196",
+"name": "spleen",
+"systems": [
+"lymphoid"
+],
+"system": "lymphoid",
+"region": "abdomen",
+"extentCm": [
+7.4,
+9.9,
+8.4
+],
+"center": [
+8.01,
+29.6,
+-1.19
+],
+"faces": {
+"hi": 9016,
+"lo": 2000
+},
+"srcFaces": 9016
+},
+{
+"id": "FMA7197",
+"name": "liver",
+"systems": [
+"alimentary"
+],
+"system": "alimentary",
+"region": "abdomen",
+"extentCm": [
+19.9,
+15.0,
+17.4
+],
+"center": [
+-1.78,
+30.03,
+0.77
+],
+"faces": {
+"hi": 19416,
+"lo": 4000
+},
+"srcFaces": 19416
+},
+{
+"id": "FMA7198nsn",
+"name": "pancreas",
+"systems": [
+"alimentary",
+"endocrine"
+],
+"system": "alimentary",
+"region": "abdomen",
+"extentCm": [
+11.3,
+3.9,
+7.2
+],
+"center": [
+0.47,
+24.09,
+1.97
+],
+"faces": {
+"hi": 11414,
+"lo": 2800
+},
+"srcFaces": 11414
+},
+{
+"id": "FMA7202",
+"name": "gallbladder",
+"systems": [
+"alimentary"
+],
+"system": "alimentary",
+"region": "abdomen",
+"extentCm": [
+3.6,
+4.4,
+4.6
+],
+"center": [
+-5.42,
+26.47,
+4.14
+],
+"faces": {
+"hi": 13846,
+"lo": 2800
+},
+"srcFaces": 13846
+},
+{
+"id": "FMA7204",
+"name": "right kidney",
+"systems": [
+"urinary"
+],
+"system": "urinary",
+"region": "abdomen",
+"extentCm": [
+6.0,
+5.3,
+10.2
+],
+"center": [
+-6.48,
+23.37,
+-3.84
+],
+"faces": {
+"hi": 12000,
+"lo": 2000
+},
+"srcFaces": 12394
+},
+{
+"id": "FMA7205",
+"name": "left kidney",
+"systems": [
+"urinary"
+],
+"system": "urinary",
+"region": "abdomen",
+"extentCm": [
+6.1,
+4.4,
+10.3
+],
+"center": [
+5.55,
+24.91,
+-3.52
+],
+"faces": {
+"hi": 12000,
+"lo": 2000
+},
+"srcFaces": 15358
+},
+{
+"id": "FMA7206",
+"name": "duodenum",
+"systems": [
+"alimentary"
+],
+"system": "alimentary",
+"region": "abdomen",
+"extentCm": [
+12.0,
+5.6,
+9.8
+],
+"center": [
+-0.36,
+23.53,
+2.27
+],
+"faces": {
+"hi": 11950,
+"lo": 2800
+},
+"srcFaces": 11950
+},
+{
+"id": "FMA7207",
+"name": "jejunum",
+"systems": [
+"alimentary"
+],
+"system": "alimentary",
+"region": "abdomen",
+"extentCm": [
+18.9,
+8.2,
+13.5
+],
+"center": [
+0.9,
+17.21,
+3.3
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 31468
+},
+{
+"id": "FMA7208",
+"name": "ileum",
+"systems": [
+"alimentary"
+],
+"system": "alimentary",
+"region": "abdomen",
+"extentCm": [
+20.2,
+5.2,
+14.2
+],
+"center": [
+0.38,
+7.97,
+3.03
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 31250
+},
+{
+"id": "FMA7211",
+"name": "right testis",
+"systems": [
+"endocrine",
+"genital"
+],
+"system": "genital",
+"region": "pelvis",
+"extentCm": [
+2.1,
+2.3,
+2.9
+],
+"center": [
+-1.99,
+-11.25,
+4.25
+],
+"faces": {
+"hi": 278,
+"lo": 278
+},
+"srcFaces": 278
+},
+{
+"id": "FMA7212",
+"name": "left testis",
+"systems": [
+"endocrine",
+"genital"
+],
+"system": "genital",
+"region": "pelvis",
+"extentCm": [
+2.1,
+2.3,
+2.9
+],
+"center": [
+1.83,
+-11.28,
+4.26
+],
+"faces": {
+"hi": 280,
+"lo": 280
+},
+"srcFaces": 280
+},
+{
+"id": "FMA7234",
+"name": "tricuspid valve",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+4.8,
+3.2,
+4.8
+],
+"center": [
+0.59,
+40.57,
+1.97
+],
+"faces": {
+"hi": 8000,
+"lo": 1300
+},
+"srcFaces": 47268
+},
+{
+"id": "FMA7235",
+"name": "mitral valve",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+4.9,
+3.8,
+3.2
+],
+"center": [
+3.89,
+40.88,
+-0.54
+],
+"faces": {
+"hi": 8000,
+"lo": 1300
+},
+"srcFaces": 19102
+},
+{
+"id": "FMA7246",
+"name": "pulmonary valve",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+3.2,
+3.2,
+2.0
+],
+"center": [
+2.55,
+44.82,
+3.38
+],
+"faces": {
+"hi": 8000,
+"lo": 1300
+},
+"srcFaces": 18202
+},
+{
+"id": "FMA7260",
+"name": "anterior papillary muscle of right ventricle",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+3.5,
+2.2,
+2.9
+],
+"center": [
+3.03,
+38.75,
+5.22
+],
+"faces": {
+"hi": 3860,
+"lo": 1300
+},
+"srcFaces": 3860
+},
+{
+"id": "FMA7261",
+"name": "posterior papillary muscle of right ventricle",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+3.0,
+2.9,
+1.5
+],
+"center": [
+2.26,
+37.88,
+3.64
+],
+"faces": {
+"hi": 2730,
+"lo": 1300
+},
+"srcFaces": 2730
+},
+{
+"id": "FMA7262",
+"name": "septal papillary muscle of right ventricle",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+1.9,
+1.5,
+2.7
+],
+"center": [
+2.33,
+42.0,
+2.62
+],
+"faces": {
+"hi": 1898,
+"lo": 1300
+},
+"srcFaces": 1898
+},
+{
+"id": "FMA7266",
+"name": "posterior papillary muscle of left ventricle",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+2.9,
+4.2,
+3.0
+],
+"center": [
+6.14,
+39.64,
+1.61
+],
+"faces": {
+"hi": 3902,
+"lo": 1300
+},
+"srcFaces": 3902
+},
+{
+"id": "FMA7274",
+"name": "wall of heart",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+11.6,
+11.0,
+10.5
+],
+"center": [
+2.21,
+42.0,
+1.21
+],
+"faces": {
+"hi": 24000,
+"lo": 4000
+},
+"srcFaces": 331592
+},
+{
+"id": "FMA7333",
+"name": "upper lobe of right lung",
+"systems": [
+"respiratory"
+],
+"system": "respiratory",
+"region": "thorax",
+"extentCm": [
+10.9,
+15.4,
+18.9
+],
+"center": [
+-6.09,
+46.08,
+-0.56
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 30398
+},
+{
+"id": "FMA7337",
+"name": "lower lobe of right lung",
+"systems": [
+"respiratory"
+],
+"system": "respiratory",
+"region": "thorax",
+"extentCm": [
+12.6,
+17.4,
+17.9
+],
+"center": [
+-6.41,
+39.06,
+-0.62
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 65592
+},
+{
+"id": "FMA7370",
+"name": "upper lobe of left lung",
+"systems": [
+"respiratory"
+],
+"system": "respiratory",
+"region": "thorax",
+"extentCm": [
+11.4,
+16.8,
+20.8
+],
+"center": [
+6.28,
+45.25,
+0.32
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 40652
+},
+{
+"id": "FMA7371",
+"name": "lower lobe of left lung",
+"systems": [
+"respiratory"
+],
+"system": "respiratory",
+"region": "thorax",
+"extentCm": [
+10.9,
+17.8,
+19.4
+],
+"center": [
+7.14,
+39.43,
+-0.34
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 44288
+},
+{
+"id": "FMA7383",
+"name": "middle lobe of lung",
+"systems": [
+"respiratory"
+],
+"system": "respiratory",
+"region": "thorax",
+"extentCm": [
+11.6,
+14.6,
+10.5
+],
+"center": [
+-6.28,
+39.65,
+1.46
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 23478
+},
+{
+"id": "FMA7394",
+"name": "trachea",
+"systems": [
+"respiratory"
+],
+"system": "respiratory",
+"region": "thorax",
+"extentCm": [
+2.6,
+4.2,
+11.8
+],
+"center": [
+0.01,
+54.1,
+-1.14
+],
+"faces": {
+"hi": 13870,
+"lo": 2800
+},
+"srcFaces": 13870
+},
+{
+"id": "FMA7409",
+"name": "bronchus",
+"systems": [
+"respiratory"
+],
+"system": "respiratory",
+"region": "thorax",
+"extentCm": [
+24.4,
+15.6,
+24.5
+],
+"center": [
+0.2,
+43.05,
+-0.71
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 115630
+},
+{
+"id": "FMA7486",
+"name": "manubrium",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+5.5,
+5.1,
+5.2
+],
+"center": [
+0.0,
+50.31,
+4.4
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 11882
+},
+{
+"id": "FMA7487",
+"name": "body of sternum",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+4.7,
+4.2,
+11.6
+],
+"center": [
+0.0,
+42.78,
+7.6
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 19916
+},
+{
+"id": "FMA7488",
+"name": "xiphoid process",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+2.1,
+1.5,
+2.2
+],
+"center": [
+0.0,
+36.3,
+8.84
+],
+"faces": {
+"hi": 4086,
+"lo": 1250
+},
+"srcFaces": 4086
+},
+{
+"id": "FMA76751",
+"name": "set of posterior veins of left ventricle",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+6.1,
+6.2,
+4.2
+],
+"center": [
+4.75,
+38.92,
+0.38
+],
+"faces": {
+"hi": 4318,
+"lo": 1300
+},
+"srcFaces": 4318
+},
+{
+"id": "FMA76891",
+"name": "mesocolic taenia",
+"systems": [
+"alimentary"
+],
+"system": "alimentary",
+"region": "abdomen",
+"extentCm": [
+15.4,
+10.1,
+19.5
+],
+"center": [
+-0.28,
+15.23,
+0.86
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 31524
+},
+{
+"id": "FMA76892",
+"name": "omental taenia",
+"systems": [
+"alimentary"
+],
+"system": "alimentary",
+"region": "abdomen",
+"extentCm": [
+19.9,
+12.6,
+22.5
+],
+"center": [
+0.09,
+15.45,
+1.52
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 37118
+},
+{
+"id": "FMA76893",
+"name": "free taenia",
+"systems": [
+"alimentary"
+],
+"system": "alimentary",
+"region": "abdomen",
+"extentCm": [
+18.2,
+10.5,
+20.6
+],
+"center": [
+0.3,
+13.99,
+0.8
+],
+"faces": {
+"hi": 16000,
+"lo": 2800
+},
+"srcFaces": 49028
+},
+{
+"id": "FMA76994",
+"name": "right posterolateral branch of right coronary artery",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+5.4,
+5.1,
+1.9
+],
+"center": [
+4.71,
+37.83,
+0.41
+],
+"faces": {
+"hi": 2246,
+"lo": 1300
+},
+"srcFaces": 2246
+},
+{
+"id": "FMA7857",
+"name": "right first rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+5.3,
+6.8,
+5.8
+],
+"center": [
+-4.23,
+54.18,
+-1.01
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 14194
+},
+{
+"id": "FMA7875",
+"name": "right first costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+9.4,
+2.4,
+1.9
+],
+"center": [
+-0.59,
+51.39,
+2.65
+],
+"faces": {
+"hi": 2342,
+"lo": 1250
+},
+"srcFaces": 2342
+},
+{
+"id": "FMA7882",
+"name": "right second rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+8.0,
+10.8,
+8.8
+],
+"center": [
+-5.64,
+51.65,
+-0.15
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 23694
+},
+{
+"id": "FMA7886",
+"name": "right second costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+3.2,
+2.4,
+1.6
+],
+"center": [
+-2.83,
+47.84,
+5.55
+],
+"faces": {
+"hi": 2540,
+"lo": 1250
+},
+"srcFaces": 2540
+},
+{
+"id": "FMA7909",
+"name": "right third rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+9.2,
+13.5,
+10.2
+],
+"center": [
+-6.27,
+49.02,
+-0.53
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 30860
+},
+{
+"id": "FMA7913",
+"name": "right third costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+3.6,
+2.2,
+1.9
+],
+"center": [
+-3.3,
+44.81,
+6.56
+],
+"faces": {
+"hi": 2694,
+"lo": 1250
+},
+"srcFaces": 2694
+},
+{
+"id": "FMA7957",
+"name": "right fourth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+10.6,
+16.4,
+11.3
+],
+"center": [
+-6.83,
+46.36,
+-0.42
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 38488
+},
+{
+"id": "FMA7976",
+"name": "right fourth costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+5.3,
+1.3,
+2.8
+],
+"center": [
+-4.2,
+42.03,
+7.62
+],
+"faces": {
+"hi": 3486,
+"lo": 1250
+},
+"srcFaces": 3486
+},
+{
+"id": "FMA7987",
+"name": "left first rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+5.4,
+6.8,
+5.7
+],
+"center": [
+4.09,
+54.19,
+-1.01
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 15464
+},
+{
+"id": "FMA8005",
+"name": "left first costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+3.0,
+2.3,
+1.9
+],
+"center": [
+3.77,
+51.42,
+2.66
+],
+"faces": {
+"hi": 2204,
+"lo": 1250
+},
+"srcFaces": 2204
+},
+{
+"id": "FMA8012",
+"name": "left second rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+7.9,
+10.9,
+9.0
+],
+"center": [
+5.55,
+51.72,
+-0.17
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 25304
+},
+{
+"id": "FMA8031",
+"name": "left second costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+3.2,
+2.4,
+1.7
+],
+"center": [
+2.82,
+47.86,
+5.53
+],
+"faces": {
+"hi": 2350,
+"lo": 1250
+},
+"srcFaces": 2350
+},
+{
+"id": "FMA8039",
+"name": "left third rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+9.2,
+13.5,
+10.2
+],
+"center": [
+6.17,
+49.02,
+-0.53
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 31212
+},
+{
+"id": "FMA8058",
+"name": "left third costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+3.5,
+2.2,
+1.9
+],
+"center": [
+3.24,
+44.81,
+6.56
+],
+"faces": {
+"hi": 2428,
+"lo": 1250
+},
+"srcFaces": 2428
+},
+{
+"id": "FMA8066",
+"name": "right fifth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+11.2,
+18.3,
+12.2
+],
+"center": [
+-7.1,
+43.28,
+-0.47
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 41634
+},
+{
+"id": "FMA8070",
+"name": "right fifth costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+6.4,
+1.6,
+3.8
+],
+"center": [
+-5.02,
+39.02,
+8.63
+],
+"faces": {
+"hi": 4830,
+"lo": 1250
+},
+"srcFaces": 4830
+},
+{
+"id": "FMA8093",
+"name": "left fifth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+11.2,
+18.3,
+12.2
+],
+"center": [
+7.0,
+43.28,
+-0.47
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 41568
+},
+{
+"id": "FMA8112",
+"name": "left fifth costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+6.4,
+1.6,
+3.8
+],
+"center": [
+5.02,
+39.02,
+8.64
+],
+"faces": {
+"hi": 4536,
+"lo": 1250
+},
+"srcFaces": 4536
+},
+{
+"id": "FMA8148",
+"name": "left fourth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+10.6,
+16.4,
+11.4
+],
+"center": [
+6.73,
+46.34,
+-0.43
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 37922
+},
+{
+"id": "FMA8167",
+"name": "left fourth costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+5.3,
+1.3,
+2.8
+],
+"center": [
+4.2,
+42.03,
+7.62
+],
+"faces": {
+"hi": 3220,
+"lo": 1250
+},
+"srcFaces": 3220
+},
+{
+"id": "FMA8175",
+"name": "right sixth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+11.9,
+19.0,
+13.4
+],
+"center": [
+-7.48,
+40.44,
+-1.12
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 44634
+},
+{
+"id": "FMA8194",
+"name": "right sixth costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+7.8,
+2.3,
+5.4
+],
+"center": [
+-5.39,
+36.38,
+8.65
+],
+"faces": {
+"hi": 6078,
+"lo": 1250
+},
+"srcFaces": 6078
+},
+{
+"id": "FMA8202",
+"name": "left sixth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+11.9,
+19.0,
+13.4
+],
+"center": [
+7.38,
+40.44,
+-1.12
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 44434
+},
+{
+"id": "FMA8221",
+"name": "left sixth costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+7.8,
+2.3,
+5.4
+],
+"center": [
+5.39,
+36.38,
+8.66
+],
+"faces": {
+"hi": 5966,
+"lo": 1250
+},
+"srcFaces": 5966
+},
+{
+"id": "FMA8229",
+"name": "right seventh rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+12.1,
+17.6,
+14.0
+],
+"center": [
+-7.65,
+37.4,
+-1.74
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 43146
+},
+{
+"id": "FMA8248",
+"name": "right seventh costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+21.5,
+3.7,
+7.6
+],
+"center": [
+-0.24,
+33.92,
+7.87
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 10492
+},
+{
+"id": "FMA8256",
+"name": "left seventh rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+12.1,
+17.6,
+14.0
+],
+"center": [
+7.55,
+37.41,
+-1.74
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 44062
+},
+{
+"id": "FMA8275",
+"name": "left seventh costal cartilage",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+10.4,
+3.6,
+7.6
+],
+"center": [
+5.81,
+33.92,
+7.9
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 9902
+},
+{
+"id": "FMA8283",
+"name": "right eighth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+11.4,
+15.8,
+14.7
+],
+"center": [
+-7.39,
+34.25,
+-2.61
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 36646
+},
+{
+"id": "FMA8310",
+"name": "left eighth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+11.4,
+15.8,
+14.7
+],
+"center": [
+7.29,
+34.25,
+-2.61
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 37134
+},
+{
+"id": "FMA8364",
+"name": "right ninth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+11.2,
+12.8,
+15.0
+],
+"center": [
+-7.33,
+31.38,
+-3.82
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 34278
+},
+{
+"id": "FMA8391",
+"name": "left ninth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+11.2,
+12.8,
+15.0
+],
+"center": [
+7.24,
+31.38,
+-3.82
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 36020
+},
+{
+"id": "FMA8445",
+"name": "right tenth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+10.9,
+10.6,
+15.2
+],
+"center": [
+-7.26,
+28.42,
+-4.14
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 31010
+},
+{
+"id": "FMA8472",
+"name": "left tenth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+10.9,
+10.6,
+15.2
+],
+"center": [
+7.16,
+28.43,
+-4.14
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 31758
+},
+{
+"id": "FMA8531",
+"name": "right eleventh rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+9.7,
+7.9,
+12.8
+],
+"center": [
+-6.75,
+25.92,
+-4.83
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 22428
+},
+{
+"id": "FMA8532",
+"name": "left eleventh rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+9.7,
+7.9,
+12.8
+],
+"center": [
+6.66,
+25.92,
+-4.84
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 22826
+},
+{
+"id": "FMA8533",
+"name": "right twelfth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+6.4,
+4.3,
+9.5
+],
+"center": [
+-5.07,
+24.02,
+-5.63
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 13262
+},
+{
+"id": "FMA8534",
+"name": "left twelfth rib",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+6.4,
+4.3,
+9.5
+],
+"center": [
+5.07,
+24.02,
+-5.63
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 13726
+},
+{
+"id": "FMA9165",
+"name": "first thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+7.2,
+7.0,
+3.0
+],
+"center": [
+-0.18,
+56.22,
+-5.78
+],
+"faces": {
+"hi": 5614,
+"lo": 1250
+},
+"srcFaces": 5614
+},
+{
+"id": "FMA9187",
+"name": "second thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+7.0,
+7.1,
+3.5
+],
+"center": [
+-0.13,
+54.53,
+-6.3
+],
+"faces": {
+"hi": 8360,
+"lo": 1250
+},
+"srcFaces": 8360
+},
+{
+"id": "FMA9209",
+"name": "third thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+6.4,
+7.6,
+4.0
+],
+"center": [
+-0.14,
+52.43,
+-7.13
+],
+"faces": {
+"hi": 8910,
+"lo": 1250
+},
+"srcFaces": 8910
+},
+{
+"id": "FMA9248",
+"name": "fourth thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+6.9,
+7.0,
+4.4
+],
+"center": [
+0.0,
+50.26,
+-7.48
+],
+"faces": {
+"hi": 8930,
+"lo": 1250
+},
+"srcFaces": 8930
+},
+{
+"id": "FMA9352nsn",
+"name": "papillary muscle of left ventricle",
+"systems": [
+"cardiovascular"
+],
+"system": "cardiovascular",
+"region": "thorax",
+"extentCm": [
+2.5,
+3.6,
+3.3
+],
+"center": [
+4.47,
+40.14,
+3.25
+],
+"faces": {
+"hi": 4084,
+"lo": 1300
+},
+"srcFaces": 4084
+},
+{
+"id": "FMA9600",
+"name": "prostate",
+"systems": [
+"genital"
+],
+"system": "genital",
+"region": "abdomen",
+"extentCm": [
+3.5,
+3.2,
+2.3
+],
+"center": [
+0.0,
+-3.55,
+-2.67
+],
+"faces": {
+"hi": 1754,
+"lo": 1400
+},
+"srcFaces": 1754
+},
+{
+"id": "FMA9710",
+"name": "vomer",
+"systems": [
+"respiratory",
+"skeletal"
+],
+"system": "skeletal",
+"region": "head",
+"extentCm": [
+1.0,
+5.9,
+2.3
+],
+"center": [
+-0.07,
+68.96,
+3.8
+],
+"faces": {
+"hi": 2422,
+"lo": 1250
+},
+"srcFaces": 2422
+},
+{
+"id": "FMA9922",
+"name": "fifth thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+7.0,
+6.5,
+5.2
+],
+"center": [
+-0.18,
+47.45,
+-7.61
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 9834
+},
+{
+"id": "FMA9945",
+"name": "sixth thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+7.0,
+6.5,
+6.1
+],
+"center": [
+-0.18,
+44.29,
+-7.65
+],
+"faces": {
+"hi": 4896,
+"lo": 1250
+},
+"srcFaces": 4896
+},
+{
+"id": "FMA9968",
+"name": "seventh thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+7.2,
+6.4,
+6.0
+],
+"center": [
+-0.12,
+41.55,
+-7.48
+],
+"faces": {
+"hi": 9000,
+"lo": 1250
+},
+"srcFaces": 10740
+},
+{
+"id": "FMA9991",
+"name": "eighth thoracic vertebra",
+"systems": [
+"skeletal"
+],
+"system": "skeletal",
+"region": "thorax",
+"extentCm": [
+6.7,
+7.1,
+6.0
+],
+"center": [
+-0.03,
+38.64,
+-7.33
+],
+"faces": {
+"hi": 5206,
+"lo": 1250
+},
+"srcFaces": 5206
 }
 ]
 }

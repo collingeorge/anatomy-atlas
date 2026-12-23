@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anatomy atlas demo</title>
-<meta name="claude:search" content="Interactive 3D anatomy viewer of the human thorax built from BodyParts3D MRI-derived meshes. Rotate, zoom and fly around the heart, lungs, ribs, sternum, vertebrae, aorta, liver and stomach; click a structure to label it and read its measured size; toggle organ systems, cut the body with a sliding plane, and separate the parts in an exploded view. A study atlas like a body browser or 3D anatomy app.">
+<title>Anatomy atlas</title>
+<meta name="claude:search" content="Interactive 3D atlas of the human skeleton and internal organs built from BodyParts3D MRI-derived meshes. Pick a body region, rotate, zoom and fly around the bones, heart, lungs, liver, intestines, kidneys and glands; click a structure to label it and read its measured size; toggle organ systems, cut the body with sliding planes, and separate parts in an exploded view. A study atlas like a body browser or 3D anatomy app.">
 <link rel="stylesheet" href="style.css">
 <script type="importmap">
 {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
@@ -12,9 +12,9 @@
 </head>
 <body>
 <header class="top">
-  <div class="brand"><span class="eyebrow">Anatomy atlas · demo</span><h1>Thorax and upper abdomen</h1></div>
-  <div class="hint" id="hint">Drag to orbit · scroll to zoom · right-drag to pan · click a structure</div>
-  <div class="status" id="status">Loading meshes…</div>
+  <div class="brand"><span class="eyebrow">Anatomy atlas · 0.2</span><h1>Skeleton and viscera</h1></div>
+  <nav class="chips" id="regions" aria-label="Body region"></nav>
+  <div class="status" id="status">Loading…</div>
 </header>
 
 <main class="stage">
@@ -28,14 +28,19 @@
       <ul class="systems" id="systems"></ul>
     </section>
     <section>
+      <h2>View</h2>
+      <label class="check"><input id="focusOnly" type="checkbox"> Show only the selected region</label>
+      <label class="slider"><span>Detail</span>
+        <select id="detail"><option value="auto">Auto</option><option value="hi">High</option><option value="lo">Low</option></select>
+      </label>
+    </section>
+    <section>
       <h2>Cutaway</h2>
-      <div class="row">
-        <div class="seg" role="radiogroup" aria-label="Cut plane">
-          <button type="button" class="seg__btn is-on" data-axis="none">Off</button>
-          <button type="button" class="seg__btn" data-axis="x">Sagittal</button>
-          <button type="button" class="seg__btn" data-axis="z">Coronal</button>
-          <button type="button" class="seg__btn" data-axis="y">Axial</button>
-        </div>
+      <div class="seg" role="radiogroup" aria-label="Cut plane">
+        <button type="button" class="seg__btn is-on" data-axis="none">Off</button>
+        <button type="button" class="seg__btn" data-axis="x">Sagittal</button>
+        <button type="button" class="seg__btn" data-axis="z">Coronal</button>
+        <button type="button" class="seg__btn" data-axis="y">Axial</button>
       </div>
       <label class="slider"><span>Depth</span><input id="cut" type="range" min="0" max="100" value="50"></label>
       <label class="check"><input id="flip" type="checkbox"> Flip side</label>
@@ -61,6 +66,7 @@
     <h2 id="infoName">Nothing selected</h2>
     <p class="meta" id="infoSys">Click any part of the model. Hover to preview its name.</p>
     <dl class="facts" id="infoFacts" hidden>
+      <dt>Region</dt><dd id="freg"></dd>
       <dt>Width</dt><dd id="fx"></dd>
       <dt>Depth</dt><dd id="fz"></dd>
       <dt>Height</dt><dd id="fy"></dd>
@@ -81,7 +87,7 @@
 </main>
 
 <footer class="foot">
-  <p>Meshes: <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>, © The Database Center for Life Science, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en">CC Attribution-Share Alike 2.1 Japan</a>; one adult male, segmented from MRI, decimated for the browser. Sizes are measured from the meshes. Educational demonstration, not clinical guidance.</p>
+  <p>Meshes: <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>, © The Database Center for Life Science, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en">CC Attribution-Share Alike 2.1 Japan</a>; one adult male, segmented from MRI, decimated and compressed for the browser. Sizes are measured from the source meshes. Educational demonstration, not clinical guidance.</p>
 </footer>
 
 <script type="module" src="app.js"></script>

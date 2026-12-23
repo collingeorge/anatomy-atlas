@@ -16,6 +16,12 @@ h1,h2{font-family:var(--serif);font-weight:400;color:var(--navy);margin:0}
 .top{display:flex;align-items:flex-end;gap:1.5rem;padding:.9rem 1rem .7rem;border-bottom:1px solid var(--line);background:var(--paper);flex-wrap:wrap}
 .top h1{font-size:1.35rem;line-height:1.1}
 .hint{font-size:.78rem;color:var(--muted);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem;flex:1}
+.chip{border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:.76rem;padding:.3rem .65rem;border-radius:999px;cursor:pointer}
+.chip:hover{border-color:var(--gold)}
+.chip.is-on{background:var(--navy);border-color:var(--navy);color:#fff}
+.slider select{font:inherit;font-size:.78rem;padding:.2rem .3rem;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink)}
+.list li small{color:var(--muted);font-size:.68rem;margin-left:auto}
 .status{font-family:var(--mono);font-size:.7rem;color:var(--muted)}
 .stage{position:relative;flex:1;min-height:520px;overflow:hidden}
 #view{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
@@ -64,7 +70,7 @@ input[type=checkbox]{accent-color:var(--navy)}
 .foot p{margin:0}
 .foot a{color:var(--navy)}
 @media (max-width:860px){
-  .hint{display:none}
+  .chips{order:3;width:100%}
   .panel{position:static;width:auto;max-height:none;border-radius:0;border-left:0;border-right:0}
   .stage{display:flex;flex-direction:column;min-height:0}
   #view,.labels{position:relative;height:60vh;min-height:340px}
