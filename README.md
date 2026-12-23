@@ -47,7 +47,7 @@ Educational tool. Not clinical guidance, not a medical device, and not a substit
 
 Every mesh resolves to a name and at least one system; none is unclassified. Coverage is strongest for bone, skeletal muscle and the viscera, thinnest for peripheral nerves, lymphatics and small vessels.
 
-**Loaded in v0.2:** the 413 meshes whose systems include skeletal, cardiovascular, respiratory, alimentary, urinary, genital, endocrine or lymphoid. By region after classification: head 74, neck 13, thorax 126, abdomen 53, pelvis 15, upper limb 64, lower limb 68. The subject measures 164.2 cm from skull vertex to sole.
+**Loaded in v0.2:** the 413 meshes whose systems include skeletal, cardiovascular, respiratory, alimentary, urinary, genital, endocrine or lymphoid. By region after classification: head 74, neck 13, thorax 126, abdomen 53, pelvis 17, upper limb 64, lower limb 66. The subject measures 164.2 cm from skull vertex to sole.
 
 **Region assignment.** A structure takes its region from the part-of tree (head, neck, thorax, abdomen, pelvis, upper limb, lower limb). Where the tree lists several, the most specific wins (hip bones and sacrum, filed under abdomen, lower limb and pelvis, go to pelvis; a clavicle filed under thorax and upper limb goes to thorax). Vertebrae filed only under "back" go by level. The 68 structures with no region in the tree (costal cartilages, abdominal vessels, the pituitary, the appendix) take the region of the nearest classified bone by centroid. Pelvic viscera that the tree files under a limb go to pelvis. A structure that the source lists in more than one system (the nasal bones are both skeletal and respiratory) is drawn with its primary system and the panel shows all of them.
 
@@ -107,7 +107,7 @@ The atlas is its own repository, pinned by the CM-2026 site builder like the oth
 | Version | Scope | Done when |
 |---|---|---|
 | 0.1 | Thorax demo: 80 parts, six systems, select, label, measure, toggles, cut planes, explode, one tour | This commit |
-| 0.2 | Whole-body skeleton and viscera, region files, meshopt, low and high detail, region in the URL | Done: 413 parts, 50 files, low set 0.59 M triangles on a phone, render test green |
+| 0.2 | Whole-body skeleton and viscera, region files, meshopt, low and high detail, region in the URL | Done: 413 parts, 48 files, low set 0.59 M triangles on a phone, render test green |
 | 0.3 | Muscular, nervous and vascular systems; peel order; search with synonyms | All 937 mirror meshes in; every system toggles |
 | 0.4 | Cut caps, tours per region, compare mode, keyboard and screen-reader pass | Tours for six regions; accessibility checklist passes |
 | 0.5 | Sourced notes for the first 150 structures; licence and citation pages | Notes verified and keyed |

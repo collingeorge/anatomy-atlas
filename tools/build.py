@@ -77,6 +77,9 @@ for i in ids:
     if region[i]: continue
     c = raw[i].bounds.mean(axis=0)
     region[i] = A_reg[int(np.argmin(np.linalg.norm(A - c, axis=1)))]; fallback += 1
+    # genital and urinary viscera never belong to a limb (the epididymis sits nearest the femur)
+    if region[i] in ("lower-limb", "upper-limb") and primary_system(classes[i]["systems"]) in ("genital", "urinary"):
+        region[i] = "pelvis"
 print("regions by nearest bone:", fallback)
 
 # decimate and group

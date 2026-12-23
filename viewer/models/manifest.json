@@ -87,7 +87,7 @@
 9.12
 ]
 ],
-"parts": 15
+"parts": 17
 },
 "upper-limb": {
 "bbox": [
@@ -117,7 +117,7 @@
 12.11
 ]
 ],
-"parts": 68
+"parts": 66
 }
 },
 "files": [
@@ -321,24 +321,6 @@
 },
 {
 "region": "lower-limb",
-"system": "genital",
-"lod": "hi",
-"path": "lower-limb-genital.hi.glb",
-"bytes": 4784,
-"faces": 604,
-"parts": 2
-},
-{
-"region": "lower-limb",
-"system": "genital",
-"lod": "lo",
-"path": "lower-limb-genital.lo.glb",
-"bytes": 4784,
-"faces": 604,
-"parts": 2
-},
-{
-"region": "lower-limb",
 "system": "skeletal",
 "lod": "hi",
 "path": "lower-limb-skeletal.hi.glb",
@@ -414,18 +396,18 @@
 "system": "genital",
 "lod": "hi",
 "path": "pelvis-genital.hi.glb",
-"bytes": 73068,
-"faces": 12872,
-"parts": 5
+"bytes": 77032,
+"faces": 13476,
+"parts": 7
 },
 {
 "region": "pelvis",
 "system": "genital",
 "lod": "lo",
 "path": "pelvis-genital.lo.glb",
-"bytes": 29904,
-"faces": 4758,
-"parts": 5
+"bytes": 33864,
+"faces": 5362,
+"parts": 7
 },
 {
 "region": "pelvis",
@@ -2359,7 +2341,7 @@
 "genital"
 ],
 "system": "genital",
-"region": "lower-limb",
+"region": "pelvis",
 "extentCm": [
 1.1,
 2.0,
@@ -2383,7 +2365,7 @@
 "genital"
 ],
 "system": "genital",
-"region": "lower-limb",
+"region": "pelvis",
 "extentCm": [
 1.1,
 2.0,
