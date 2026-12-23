@@ -6,6 +6,15 @@
 //   python3 -m http.server 8765 --directory viewer &
 //   THREE_DIR=vendor/three node tools/render-test.js
 const { chromium } = require('playwright');
+let AxeBuilder = null; try { AxeBuilder = require('@axe-core/playwright').default; } catch { console.log('axe-core not installed: accessibility scan skipped (npm install @axe-core/playwright)'); }
+async function axe(page, label, errs) {
+  if (!AxeBuilder) return;
+  const r = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'best-practice']).analyze();
+  const bad = r.violations.filter(v => ['serious', 'critical'].includes(v.impact));
+  console.log(`axe ${label}: ${r.violations.length} violations (${bad.length} serious or critical), ${r.passes.length} rules passed`);
+  r.violations.forEach(v => console.log(`  - [${v.impact}] ${v.id}: ${v.help} (${v.nodes.length} nodes: ${v.nodes.slice(0, 3).map(n => n.target.join(' ')).join('; ')})`));
+  if (bad.length) errs.push(`axe ${label}: ${bad.map(v => v.id).join(', ')}`);
+}
 const fs = require('fs'), path = require('path');
 const V = process.env.THREE_DIR || 'vendor/three/';  // extracted npm package three@0.170.0
 const BASE = process.env.VIEWER_URL || 'http://localhost:8765/index.html';
@@ -20,6 +29,11 @@ function routeCdn(page) {
   });
 }
 const settled = (p) => p.waitForFunction(() => /structures/.test(document.getElementById('status').textContent), null, { timeout: 120000 });
+// wait until the structure count has stopped changing (files arrive in stages), at most 90 s
+async function stable(p) {
+  let last = '', same = 0;
+  for (let i = 0; i < 90 && same < 3; i++) { await p.waitForTimeout(1000); const t = await p.textContent('#status'); same = t === last ? same + 1 : 0; last = t; }
+}
 
 (async () => {
   const b = await chromium.launch(); const errs = [];
@@ -28,7 +42,7 @@ const settled = (p) => p.waitForFunction(() => /structures/.test(document.getEle
   p.on('console', m => { if (m.type() === 'error') errs.push('console: ' + m.text().slice(0, 300)); });
   p.on('pageerror', e => errs.push('pageerror: ' + e.message));
   await routeCdn(p);
-  await p.goto(BASE); await settled(p); await p.waitForTimeout(2500);
+  await p.goto(BASE); await settled(p); await stable(p);
   const status = async () => (await p.textContent('#status')).trim();
   console.log('whole body:', await status());
   await p.screenshot({ path: `${OUT}/01-body.png` });
@@ -77,18 +91,47 @@ const settled = (p) => p.waitForFunction(() => /structures/.test(document.getEle
   await p.fill('#search', 'biceps'); await p.waitForTimeout(300); console.log('search biceps:', (await p.textContent('#count')).trim());
   await p.screenshot({ path: `${OUT}/11-search.png` });
 
+  // 0.4: cut caps, region tour, compare, keyboard on the model, accessibility scan
+  await p.click('#reset'); await p.waitForTimeout(1500);
+  await p.click('.chip[data-region="thorax"]'); await p.waitForTimeout(3000);
+  await p.check('#focusOnly'); await p.click('.seg__btn[data-axis="z"]'); await p.check('#flip'); await p.fill('#cut', '45'); await p.dispatchEvent('#cut', 'input'); await p.waitForTimeout(800);
+  await p.screenshot({ path: `${OUT}/13-caps.png` });
+  await p.uncheck('#caps'); await p.waitForTimeout(300); await p.screenshot({ path: `${OUT}/13b-nocaps.png` }); await p.check('#caps');
+  await p.click('.seg__btn[data-axis="none"]'); await p.uncheck('#focusOnly');
+  console.log('tour button:', (await p.textContent('#tour')).trim());
+  await p.click('#tour'); await p.waitForTimeout(7500);
+  console.log('tour caption:', (await p.textContent('#caption')).replace(/\s+/g, ' ').trim(), '| selected:', (await p.textContent('#infoName')).trim());
+  await p.screenshot({ path: `${OUT}/14-tour.png` });
+  await p.keyboard.press('Escape'); await p.waitForTimeout(400);
+  console.log('after escape:', (await p.textContent('#tour')).trim(), '| caption hidden:', await p.getAttribute('#caption', 'hidden') !== null);
+  await p.click('#reset'); await p.waitForTimeout(1500); await p.click('.chip[data-region="abdomen"]'); await p.waitForTimeout(2500);
+  await p.keyboard.press('/'); await p.keyboard.type('left kidney'); await p.waitForTimeout(200); await p.keyboard.press('Enter'); await p.waitForTimeout(1300);
+  await p.click('#compare'); console.log('compare hint:', (await p.textContent('#compareHint')).trim().slice(0, 60));
+  await p.fill('#search', 'right kidney'); await p.waitForTimeout(200); await p.focus('#search'); await p.keyboard.press('Enter'); await p.waitForTimeout(1500);
+  console.log('compare box hidden:', await p.getAttribute('#compareBox', 'hidden') !== null, '|', (await p.textContent('#cmpA')).trim(), 'vs', (await p.textContent('#cmpB')).trim(), '|', (await p.textContent('#cmpSizeA')).trim(), '/', (await p.textContent('#cmpSizeB')).trim(), '|', await status());
+  await p.screenshot({ path: `${OUT}/15-compare.png` });
+  await p.click('#compareClear'); await p.waitForTimeout(300); console.log('after end comparison:', await status());
+  await p.click('#reset'); await p.waitForTimeout(1500);
+  await p.focus('#view'); for (let i = 0; i < 4; i++) await p.keyboard.press('ArrowLeft'); await p.keyboard.press('+'); await p.keyboard.press('Enter'); await p.waitForTimeout(400);
+  console.log('keyboard pick at centre:', (await p.textContent('#infoName')).trim());
+  await p.keyboard.press('Backspace'); await p.waitForTimeout(200);
+  await p.keyboard.press('Tab'); console.log('tab from canvas lands on:', await p.evaluate(() => document.activeElement.id || document.activeElement.className));
+  await axe(p, 'light', errs);
+
   const dk = await b.newContext({ viewport: { width: 1400, height: 900 }, deviceScaleFactor: 1, colorScheme: 'dark' });
   const d = await dk.newPage(); d.on('pageerror', e => errs.push('dark pageerror: ' + e.message)); await routeCdn(d);
   await d.goto(BASE + '#thorax'); await settled(d); await d.waitForTimeout(2500);
   await d.mouse.click(700, 420); await d.waitForTimeout(500);
   console.log('dark thorax click:', (await d.textContent('#infoName')).trim());
   await d.screenshot({ path: `${OUT}/12-dark.png` });
+  await axe(d, 'dark', errs);
 
   const m = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true });
   const q = await m.newPage(); q.on('pageerror', e => errs.push('phone pageerror: ' + e.message)); await routeCdn(q);
-  await q.goto(BASE); await settled(q); await q.waitForTimeout(2500);
+  await q.goto(BASE); await settled(q); await stable(q);
   console.log('phone:', (await q.textContent('#status')).trim(), '| scrollWidth', await q.evaluate(() => document.documentElement.scrollWidth));
   await q.screenshot({ path: `${OUT}/07-phone.png` });
+  await axe(q, 'phone', errs);
   await b.close();
   console.log('errors:', errs.length ? JSON.stringify(errs, null, 1) : 'none');
   process.exit(errs.length ? 1 : 0);

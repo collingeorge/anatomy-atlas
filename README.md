@@ -2,7 +2,7 @@
 
 An open, browser-based 3D atlas of human anatomy for study: click any structure to name and measure it, show or hide organ systems, cut the body with sliding planes, separate the parts, and fly through regions on guided tours. Built on **BodyParts3D**, an MRI-segmented whole-body dataset with about 2,000 structures labelled with Foundational Model of Anatomy (FMA) terms, so shapes, sizes and positions are those of a real adult body and names come from a controlled vocabulary rather than from the author.
 
-**Status: v0.3, the whole body.** All 934 BodyParts3D meshes: 934 structures in twelve systems, four peelable layers (skin, muscles, organs, bones) and seven body regions, two detail levels, meshopt-compressed, loaded by layer and region. Search understands common and Latin synonyms. Open `viewer/index.html` over HTTP (`python3 -m http.server --directory viewer`) or see the hosted copy once the site integration lands.
+**Status: v0.4.** All 934 BodyParts3D meshes in twelve systems, four peelable layers (skin, muscles, organs, bones) and seven body regions, two detail levels, meshopt-compressed, loaded by layer and region. Cut planes show solid cut faces. Each region has a guided tour. Two structures can be compared side by side. Search understands common and Latin synonyms. The interface passes an axe-core scan and is fully keyboard-operable ([ACCESSIBILITY.md](ACCESSIBILITY.md)). Open `viewer/index.html` over HTTP (`python3 -m http.server --directory viewer`) or see the hosted copy once the site integration lands.
 
 Educational tool. Not clinical guidance, not a medical device, and not a substitute for a dissection course or a reviewed textbook. One male subject; see *Limits*.
 
@@ -81,18 +81,21 @@ Meshopt compression and vertex quantisation take the glTF files to roughly a thi
 
 ## 5. Viewer architecture (`viewer/`)
 
-Plain ES modules, no bundler; three.js is loaded from a CDN in the repository copy and will be vendored into the site so the page runs under a `script-src 'self'` policy. `viewer/app.js` currently holds these concerns in one file; the split into modules moved to 0.4 so that 0.3 could ship the data:
+Plain ES modules, no bundler; three.js is loaded from a CDN in the repository copy and will be vendored into the site so the page runs under a `script-src 'self'` policy. `viewer/app.js` is the entry point; the modules in `viewer/js/`:
 
-- `scene`: renderer, lights, camera, controls, resize, frame loop
-- `loader`: manifest, layer, region and system files on demand; staged low detail (bones, organs, muscles, skin), then high detail for the focused region, swapped per part as files arrive
-- `parts`: registry of structures, materials, per-system palette and vessel overrides
-- `select`: raycasting that respects cut planes, hover, pinned labels, info panel
-- `systems`: visibility, opacity, peel order
-- `cut`: clipping planes with stencil caps
-- `explode`: per-region offsets
-- `tours`: keyframed camera paths with timed labels
-- `search`: name and synonym index, keyboard handling
-- `state`: the focused region in the URL hash (`#thorax`), full view state in 0.4
+- `state`: constants (palette, layers, region labels), the shared mutable state object, and helpers such as the detail-level rule
+- `scene`: renderer (stencil buffer on), lights, camera, orbit controls, camera tweens, keyboard orbit, resize and the frame loop with before- and after-render hooks
+- `loader`: manifest and part registry; glTF files by layer, region, system and detail, staged so bones appear first; the skin's depth offset
+- `visibility`: which mesh of each part is drawn, at what opacity: systems, layers, peel, region focus, isolation and compare
+- `regions`: region chips, region boxes, framing, the URL hash (`#thorax`)
+- `select`: raycasting that respects the cut plane, hover, selection, pinned labels, the info panel, isolate and compare
+- `cut`: clipping planes and stencil caps: a back-face increment, front-face decrement pass per system, then a cap plane in that system's colour where the count is non-zero
+- `explode`: per-part offsets from the centre of the focused region
+- `tours`: the whole-body fly-through and per-region tours (stops named in `TOURS`), with a live caption that gives the structure's name, systems, measured size and synonyms
+- `search`: the structure list with synonym and spelling folding and keyboard navigation
+- `panels`: layers and peel, systems, reset, keyboard handling for the canvas
+
+Full view state in the URL (cut, peel, selection) is still to come.
 
 Palette and type follow collinbgeorge.com (navy, gold, Georgia headings, Inter text), with a dark theme from the same tokens.
 
@@ -111,7 +114,7 @@ The atlas is its own repository, pinned by the CM-2026 site builder like the oth
 | 0.1 | Thorax demo: 80 parts, six systems, select, label, measure, toggles, cut planes, explode, one tour | This commit |
 | 0.2 | Whole-body skeleton and viscera, region files, meshopt, low and high detail, region in the URL | Done: 413 parts, 48 files, low set 0.59 M triangles on a phone, render test green |
 | 0.3 | Muscular, nervous and sense systems, skin; layers with a peel slider; search with synonyms and keyboard | Done: all 934 mirror meshes in; every system and layer toggles; search matches synonyms and spellings |
-| 0.4 | Module split, cut caps, tours per region, compare mode, keyboard and screen-reader pass | Tours for six regions; accessibility checklist passes |
+| 0.4 | Module split, cut caps, tours per region, compare mode, keyboard and screen-reader pass | Done: tours for all seven regions plus the fly-through; axe-core 0 violations in light, dark and phone layouts; checklist in ACCESSIBILITY.md |
 | 0.5 | Sourced notes for the first 150 structures; licence and citation pages | Notes verified and keyed |
 | 1.0 | Site launch at /anatomy; remaining notes scheduled by region | Live, budgets met, render tests green |
 
@@ -146,9 +149,11 @@ python3 tools/build.py /path/to/BodyParts3D_data classes.json tools/stl-ids.txt 
 
 `tools/stl-ids.txt` lists the mesh ids in the mirror's `stl/` folder and is also the v0.3 selection (every mesh); `tools/select-0.2.txt` is the v0.2 subset. `tools/synonyms.json` is the synonym table the build attaches to parts.
 
-Headless render test (needs Playwright and an extracted copy of the `three@0.170.0` npm package, served in place of the CDN):
+Headless render test (needs Playwright and an extracted copy of the `three@0.170.0` npm package, served in place of the CDN; `@axe-core/playwright` on the module path adds the accessibility scan, otherwise it is skipped with a note):
 
 ```bash
 python3 -m http.server 8765 --directory viewer &
 THREE_DIR=vendor/three node tools/render-test.js
 ```
+
+The test walks regions, layers, peel, systems, cut planes with and without caps, explode, selection, search, a region tour, compare, keyboard control of the model and dark mode, screenshots each state, runs axe on three layouts and fails on any console error, page error or serious axe violation. `window.atlas` exposes the state object and cap statistics for debugging.

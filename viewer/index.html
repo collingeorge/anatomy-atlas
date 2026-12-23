@@ -11,18 +11,20 @@
 </script>
 </head>
 <body>
+<a class="skip" href="#controls">Skip to controls</a>
 <header class="top">
-  <div class="brand"><span class="eyebrow">Anatomy atlas · 0.3</span><h1>Whole body</h1></div>
+  <div class="brand"><span class="eyebrow">Anatomy atlas · 0.4</span><h1>Whole body</h1></div>
   <nav class="chips" id="regions" aria-label="Body region"></nav>
-  <div class="status" id="status">Loading…</div>
+  <div class="status" id="status" role="status" aria-live="polite">Loading…</div>
 </header>
 
 <main class="stage">
-  <canvas id="view"></canvas>
-  <div id="labels" class="labels" aria-live="polite"></div>
-  <div id="hover" class="hover" hidden></div>
+  <canvas id="view" tabindex="0" role="application" aria-label="Three-dimensional model. Arrow keys orbit, plus and minus zoom, Enter selects the structure at the centre, Backspace clears. Use the structure list to pick by name."></canvas>
+  <div id="labels" class="labels" aria-hidden="true"></div>
+  <div id="hover" class="hover" aria-hidden="true" hidden></div>
+  <div id="caption" class="caption" role="status" aria-live="polite" hidden></div>
 
-  <aside class="panel panel--left">
+  <aside class="panel panel--left" id="controls" aria-label="View controls">
     <section>
       <h2>Layers</h2>
       <ul class="layers" id="layers"></ul>
@@ -43,13 +45,14 @@
     <section>
       <h2>Cutaway</h2>
       <div class="seg" role="radiogroup" aria-label="Cut plane">
-        <button type="button" class="seg__btn is-on" data-axis="none">Off</button>
-        <button type="button" class="seg__btn" data-axis="x">Sagittal</button>
-        <button type="button" class="seg__btn" data-axis="z">Coronal</button>
-        <button type="button" class="seg__btn" data-axis="y">Axial</button>
+        <button type="button" class="seg__btn is-on" role="radio" aria-checked="true" data-axis="none">Off</button>
+        <button type="button" class="seg__btn" role="radio" aria-checked="false" data-axis="x">Sagittal</button>
+        <button type="button" class="seg__btn" role="radio" aria-checked="false" data-axis="z">Coronal</button>
+        <button type="button" class="seg__btn" role="radio" aria-checked="false" data-axis="y">Axial</button>
       </div>
       <label class="slider"><span>Depth</span><input id="cut" type="range" min="0" max="100" value="50"></label>
       <label class="check"><input id="flip" type="checkbox"> Flip side</label>
+      <label class="check"><input id="caps" type="checkbox" checked> Solid cut faces</label>
     </section>
     <section>
       <h2>Separation</h2>
@@ -58,7 +61,7 @@
     <section>
       <h2>Camera</h2>
       <div class="btns">
-        <button type="button" id="tour" class="btn btn--gold">Fly-through</button>
+        <button type="button" id="tour" class="btn btn--gold" aria-pressed="false">Fly-through</button>
         <button type="button" id="front" class="btn">Front</button>
         <button type="button" id="side" class="btn">Left</button>
         <button type="button" id="back" class="btn">Back</button>
@@ -67,7 +70,7 @@
     </section>
   </aside>
 
-  <aside class="panel panel--right" id="info">
+  <aside class="panel panel--right" id="info" aria-label="Selected structure and structure list">
     <p class="eyebrow">Selected structure</p>
     <h2 id="infoName">Nothing selected</h2>
     <p class="meta" id="infoSys">Click any part of the model. Hover to preview its name.</p>
@@ -81,9 +84,23 @@
       <dt>Mesh</dt><dd id="ffaces"></dd>
     </dl>
     <div class="btns" id="infoBtns" hidden>
-      <button type="button" id="isolate" class="btn">Isolate</button>
+      <button type="button" id="isolate" class="btn" aria-pressed="false">Isolate</button>
       <button type="button" id="focus" class="btn">Fly to</button>
+      <button type="button" id="compare" class="btn" aria-pressed="false">Compare with…</button>
       <button type="button" id="clear" class="btn">Clear</button>
+    </div>
+    <p class="meta" id="compareHint" role="status" hidden></p>
+    <div class="compare" id="compareBox" hidden>
+      <table>
+        <caption class="eyebrow">Side by side</caption>
+        <thead><tr><th scope="col"></th><th scope="col" id="cmpA"></th><th scope="col" id="cmpB"></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Size (W × D × H)</th><td id="cmpSizeA"></td><td id="cmpSizeB"></td></tr>
+          <tr><th scope="row">System</th><td id="cmpSysA"></td><td id="cmpSysB"></td></tr>
+          <tr><th scope="row">Region</th><td id="cmpRegA"></td><td id="cmpRegB"></td></tr>
+        </tbody>
+      </table>
+      <button type="button" id="compareClear" class="btn">End comparison</button>
     </div>
     <details class="list" id="listBox">
       <summary>All structures (<span id="count">0</span>)</summary>
