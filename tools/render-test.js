@@ -57,6 +57,33 @@ const settled = (p) => p.waitForFunction(() => /structures/.test(document.getEle
 
   await p.selectOption('#detail', 'lo'); await p.waitForTimeout(2000); console.log('low detail:', await status());
 
+  // 0.3: layers, peel, synonym search
+  await p.click('#reset'); await p.waitForTimeout(1500); await p.selectOption('#detail', 'lo'); await p.waitForTimeout(1500);
+  await p.check('#layer-skin'); await p.waitForTimeout(3000); console.log('with skin:', await status());
+  await p.screenshot({ path: `${OUT}/08-skin.png` });
+  await p.fill('#peel', '45'); await p.dispatchEvent('#peel', 'input'); await p.waitForTimeout(600);
+  console.log('peel 45:', (await p.textContent('#peelLabel')).trim(), '|', await status());
+  await p.screenshot({ path: `${OUT}/09-peel-skin.png` });
+  await p.fill('#peel', '67'); await p.dispatchEvent('#peel', 'input'); await p.waitForTimeout(600);
+  await p.screenshot({ path: `${OUT}/10-muscles.png` });
+  await p.fill('#peel', '100'); await p.dispatchEvent('#peel', 'input'); await p.waitForTimeout(600);
+  console.log('peel 100:', (await p.textContent('#peelLabel')).trim(), '|', await status());
+  await p.fill('#peel', '0'); await p.dispatchEvent('#peel', 'input'); await p.uncheck('#layer-skin');
+  await p.keyboard.press('/'); await p.keyboard.type('kneecap'); await p.waitForTimeout(300);
+  console.log('search kneecap:', (await p.textContent('#count')).trim(), '|', (await p.textContent('#partList li')).replace(/\s+/g, ' ').trim());
+  await p.keyboard.press('Enter'); await p.waitForTimeout(1500);
+  console.log('enter selected:', (await p.textContent('#infoName')).trim(), '| aka:', (await p.textContent('#faka')).trim());
+  await p.fill('#search', 'oesophagus'); await p.waitForTimeout(300); console.log('search oesophagus:', (await p.textContent('#count')).trim());
+  await p.fill('#search', 'biceps'); await p.waitForTimeout(300); console.log('search biceps:', (await p.textContent('#count')).trim());
+  await p.screenshot({ path: `${OUT}/11-search.png` });
+
+  const dk = await b.newContext({ viewport: { width: 1400, height: 900 }, deviceScaleFactor: 1, colorScheme: 'dark' });
+  const d = await dk.newPage(); d.on('pageerror', e => errs.push('dark pageerror: ' + e.message)); await routeCdn(d);
+  await d.goto(BASE + '#thorax'); await settled(d); await d.waitForTimeout(2500);
+  await d.mouse.click(700, 420); await d.waitForTimeout(500);
+  console.log('dark thorax click:', (await d.textContent('#infoName')).trim());
+  await d.screenshot({ path: `${OUT}/12-dark.png` });
+
   const m = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true });
   const q = await m.newPage(); q.on('pageerror', e => errs.push('phone pageerror: ' + e.message)); await routeCdn(q);
   await q.goto(BASE); await settled(q); await q.waitForTimeout(2500);

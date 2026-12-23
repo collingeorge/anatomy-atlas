@@ -17,17 +17,30 @@ os.makedirs(OUT, exist_ok=True)
 classes = json.load(open(CLASSES))
 ids = [l.strip() for l in open(SELECT) if l.strip()]
 
-SYSTEM_ORDER = ["skeletal", "cardiovascular", "respiratory", "alimentary", "urinary", "genital",
-                "endocrine", "lymphoid", "nervous", "sense", "muscular", "integumentary"]
+# primary system when the source lists several: a muscle is drawn as muscle whatever it serves
+# (masseter: alimentary + muscular; diaphragm: respiratory + muscular); the eyeball (sense + skeletal) as a sense organ
+SYSTEM_ORDER = ["muscular", "nervous", "sense", "skeletal", "cardiovascular", "respiratory", "alimentary", "urinary",
+                "genital", "endocrine", "lymphoid", "integumentary"]
 REGION_ORDER = ["head", "neck", "thorax", "abdomen", "pelvis", "upper-limb", "lower-limb"]
 # when the tree gives several regions: hip bones and sacrum (abdomen, lower limb, pelvis) -> pelvis;
 # clavicle (thorax, upper limb) -> thorax; toe phalanges (lower limb, upper limb: a source quirk) -> lower limb
 REGION_PREFERENCE = ["pelvis", "neck", "head", "thorax", "abdomen", "lower-limb", "upper-limb"]
 # triangle budgets (high, low) by primary system; a mesh never exceeds its source count
-BUDGET = {"skeletal": (9000, 1250), "cardiovascular": (8000, 1300), "respiratory": (16000, 2800),
+BUDGET = {"skeletal": (9000, 1000), "cardiovascular": (8000, 1100), "respiratory": (16000, 2800),
           "alimentary": (16000, 2800), "urinary": (12000, 2000), "genital": (8000, 1400),
-          "endocrine": (6000, 1000), "lymphoid": (12000, 2000), "nervous": (12000, 2000),
-          "sense": (6000, 1000), "muscular": (6000, 1000), "integumentary": (40000, 8000)}
+          "endocrine": (6000, 1000), "lymphoid": (12000, 2000), "nervous": (12000, 1200),
+          "sense": (6000, 1000), "muscular": (6000, 700), "integumentary": (40000, 8000)}
+# peel order, outermost first: skin, muscle, organs (viscera, vessels, nerves, sense organs), bone
+LAYER = {"integumentary": "skin", "muscular": "muscle", "skeletal": "bone"}
+SYN = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "synonyms.json")))
+SYN.pop("_note", None)
+import re
+def synonyms(name):
+    n = name.lower(); out = []
+    for k, v in SYN.items():
+        if re.search(r"\b" + re.escape(k) + r"\b", n):
+            out += [x for x in v if x.lower() not in n and x not in out]
+    return out
 BIG = {"FMA7274": (24000, 4000), "FMA7197": (24000, 4000)}  # heart wall, liver
 LEVEL_WORDS = {"cervical": "neck", "atlas": "neck", "axis": "neck", "thoracic": "thorax",
                "lumbar": "abdomen", "sacrum": "pelvis", "coccyx": "pelvis"}
@@ -67,6 +80,8 @@ print("extent mm", np.round(hi - lo, 1), "-> height cm", round(float((hi - lo)[2
 region = {}
 for i in ids:
     region[i] = tree_region(classes[i])
+    if (raw[i].bounds[1][2] - raw[i].bounds[0][2]) > 1000:  # taller than 100 cm: the skin; belongs to the whole body
+        region[i] = "body"
     # pelvic viscera that the tree files under a limb (epididymis under lower limb)
     if region[i] in ("lower-limb", "upper-limb") and primary_system(classes[i]["systems"]) in ("genital", "urinary"):
         region[i] = "pelvis"
@@ -99,6 +114,7 @@ for i in ids:
         groups[(rg, sy, lod)].append((i, mm))
     ext = (m.bounds[1] - m.bounds[0]) / 10.0
     parts.append({"id": i, "name": e["name"], "systems": e["systems"], "system": sy, "region": rg,
+                  "layer": LAYER.get(sy, "organ"), "aka": synonyms(e["name"]),
                   "extentCm": [round(float(x), 1) for x in ext],
                   "center": [round(float(x), 2) for x in out["hi"].bounds.mean(axis=0)],
                   "faces": {"hi": int(len(out["hi"].faces)), "lo": int(len(out["lo"].faces))}, "srcFaces": int(f0)})
@@ -116,7 +132,7 @@ for (rg, sy, lod), items in sorted(groups.items()):
                   "faces": sum(len(mm.faces) for _, mm in items), "parts": len(items)})
 
 regions = {}
-for rg in REGION_ORDER:
+for rg in REGION_ORDER + ["body"]:
     ps = [p for p in parts if p["region"] == rg]
     if not ps: continue
     bb = np.array([groups[(rg, p["system"], "hi")] and 0 for p in ps[:1]])  # placeholder to keep numpy import honest

@@ -2,7 +2,7 @@
 
 An open, browser-based 3D atlas of human anatomy for study: click any structure to name and measure it, show or hide organ systems, cut the body with sliding planes, separate the parts, and fly through regions on guided tours. Built on **BodyParts3D**, an MRI-segmented whole-body dataset with about 2,000 structures labelled with Foundational Model of Anatomy (FMA) terms, so shapes, sizes and positions are those of a real adult body and names come from a controlled vocabulary rather than from the author.
 
-**Status: v0.2, whole-body skeleton and viscera.** 413 structures in eight systems and seven body regions, two detail levels, meshopt-compressed, loaded by region. Open `viewer/index.html` over HTTP (`python3 -m http.server --directory viewer`) or see the hosted copy once the site integration lands.
+**Status: v0.3, the whole body.** All 934 BodyParts3D meshes: 934 structures in twelve systems, four peelable layers (skin, muscles, organs, bones) and seven body regions, two detail levels, meshopt-compressed, loaded by layer and region. Search understands common and Latin synonyms. Open `viewer/index.html` over HTTP (`python3 -m http.server --directory viewer`) or see the hosted copy once the site integration lands.
 
 Educational tool. Not clinical guidance, not a medical device, and not a substitute for a dissection course or a reviewed textbook. One male subject; see *Limits*.
 
@@ -47,9 +47,11 @@ Educational tool. Not clinical guidance, not a medical device, and not a substit
 
 Every mesh resolves to a name and at least one system; none is unclassified. Coverage is strongest for bone, skeletal muscle and the viscera, thinnest for peripheral nerves, lymphatics and small vessels.
 
-**Loaded in v0.2:** the 413 meshes whose systems include skeletal, cardiovascular, respiratory, alimentary, urinary, genital, endocrine or lymphoid. By region after classification: head 74, neck 13, thorax 126, abdomen 53, pelvis 17, upper limb 64, lower limb 66. The subject measures 164.2 cm from skull vertex to sole.
+**Loaded in v0.3:** every mesh in the mirror (934; three of the 937 STL files are duplicates of composite parts). By layer: skin and hair 4, muscles 437, organs, vessels, nerves and sense organs 243, bones and cartilage 250. By region after classification: head 213, neck 75, thorax 173, abdomen 82, pelvis 40, upper limb 182, lower limb 168, plus the skin, which spans the whole body. The subject measures 164.2 cm from skull vertex to sole and 168.4 cm including hair.
 
-**Region assignment.** A structure takes its region from the part-of tree (head, neck, thorax, abdomen, pelvis, upper limb, lower limb). Where the tree lists several, the most specific wins (hip bones and sacrum, filed under abdomen, lower limb and pelvis, go to pelvis; a clavicle filed under thorax and upper limb goes to thorax). Vertebrae filed only under "back" go by level. The 68 structures with no region in the tree (costal cartilages, abdominal vessels, the pituitary, the appendix) take the region of the nearest classified bone by centroid. Pelvic viscera that the tree files under a limb go to pelvis. A structure that the source lists in more than one system (the nasal bones are both skeletal and respiratory) is drawn with its primary system and the panel shows all of them.
+**Synonyms** (`tools/synonyms.json`) are common English and Latin names attached by the build to every structure whose name contains the key (patella: kneecap; wall of heart: heart, myocardium; biceps brachii: biceps). They are supplied by this atlas, not by BodyParts3D, and the footer says so. The search also folds British and American spellings together (oesophagus and esophagus) and takes keyboard input: `/` focuses it, arrows move, Enter selects.
+
+**Region assignment.** A structure takes its region from the part-of tree (head, neck, thorax, abdomen, pelvis, upper limb, lower limb). Where the tree lists several, the most specific wins (hip bones and sacrum, filed under abdomen, lower limb and pelvis, go to pelvis; a clavicle filed under thorax and upper limb goes to thorax). Vertebrae filed only under "back" go by level. The 68 structures with no region in the tree (costal cartilages, abdominal vessels, the pituitary, the appendix) take the region of the nearest classified bone by centroid. Pelvic viscera that the tree files under a limb go to pelvis; the skin, taller than 100 cm, gets its own whole-body file. A structure that the source lists in more than one system is drawn with its primary system and the panel shows all of them: a muscle is drawn as muscle whatever it serves (the masseter is filed under alimentary and muscular, the diaphragm under respiratory and muscular), the eyeball (sense and skeletal) as a sense organ.
 
 **Coordinate system.** Source units are millimetres, z up, +x to the subject's left. The pipeline converts to centimetres, y up, centred on the loaded set, and keeps handedness, so the subject's right appears on the viewer's left when facing the model, as in a clinical view.
 
@@ -66,23 +68,23 @@ Every mesh resolves to a name and at least one system; none is unclassified. Cov
 
 ## 4. Budgets
 
-| Item | Budget | v0.2 actual (413 parts) |
+| Item | Budget | v0.3 actual (934 parts) |
 |---|---|---|
-| Any one file | ≤ 20 MB (host limit 25 MB) | 2.6 MB (thorax skeleton, high) |
-| First paint (whole body, low detail, all systems) | ≤ 4 MB | 3.3 MB |
-| Whole atlas, high detail | ≤ 120 MB, loaded by region | 11.2 MB |
-| Triangles on screen, desktop (whole body, high) | ≤ 2.5 M | 2.15 M |
-| Triangles on screen, phone (whole body, low) | ≤ 0.6 M | 0.59 M |
-| Time to interactive, desktop | ≤ 3 s on 50 Mbit/s | about 1 s for the low set, high detail streams in behind it |
+| Any one file | ≤ 20 MB (host limit 25 MB) | 4.1 MB (head nervous system, high) |
+| First paint (skeleton, low detail) | ≤ 4 MB | 1.6 MB; the default low set then totals 4.3 MB on a phone (bones and organs) and 5.2 MB on a desktop (muscles too) |
+| Whole atlas, high detail | ≤ 120 MB, loaded by region | 28 MB |
+| Triangles on screen, desktop (low detail body, focused region high) | ≤ 2.5 M | 0.89 M whole body; 2.1 M with the head focused, the heaviest region |
+| Triangles on screen, phone (bones and organs, low) | ≤ 0.6 M | 0.59 M |
+| Time to interactive, desktop | ≤ 3 s on 50 Mbit/s | under 1 s to the skeleton, high detail streams in behind it |
 
-Meshopt compression and vertex quantisation take the glTF files to roughly a third of their raw size. The remaining 524 meshes (muscular, nervous, sense organs, skin) will add an estimated 25 to 35 MB at high detail, well inside the budget.
+Meshopt compression and vertex quantisation take the glTF files to roughly a third of their raw size. Loading is staged: bones, then organs, then muscles and skin at low detail, then high detail for the focused region. The whole body at high detail is 5.4 M triangles and is available through the manual High setting.
 
 ## 5. Viewer architecture (`viewer/`)
 
-Plain ES modules, no bundler; three.js is loaded from a CDN in the repository copy and will be vendored into the site so the page runs under a `script-src 'self'` policy. `viewer/app.js` currently holds these concerns in one file; they split into modules in 0.3:
+Plain ES modules, no bundler; three.js is loaded from a CDN in the repository copy and will be vendored into the site so the page runs under a `script-src 'self'` policy. `viewer/app.js` currently holds these concerns in one file; the split into modules moved to 0.4 so that 0.3 could ship the data:
 
 - `scene`: renderer, lights, camera, controls, resize, frame loop
-- `loader`: manifest, region and system files on demand; low detail for the whole body first, then high detail for the whole body on wide screens or for the focused region, swapped per part as files arrive
+- `loader`: manifest, layer, region and system files on demand; staged low detail (bones, organs, muscles, skin), then high detail for the focused region, swapped per part as files arrive
 - `parts`: registry of structures, materials, per-system palette and vessel overrides
 - `select`: raycasting that respects cut planes, hover, pinned labels, info panel
 - `systems`: visibility, opacity, peel order
@@ -108,8 +110,8 @@ The atlas is its own repository, pinned by the CM-2026 site builder like the oth
 |---|---|---|
 | 0.1 | Thorax demo: 80 parts, six systems, select, label, measure, toggles, cut planes, explode, one tour | This commit |
 | 0.2 | Whole-body skeleton and viscera, region files, meshopt, low and high detail, region in the URL | Done: 413 parts, 48 files, low set 0.59 M triangles on a phone, render test green |
-| 0.3 | Muscular, nervous and vascular systems; peel order; search with synonyms | All 937 mirror meshes in; every system toggles |
-| 0.4 | Cut caps, tours per region, compare mode, keyboard and screen-reader pass | Tours for six regions; accessibility checklist passes |
+| 0.3 | Muscular, nervous and sense systems, skin; layers with a peel slider; search with synonyms and keyboard | Done: all 934 mirror meshes in; every system and layer toggles; search matches synonyms and spellings |
+| 0.4 | Module split, cut caps, tours per region, compare mode, keyboard and screen-reader pass | Tours for six regions; accessibility checklist passes |
 | 0.5 | Sourced notes for the first 150 structures; licence and citation pages | Notes verified and keyed |
 | 1.0 | Site launch at /anatomy; remaining notes scheduled by region | Live, budgets met, render tests green |
 
@@ -139,10 +141,10 @@ Rebuild the meshes (needs a checkout of the BodyParts3D mirror, `pip install tri
 
 ```bash
 python3 tools/classify.py /path/to/BodyParts3D_data stl-ids.txt classes.json
-python3 tools/build.py /path/to/BodyParts3D_data classes.json select.txt viewer/models node_modules/.bin/gltfpack
+python3 tools/build.py /path/to/BodyParts3D_data classes.json tools/stl-ids.txt viewer/models node_modules/.bin/gltfpack
 ```
 
-`tools/stl-ids.txt` lists the mesh ids in the mirror's `stl/` folder; `tools/select-0.2.txt` lists the ids built (v0.2: every id whose systems include skeletal, cardiovascular, respiratory, alimentary, urinary, genital, endocrine or lymphoid).
+`tools/stl-ids.txt` lists the mesh ids in the mirror's `stl/` folder and is also the v0.3 selection (every mesh); `tools/select-0.2.txt` is the v0.2 subset. `tools/synonyms.json` is the synonym table the build attaches to parts.
 
 Headless render test (needs Playwright and an extracted copy of the `three@0.170.0` npm package, served in place of the CDN):
 
