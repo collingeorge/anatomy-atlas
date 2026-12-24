@@ -1,205 +1,1827 @@
 [
- {"id":"frontal-bone","match":"^frontal bone$","mesh":["Frontal Bone"]},
- {"id":"parietal-bone","match":"^(left|right) parietal bone$","mesh":["Parietal Bone"]},
- {"id":"temporal-bone","match":"^(left|right) temporal bone$","mesh":["Temporal Bone"]},
- {"id":"occipital-bone","match":"^occipital bone$","mesh":["Occipital Bone"]},
- {"id":"sphenoid-bone","match":"^sphenoid bone$","mesh":["Sphenoid Bone"]},
- {"id":"ethmoid","match":"^ethmoid$","mesh":["Ethmoid Bone"]},
- {"id":"maxilla","match":"^(left|right) maxilla$","mesh":["Maxilla"]},
- {"id":"mandible","match":"^mandible$","mesh":["Mandible"]},
- {"id":"zygomatic-bone","match":"^(left|right) zygomatic bone$","mesh":["Zygoma"]},
- {"id":"nasal-bone","match":"^(left|right) nasal bone$","mesh":["Nasal Bone"]},
- {"id":"hyoid-bone","match":"^hyoid bone$","mesh":["Hyoid Bone"]},
- {"id":"atlas","match":"^atlas$","mesh":["Cervical Atlas"]},
- {"id":"axis","match":"^axis$","mesh":["Axis, Cervical Vertebra"]},
- {"id":"cervical-vertebra","match":"^(third|fourth|fifth|sixth|seventh) cervical vertebra$","mesh":["Cervical Vertebrae"],"group":true},
- {"id":"thoracic-vertebra","match":"^(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth) thoracic vertebra$","mesh":["Thoracic Vertebrae"],"group":true},
- {"id":"lumbar-vertebra","match":"^(first|second|third|fourth|fifth) lumbar vertebra$","mesh":["Lumbar Vertebrae"],"group":true},
- {"id":"intervertebral-disk","match":"^intervertebral disk of ","mesh":["Intervertebral Disc"],"group":true},
- {"id":"sacrum","match":"^sacrum$","mesh":["Sacrum"]},
- {"id":"sternum","match":"^(manubrium|body of sternum|xiphoid process)$","mesh":["Sternum"],"group":true},
- {"id":"rib","match":"^(left|right) (first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth) rib$","mesh":["Ribs"],"group":true},
- {"id":"costal-cartilage","match":"costal cartilage$","mesh":["Costal Cartilage"],"group":true},
- {"id":"clavicle","match":"^(left|right) clavicle$","mesh":["Clavicle"]},
- {"id":"scapula","match":"^(left|right) scapula$","mesh":["Scapula"]},
- {"id":"humerus","match":"^(left|right) humerus$","mesh":["Humerus"]},
- {"id":"radius","match":"^(left|right) radius$","mesh":["Radius"]},
- {"id":"ulna","match":"^(left|right) ulna$","mesh":["Ulna"]},
- {"id":"scaphoid","match":"^(left|right) scaphoid$","mesh":["Scaphoid Bone"]},
- {"id":"lunate","match":"^(left|right) lunate$","mesh":["Lunate Bone"]},
- {"id":"carpal","match":"^(left|right) (triquetral|pisiform|trapezium|trapezoid|capitate|hamate)$","mesh":["Carpal Bones"],"group":true},
- {"id":"metacarpal","match":"^(left|right) (first|second|third|fourth|fifth) metacarpal bone$","mesh":["Metacarpal Bones"],"group":true},
- {"id":"phalanx-hand","match":"phalanx of (left|right) (thumb|index finger|middle finger|ring finger|little finger)$","mesh":["Finger Phalanges"],"group":true},
- {"id":"hip-bone","match":"^(left|right) hip bone$","mesh":["Pelvic Bones"]},
- {"id":"femur","match":"^(left|right) femur$","mesh":["Femur"]},
- {"id":"patella","match":"^(left|right) patella$","mesh":["Patella"]},
- {"id":"tibia","match":"^(left|right) tibia$","mesh":["Tibia"]},
- {"id":"fibula","match":"^(left|right) fibula$","mesh":["Fibula"]},
- {"id":"talus","match":"^(left|right) talus$","mesh":["Talus"]},
- {"id":"calcaneus","match":"^(left|right) calcaneus$","mesh":["Calcaneus"]},
- {"id":"tarsal","match":"^(navicular bone of (left|right) foot|(left|right) (cuboid bone|medial cuneiform bone|intermediate cuneiform bone|lateral cuneiform bone))$","mesh":["Tarsal Bones"],"group":true},
- {"id":"metatarsal","match":"^(left|right) (first|second|third|fourth|fifth) metatarsal bone$","mesh":["Metatarsal Bones"],"group":true},
- {"id":"phalanx-foot","match":"phalanx of (left|right) (big|second|third|fourth|little) toe$","mesh":["Toe Phalanges"],"group":true},
- {"id":"incisor","match":"secondary incisor tooth$","mesh":["Incisor"],"group":true},
- {"id":"canine","match":"secondary canine tooth$","mesh":["Cuspid"],"group":true},
- {"id":"premolar","match":"secondary premolar tooth$","mesh":["Bicuspid"],"group":true},
- {"id":"molar","match":"secondary molar tooth$","mesh":["Molar"],"group":true},
- {"id":"thyroid-cartilage","match":"^thyroid cartilage$","mesh":["Thyroid Cartilage"]},
-
- {"id":"temporalis","match":"^(left|right) temporalis$","mesh":["Temporal Muscle"]},
- {"id":"masseter","match":"part of (left|right) masseter$","mesh":["Masseter Muscle"]},
- {"id":"lateral-pterygoid","match":"head of (left|right) lateral pterygoid$","mesh":["Pterygoid Muscles"],"group":true},
- {"id":"medial-pterygoid","match":"^(left|right) medial pterygoid$","mesh":["Pterygoid Muscles"],"group":true},
- {"id":"orbicularis-oculi","match":"part of (left|right) orbicularis oculi$","mesh":["Facial Muscles"],"group":true},
- {"id":"orbicularis-oris","match":"^orbicularis oris$","mesh":["Facial Muscles"],"group":true},
- {"id":"buccinator","match":"^(left|right) buccinator$","mesh":["Facial Muscles"],"group":true},
- {"id":"sternocleidomastoid","match":"^(left|right) sternocleidomastoid$","mesh":["Neck Muscles"],"group":true},
- {"id":"platysma","match":"^(left|right) platysma$","mesh":["Neck Muscles"],"group":true},
- {"id":"scalenes","match":"^(left|right) scalenus (anterior|medius|posterior)$","mesh":["Neck Muscles"],"group":true},
- {"id":"trapezius","match":"part of (left|right) trapezius$","mesh":["Superficial Back Muscles"],"group":true},
- {"id":"latissimus-dorsi","match":"^(left|right) latissimus dorsi$","mesh":["Superficial Back Muscles"],"group":true},
- {"id":"rhomboids","match":"^(left|right) rhomboid (major|minor)$","mesh":["Superficial Back Muscles"],"group":true},
- {"id":"levator-scapulae","match":"^(left|right) levator scapulae$","mesh":["Superficial Back Muscles"],"group":true},
- {"id":"erector-spinae","match":"^(left|right) (iliocostalis|longissimus|spinalis) ","mesh":["Paraspinal Muscles"],"group":true},
- {"id":"multifidus","match":"^(left|right) multifidus$","mesh":["Paraspinal Muscles"],"group":true},
- {"id":"deltoid","match":"part of (left|right) deltoid$","mesh":["Deltoid Muscle"]},
- {"id":"pectoralis-major","match":"part of (left|right) pectoralis major$","mesh":["Pectoralis Muscles"],"group":true},
- {"id":"pectoralis-minor","match":"^(left|right) pectoralis minor$","mesh":["Pectoralis Muscles"],"group":true},
- {"id":"serratus-anterior","match":"^(left|right) serratus anterior$","mesh":["Intermediate Back Muscles"]},
- {"id":"rotator-cuff","match":"^(left|right) (supraspinatus|infraspinatus muscle|teres minor|subscapularis)$","mesh":["Rotator Cuff"],"group":true},
- {"id":"teres-major","match":"^(left|right) teres major$","mesh":["Superficial Back Muscles"],"group":true},
- {"id":"biceps-brachii","match":"head of (left|right) biceps brachii$","mesh":["Arm"]},
- {"id":"triceps-brachii","match":"head of (left|right) triceps brachii$","mesh":["Arm"]},
- {"id":"brachialis","match":"^(left|right) brachialis$","mesh":["Arm"]},
- {"id":"brachioradialis","match":"^(left|right) brachioradialis$","mesh":["Forearm"]},
- {"id":"forearm-flexors","match":"^((humeral|ulnar|humeroulnar|radial) head of )?(left|right) (flexor carpi radialis|flexor carpi ulnaris|palmaris longus|pronator teres|flexor digitorum superficialis|flexor digitorum profundus|flexor pollicis longus|pronator quadratus)$","mesh":["Forearm"]},
- {"id":"forearm-extensors","match":"^((humeral|ulnar) head of )?(left|right) (extensor carpi radialis longus|extensor carpi radialis brevis|extensor digitorum|extensor digiti minimi|extensor carpi ulnaris|supinator|anconeus|abductor pollicis longus|extensor pollicis brevis|extensor pollicis longus|extensor indicis)$","mesh":["Forearm"]},
- {"id":"intercostals","match":"intercostal muscle$","mesh":["Intercostal Muscles"],"group":true},
- {"id":"diaphragm","match":"^diaphragm$","mesh":["Diaphragm"]},
- {"id":"rectus-abdominis","match":"^(left|right) rectus abdominis$","mesh":["Rectus Abdominis"]},
- {"id":"obliques","match":"^(left|right) (external|internal) oblique$","mesh":["Abdominal Oblique Muscles"],"group":true},
- {"id":"transversus-abdominis","match":"^(left|right) transversus abdominis$","mesh":["Abdominal Muscles"],"group":true},
- {"id":"linea-alba","match":"^linea alba$","mesh":["Abdominal Wall"],"group":true},
- {"id":"quadratus-lumborum","match":"^(left|right) quadratus lumborum$","mesh":["Abdominal Muscles"],"group":true},
- {"id":"psoas-major","match":"^(left|right) psoas major$","mesh":["Psoas Muscles"]},
- {"id":"iliacus","match":"^(left|right) iliacus$","mesh":["Psoas Muscles"],"group":true},
- {"id":"gluteus-maximus","match":"^(left|right) gluteus maximus$","mesh":["Buttocks"],"group":true},
- {"id":"gluteus-medius-minimus","match":"^(left|right) gluteus (medius|minimus)$","mesh":["Buttocks"],"group":true},
- {"id":"piriformis","match":"^(left|right) piriformis$","mesh":["Buttocks"],"group":true},
- {"id":"tensor-fasciae-latae","match":"^(left|right) tensor fasciae latae$","mesh":["Fascia Lata"],"group":true},
- {"id":"iliotibial-tract","match":"^(left|right) iliotibial tract$","mesh":["Fascia Lata"],"group":true},
- {"id":"quadriceps","match":"^(left|right) (rectus femoris|vastus lateralis|vastus medialis|vastus intermedius)$","mesh":["Quadriceps Muscle"],"group":true},
- {"id":"sartorius","match":"^(left|right) sartorius$","mesh":["Thigh"]},
- {"id":"adductors","match":"^(left|right) (adductor longus|adductor brevis|adductor magnus|adductor minimus|gracilis|pectineus)$","mesh":["Thigh"]},
- {"id":"hamstrings","match":"^((long|short) head of )?(left|right) (biceps femoris|semitendinosus|semimembranosus)$","mesh":["Hamstring Muscles"],"group":true},
- {"id":"gastrocnemius","match":"head of (left|right) gastrocnemius$","mesh":["Leg"]},
- {"id":"soleus","match":"^(left|right) soleus$","mesh":["Leg"]},
- {"id":"calcaneal-tendon","match":"^(left|right) calcaneal tendon$","mesh":["Achilles Tendon"]},
- {"id":"tibialis-anterior","match":"^(left|right) tibialis anterior$","mesh":["Leg"]},
- {"id":"tibialis-posterior","match":"^(left|right) tibialis posterior$","mesh":["Leg"]},
- {"id":"fibularis","match":"^(left|right) fibularis (longus|brevis|tertius)$","mesh":["Leg"]},
- {"id":"pelvic-floor","match":"^((left|right) (coccygeus|iliococcygeus|pubococcygeus|puborectalis)|tendinous arch of levator ani)$","mesh":["Pelvic Floor"],"group":true},
- {"id":"external-anal-sphincter","match":"^external anal sphincter$","mesh":["Anal Canal"],"group":true},
-
- {"id":"heart","match":"^wall of heart$","mesh":["Heart"]},
- {"id":"mitral-valve","match":"^mitral valve$","mesh":["Mitral Valve"]},
- {"id":"tricuspid-valve","match":"^tricuspid valve$","mesh":["Tricuspid Valve"]},
- {"id":"pulmonary-valve","match":"^pulmonary valve$","mesh":["Pulmonary Valve"]},
- {"id":"papillary-muscles","match":"papillary muscle","mesh":["Papillary Muscles"],"group":true},
- {"id":"thoracic-aorta","match":"^(ascending aorta|arch of aorta|descending aorta)$","mesh":["Aorta, Thoracic"],"group":true},
- {"id":"brachiocephalic-artery","match":"^brachiocephalic artery$","mesh":["Brachiocephalic Trunk"]},
- {"id":"common-carotid","match":"^(left|right) common carotid artery$","mesh":["Carotid Artery, Common"]},
- {"id":"subclavian-artery","match":"^(left|right) subclavian artery$","mesh":["Subclavian Artery"]},
- {"id":"coronary-arteries","match":"coronary artery$","mesh":["Coronary Vessels"],"group":true},
- {"id":"coronary-sinus","match":"^coronary sinus$","mesh":["Coronary Sinus"]},
- {"id":"pulmonary-artery","match":"^pulmonary artery$","mesh":["Pulmonary Artery"]},
- {"id":"pulmonary-vein","match":"^pulmonary vein$","mesh":["Pulmonary Veins"]},
- {"id":"superior-vena-cava","match":"^superior vena cava$","mesh":["Vena Cava, Superior"]},
- {"id":"inferior-vena-cava","match":"^inferior vena cava$","mesh":["Vena Cava, Inferior"]},
- {"id":"brachiocephalic-vein","match":"^(left|right) brachiocephalic vein$","mesh":["Brachiocephalic Veins"]},
- {"id":"internal-jugular","match":"^(left|right) internal jugular vein$","mesh":["Jugular Veins"],"group":true},
- {"id":"subclavian-vein","match":"^(left|right) subclavian vein$","mesh":["Subclavian Vein"]},
- {"id":"celiac-artery","match":"^celiac artery$","mesh":["Celiac Artery"]},
- {"id":"superior-mesenteric-artery","match":"^superior mesenteric artery$","mesh":["Mesenteric Artery, Superior"]},
- {"id":"inferior-mesenteric-artery","match":"^inferior mesenteric artery$","mesh":["Mesenteric Artery, Inferior"]},
- {"id":"splenic-artery","match":"^splenic artery$","mesh":["Splenic Artery"]},
- {"id":"hepatic-artery","match":"^common hepatic artery$","mesh":["Hepatic Artery"]},
- {"id":"gastric-artery","match":"^(left|right) gastric artery$","mesh":["Stomach"],"group":true},
- {"id":"renal-artery","match":"^(left|right) renal artery$","mesh":["Renal Artery"]},
- {"id":"renal-vein","match":"^(left|right) renal vein$","mesh":["Renal Veins"]},
- {"id":"splenic-vein","match":"^splenic vein$","mesh":["Splenic Vein"]},
- {"id":"mesenteric-veins","match":"^superior mesenteric vein$","mesh":["Mesenteric Veins"]},
- {"id":"iliac-arteries","match":"^(left|right) (common|external|internal) iliac artery$","mesh":["Iliac Artery"],"group":true},
- {"id":"iliac-veins","match":"^(left|right) (common|external|internal) iliac vein$","mesh":["Iliac Vein"],"group":true},
-
- {"id":"trachea","match":"^trachea$","mesh":["Trachea"]},
- {"id":"bronchus","match":"^bronchus$","mesh":["Bronchi"]},
- {"id":"lung","match":"lobe of (left |right )?lung$","mesh":["Lung"],"group":true},
- {"id":"esophagus","match":"^esophagus$","mesh":["Esophagus"]},
- {"id":"stomach","match":"^stomach$","mesh":["Stomach"]},
- {"id":"duodenum","match":"^duodenum$","mesh":["Duodenum"]},
- {"id":"jejunum","match":"^jejunum$","mesh":["Jejunum"]},
- {"id":"ileum","match":"^ileum$","mesh":["Ileum"]},
- {"id":"colon","match":"^colon$","mesh":["Colon"]},
- {"id":"taeniae","match":"taenia$","mesh":["Colon"],"group":true},
- {"id":"appendix","match":"^appendix$","mesh":["Appendix"]},
- {"id":"rectum","match":"^rectum$","mesh":["Rectum"]},
- {"id":"liver","match":"^liver$","mesh":["Liver"]},
- {"id":"gallbladder","match":"^gallbladder$","mesh":["Gallbladder"]},
- {"id":"pancreas","match":"^pancreas$","mesh":["Pancreas"]},
- {"id":"pancreatic-duct","match":"^pancreatic duct$","mesh":["Pancreatic Ducts"]},
- {"id":"kidney","match":"^(left|right) kidney$","mesh":["Kidney"]},
- {"id":"ureter","match":"^(left|right) ureter$","mesh":["Ureter"]},
- {"id":"urinary-bladder","match":"^urinary bladder$","mesh":["Urinary Bladder"]},
- {"id":"urethra","match":"^urethra$","mesh":["Urethra"]},
- {"id":"prostate","match":"^prostate$","mesh":["Prostate"]},
- {"id":"testis","match":"^(left|right) testis$","mesh":["Testis"]},
- {"id":"epididymis","match":"^(left|right) epididymis$","mesh":["Epididymis"]},
- {"id":"deferent-duct","match":"^(left|right) deferent duct$","mesh":["Vas Deferens"]},
- {"id":"seminal-vesicle","match":"^(left|right) seminal vesicle$","mesh":["Seminal Vesicles"]},
- {"id":"penis","match":"^(corpus cavernosum of penis|corpus spongiosum of penis|glans penis)$","mesh":["Penis"],"group":true},
- {"id":"adrenal-gland","match":"^(left|right) adrenal gland$","mesh":["Adrenal Glands"]},
- {"id":"pituitary-gland","match":"^pituitary gland$","mesh":["Pituitary Gland"]},
- {"id":"pineal-body","match":"^pineal body$","mesh":["Pineal Gland"]},
- {"id":"thymus","match":"^(left|right) lobe of thymus$","mesh":["Thymus Gland"]},
- {"id":"spleen","match":"^spleen$","mesh":["Spleen"]},
-
- {"id":"cerebellum","match":"^cerebellum$","mesh":["Cerebellum"]},
- {"id":"medulla-oblongata","match":"^medulla oblongata$","mesh":["Medulla Oblongata"]},
- {"id":"pons","match":"^pons$","mesh":["Pons"]},
- {"id":"midbrain","match":"^midbrain$","mesh":["Mesencephalon"]},
- {"id":"thalamus","match":"^(left|right) thalamus$","mesh":["Thalamus"]},
- {"id":"hypothalamus","match":"^hypothalamus$","mesh":["Hypothalamus"]},
- {"id":"corpus-callosum","match":"^corpus callosum$","mesh":["Corpus Callosum"]},
- {"id":"hippocampus","match":"^(left|right) hippocampus$","mesh":["Hippocampus"]},
- {"id":"amygdala","match":"^(left|right) amygdala$","mesh":["Amygdala"]},
- {"id":"caudate-nucleus","match":"^(left|right) caudate nucleus$","mesh":["Caudate Nucleus"]},
- {"id":"putamen","match":"^(left|right) putamen$","mesh":["Putamen"]},
- {"id":"globus-pallidus","match":"^(left|right) globus pallidus$","mesh":["Globus Pallidus"]},
- {"id":"precentral-gyrus","match":"^(left|right) precentral gyrus$","mesh":["Motor Cortex"]},
- {"id":"postcentral-gyrus","match":"^(left|right) postcentral gyrus$","mesh":["Somatosensory Cortex"]},
- {"id":"frontal-gyri","match":"^(left|right) (superior|middle) frontal gyrus$","mesh":["Frontal Lobe"],"group":true},
- {"id":"temporal-gyri","match":"(superior|middle|inferior) temporal gyrus$","mesh":["Temporal Lobe"],"group":true},
- {"id":"parietal-lobe","match":"^(left|right) (angular gyrus|supramarginal gyrus|superior parietal lobule precuneus)$","mesh":["Parietal Lobe"],"group":true},
- {"id":"occipital-lobe","match":"^(left|right) occipital lobe$","mesh":["Occipital Lobe"]},
- {"id":"insula","match":"^(left|right) insula$","mesh":["Insular Cortex"]},
- {"id":"cingulate-gyrus","match":"^(left|right) cingulate gyrus$","mesh":["Gyrus Cinguli"]},
- {"id":"parahippocampal-gyrus","match":"^(left|right) parahippocampal gyrus$","mesh":["Parahippocampal Gyrus"]},
- {"id":"fornix","match":"^((left|right) fornix of forebrain|commissure of fornix of forebrain)$","mesh":["Fornix, Brain"]},
- {"id":"septum-pellucidum","match":"^septum pellucidum$","mesh":["Septum Pellucidum"]},
- {"id":"optic-nerve","match":"^(left|right) optic nerve$","mesh":["Optic Nerve"]},
- {"id":"optic-chiasm","match":"^optic chiasm$","mesh":["Optic Chiasm"]},
- {"id":"optic-tract","match":"^(left|right) optic tract$","mesh":["Optic Tract"]},
- {"id":"lateral-ventricle","match":"^(left|right) lateral ventricle$","mesh":["Lateral Ventricles"]},
- {"id":"third-ventricle","match":"^third ventricle$","mesh":["Third Ventricle"]},
- {"id":"fourth-ventricle","match":"^fourth ventricle$","mesh":["Fourth Ventricle"]},
- {"id":"cerebral-aqueduct","match":"^cerebral aqueduct$","mesh":["Cerebral Aqueduct"]},
- {"id":"internal-capsule","match":"limb of (left|right) internal capsule$","mesh":["Internal Capsule"],"group":true},
- {"id":"colliculi","match":"^(left|right) (superior|inferior) colliculus$","mesh":["Superior Colliculi","Inferior Colliculi"],"group":true},
- {"id":"geniculate","match":"^(left|right) (lateral|medial) geniculate body$","mesh":["Geniculate Bodies"],"group":true},
- {"id":"mammillary-body","match":"^mammillary body$","mesh":["Mammillary Bodies"]},
- {"id":"choroid-plexus","match":"^choroid plexus of ","mesh":["Choroid Plexus"],"group":true},
- {"id":"eyeball","match":"^eyeball$","mesh":["Eye"]},
- {"id":"ear","match":"^ear$","mesh":["Ear"]},
- {"id":"skin","match":"^skin$","mesh":["Skin"]}
+{
+"id": "frontal-bone",
+"match": "^frontal bone$",
+"mesh": [
+"Frontal Bone"
+]
+},
+{
+"id": "parietal-bone",
+"match": "^(left|right) parietal bone$",
+"mesh": [
+"Parietal Bone"
+]
+},
+{
+"id": "temporal-bone",
+"match": "^(left|right) temporal bone$",
+"mesh": [
+"Temporal Bone"
+]
+},
+{
+"id": "occipital-bone",
+"match": "^occipital bone$",
+"mesh": [
+"Occipital Bone"
+]
+},
+{
+"id": "sphenoid-bone",
+"match": "^sphenoid bone$",
+"mesh": [
+"Sphenoid Bone"
+]
+},
+{
+"id": "ethmoid",
+"match": "^ethmoid$",
+"mesh": [
+"Ethmoid Bone"
+]
+},
+{
+"id": "maxilla",
+"match": "^(left|right) maxilla$",
+"mesh": [
+"Maxilla"
+]
+},
+{
+"id": "mandible",
+"match": "^mandible$",
+"mesh": [
+"Mandible"
+]
+},
+{
+"id": "zygomatic-bone",
+"match": "^(left|right) zygomatic bone$",
+"mesh": [
+"Zygoma"
+]
+},
+{
+"id": "nasal-bone",
+"match": "^(left|right) nasal bone$",
+"mesh": [
+"Nasal Bone"
+]
+},
+{
+"id": "hyoid-bone",
+"match": "^hyoid bone$",
+"mesh": [
+"Hyoid Bone"
+]
+},
+{
+"id": "atlas",
+"match": "^atlas$",
+"mesh": [
+"Cervical Atlas"
+]
+},
+{
+"id": "axis",
+"match": "^axis$",
+"mesh": [
+"Axis, Cervical Vertebra"
+]
+},
+{
+"id": "cervical-vertebra",
+"match": "^(third|fourth|fifth|sixth|seventh) cervical vertebra$",
+"mesh": [
+"Cervical Vertebrae"
+],
+"group": true
+},
+{
+"id": "thoracic-vertebra",
+"match": "^(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth) thoracic vertebra$",
+"mesh": [
+"Thoracic Vertebrae"
+],
+"group": true
+},
+{
+"id": "lumbar-vertebra",
+"match": "^(first|second|third|fourth|fifth) lumbar vertebra$",
+"mesh": [
+"Lumbar Vertebrae"
+],
+"group": true
+},
+{
+"id": "intervertebral-disk",
+"match": "^intervertebral disk of ",
+"mesh": [
+"Intervertebral Disc"
+],
+"group": true
+},
+{
+"id": "sacrum",
+"match": "^sacrum$",
+"mesh": [
+"Sacrum"
+]
+},
+{
+"id": "sternum",
+"match": "^(manubrium|body of sternum|xiphoid process)$",
+"mesh": [
+"Sternum"
+],
+"group": true
+},
+{
+"id": "rib",
+"match": "^(left|right) (first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth) rib$",
+"mesh": [
+"Ribs"
+],
+"group": true
+},
+{
+"id": "costal-cartilage",
+"match": "costal cartilage$",
+"mesh": [
+"Costal Cartilage"
+],
+"group": true
+},
+{
+"id": "clavicle",
+"match": "^(left|right) clavicle$",
+"mesh": [
+"Clavicle"
+]
+},
+{
+"id": "scapula",
+"match": "^(left|right) scapula$",
+"mesh": [
+"Scapula"
+]
+},
+{
+"id": "humerus",
+"match": "^(left|right) humerus$",
+"mesh": [
+"Humerus"
+]
+},
+{
+"id": "radius",
+"match": "^(left|right) radius$",
+"mesh": [
+"Radius"
+]
+},
+{
+"id": "ulna",
+"match": "^(left|right) ulna$",
+"mesh": [
+"Ulna"
+]
+},
+{
+"id": "scaphoid",
+"match": "^(left|right) scaphoid$",
+"mesh": [
+"Scaphoid Bone"
+]
+},
+{
+"id": "lunate",
+"match": "^(left|right) lunate$",
+"mesh": [
+"Lunate Bone"
+]
+},
+{
+"id": "carpal",
+"match": "^(left|right) (triquetral|pisiform|trapezium|trapezoid|capitate|hamate)$",
+"mesh": [
+"Carpal Bones"
+],
+"group": true
+},
+{
+"id": "metacarpal",
+"match": "^(left|right) (first|second|third|fourth|fifth) metacarpal bone$",
+"mesh": [
+"Metacarpal Bones"
+],
+"group": true
+},
+{
+"id": "phalanx-hand",
+"match": "phalanx of (left|right) (thumb|index finger|middle finger|ring finger|little finger)$",
+"mesh": [
+"Finger Phalanges"
+],
+"group": true
+},
+{
+"id": "hip-bone",
+"match": "^(left|right) hip bone$",
+"mesh": [
+"Pelvic Bones"
+]
+},
+{
+"id": "femur",
+"match": "^(left|right) femur$",
+"mesh": [
+"Femur"
+]
+},
+{
+"id": "patella",
+"match": "^(left|right) patella$",
+"mesh": [
+"Patella"
+]
+},
+{
+"id": "tibia",
+"match": "^(left|right) tibia$",
+"mesh": [
+"Tibia"
+]
+},
+{
+"id": "fibula",
+"match": "^(left|right) fibula$",
+"mesh": [
+"Fibula"
+]
+},
+{
+"id": "talus",
+"match": "^(left|right) talus$",
+"mesh": [
+"Talus"
+]
+},
+{
+"id": "calcaneus",
+"match": "^(left|right) calcaneus$",
+"mesh": [
+"Calcaneus"
+]
+},
+{
+"id": "tarsal",
+"match": "^(navicular bone of (left|right) foot|(left|right) (cuboid bone|medial cuneiform bone|intermediate cuneiform bone|lateral cuneiform bone))$",
+"mesh": [
+"Tarsal Bones"
+],
+"group": true
+},
+{
+"id": "metatarsal",
+"match": "^(left|right) (first|second|third|fourth|fifth) metatarsal bone$",
+"mesh": [
+"Metatarsal Bones"
+],
+"group": true
+},
+{
+"id": "phalanx-foot",
+"match": "phalanx of (left|right) (big|second|third|fourth|little) toe$",
+"mesh": [
+"Toe Phalanges"
+],
+"group": true
+},
+{
+"id": "incisor",
+"match": "secondary incisor tooth$",
+"mesh": [
+"Incisor"
+],
+"group": true
+},
+{
+"id": "canine",
+"match": "secondary canine tooth$",
+"mesh": [
+"Cuspid"
+],
+"group": true
+},
+{
+"id": "premolar",
+"match": "secondary premolar tooth$",
+"mesh": [
+"Bicuspid"
+],
+"group": true
+},
+{
+"id": "molar",
+"match": "secondary molar tooth$",
+"mesh": [
+"Molar"
+],
+"group": true
+},
+{
+"id": "thyroid-cartilage",
+"match": "^thyroid cartilage$",
+"mesh": [
+"Thyroid Cartilage"
+]
+},
+{
+"id": "temporalis",
+"match": "^(left|right) temporalis$",
+"mesh": [
+"Temporal Muscle"
+]
+},
+{
+"id": "masseter",
+"match": "part of (left|right) masseter$",
+"mesh": [
+"Masseter Muscle"
+]
+},
+{
+"id": "lateral-pterygoid",
+"match": "head of (left|right) lateral pterygoid$",
+"mesh": [
+"Pterygoid Muscles"
+],
+"group": true
+},
+{
+"id": "medial-pterygoid",
+"match": "^(left|right) medial pterygoid$",
+"mesh": [
+"Pterygoid Muscles"
+],
+"group": true
+},
+{
+"id": "orbicularis-oculi",
+"match": "part of (left|right) orbicularis oculi$",
+"mesh": [
+"Facial Muscles"
+],
+"group": true
+},
+{
+"id": "orbicularis-oris",
+"match": "^orbicularis oris$",
+"mesh": [
+"Facial Muscles"
+],
+"group": true
+},
+{
+"id": "buccinator",
+"match": "^(left|right) buccinator$",
+"mesh": [
+"Facial Muscles"
+],
+"group": true
+},
+{
+"id": "sternocleidomastoid",
+"match": "^(left|right) sternocleidomastoid$",
+"mesh": [
+"Neck Muscles"
+],
+"group": true
+},
+{
+"id": "platysma",
+"match": "^(left|right) platysma$",
+"mesh": [
+"Neck Muscles"
+],
+"group": true
+},
+{
+"id": "scalenes",
+"match": "^(left|right) scalenus (anterior|medius|posterior)$",
+"mesh": [
+"Neck Muscles"
+],
+"group": true
+},
+{
+"id": "trapezius",
+"match": "part of (left|right) trapezius$",
+"mesh": [
+"Superficial Back Muscles"
+],
+"group": true
+},
+{
+"id": "latissimus-dorsi",
+"match": "^(left|right) latissimus dorsi$",
+"mesh": [
+"Superficial Back Muscles"
+],
+"group": true
+},
+{
+"id": "rhomboids",
+"match": "^(left|right) rhomboid (major|minor)$",
+"mesh": [
+"Superficial Back Muscles"
+],
+"group": true
+},
+{
+"id": "levator-scapulae",
+"match": "^(left|right) levator scapulae$",
+"mesh": [
+"Superficial Back Muscles"
+],
+"group": true
+},
+{
+"id": "erector-spinae",
+"match": "^(left|right) (iliocostalis|longissimus|spinalis) ",
+"mesh": [
+"Paraspinal Muscles"
+],
+"group": true
+},
+{
+"id": "multifidus",
+"match": "^(left|right) multifidus$",
+"mesh": [
+"Paraspinal Muscles"
+],
+"group": true
+},
+{
+"id": "deltoid",
+"match": "part of (left|right) deltoid$",
+"mesh": [
+"Deltoid Muscle"
+]
+},
+{
+"id": "pectoralis-major",
+"match": "part of (left|right) pectoralis major$",
+"mesh": [
+"Pectoralis Muscles"
+],
+"group": true
+},
+{
+"id": "pectoralis-minor",
+"match": "^(left|right) pectoralis minor$",
+"mesh": [
+"Pectoralis Muscles"
+],
+"group": true
+},
+{
+"id": "serratus-anterior",
+"match": "^(left|right) serratus anterior$",
+"mesh": [
+"Intermediate Back Muscles"
+]
+},
+{
+"id": "rotator-cuff",
+"match": "^(left|right) (supraspinatus|infraspinatus muscle|teres minor|subscapularis)$",
+"mesh": [
+"Rotator Cuff"
+],
+"group": true
+},
+{
+"id": "teres-major",
+"match": "^(left|right) teres major$",
+"mesh": [
+"Superficial Back Muscles"
+],
+"group": true
+},
+{
+"id": "biceps-brachii",
+"match": "head of (left|right) biceps brachii$",
+"mesh": [
+"Arm"
+]
+},
+{
+"id": "triceps-brachii",
+"match": "head of (left|right) triceps brachii$",
+"mesh": [
+"Arm"
+]
+},
+{
+"id": "brachialis",
+"match": "^(left|right) brachialis$",
+"mesh": [
+"Arm"
+]
+},
+{
+"id": "brachioradialis",
+"match": "^(left|right) brachioradialis$",
+"mesh": [
+"Forearm"
+]
+},
+{
+"id": "forearm-flexors",
+"match": "^((humeral|ulnar|humeroulnar|radial) head of )?(left|right) (flexor carpi radialis|flexor carpi ulnaris|palmaris longus|pronator teres|flexor digitorum superficialis|flexor digitorum profundus|flexor pollicis longus|pronator quadratus)$",
+"mesh": [
+"Forearm"
+]
+},
+{
+"id": "forearm-extensors",
+"match": "^((humeral|ulnar) head of )?(left|right) (extensor carpi radialis longus|extensor carpi radialis brevis|extensor digitorum|extensor digiti minimi|extensor carpi ulnaris|supinator|anconeus|abductor pollicis longus|extensor pollicis brevis|extensor pollicis longus|extensor indicis)$",
+"mesh": [
+"Forearm"
+]
+},
+{
+"id": "intercostals",
+"match": "intercostal muscle$",
+"mesh": [
+"Intercostal Muscles"
+],
+"group": true
+},
+{
+"id": "diaphragm",
+"match": "^diaphragm$",
+"mesh": [
+"Diaphragm"
+]
+},
+{
+"id": "rectus-abdominis",
+"match": "^(left|right) rectus abdominis$",
+"mesh": [
+"Rectus Abdominis"
+]
+},
+{
+"id": "obliques",
+"match": "^(left|right) (external|internal) oblique$",
+"mesh": [
+"Abdominal Oblique Muscles"
+],
+"group": true
+},
+{
+"id": "transversus-abdominis",
+"match": "^(left|right) transversus abdominis$",
+"mesh": [
+"Abdominal Muscles"
+],
+"group": true
+},
+{
+"id": "linea-alba",
+"match": "^linea alba$",
+"mesh": [
+"Abdominal Wall"
+],
+"group": true
+},
+{
+"id": "quadratus-lumborum",
+"match": "^(left|right) quadratus lumborum$",
+"mesh": [
+"Abdominal Muscles"
+],
+"group": true
+},
+{
+"id": "psoas-major",
+"match": "^(left|right) psoas major$",
+"mesh": [
+"Psoas Muscles"
+]
+},
+{
+"id": "iliacus",
+"match": "^(left|right) iliacus$",
+"mesh": [
+"Psoas Muscles"
+],
+"group": true
+},
+{
+"id": "gluteus-maximus",
+"match": "^(left|right) gluteus maximus$",
+"mesh": [
+"Buttocks"
+],
+"group": true
+},
+{
+"id": "gluteus-medius-minimus",
+"match": "^(left|right) gluteus (medius|minimus)$",
+"mesh": [
+"Buttocks"
+],
+"group": true
+},
+{
+"id": "piriformis",
+"match": "^(left|right) piriformis$",
+"mesh": [
+"Buttocks"
+],
+"group": true
+},
+{
+"id": "tensor-fasciae-latae",
+"match": "^(left|right) tensor fasciae latae$",
+"mesh": [
+"Fascia Lata"
+],
+"group": true
+},
+{
+"id": "iliotibial-tract",
+"match": "^(left|right) iliotibial tract$",
+"mesh": [
+"Fascia Lata"
+],
+"group": true
+},
+{
+"id": "quadriceps",
+"match": "^(left|right) (rectus femoris|vastus lateralis|vastus medialis|vastus intermedius)$",
+"mesh": [
+"Quadriceps Muscle"
+],
+"group": true
+},
+{
+"id": "sartorius",
+"match": "^(left|right) sartorius$",
+"mesh": [
+"Thigh"
+]
+},
+{
+"id": "adductors",
+"match": "^(left|right) (adductor longus|adductor brevis|adductor magnus|adductor minimus|gracilis|pectineus)$",
+"mesh": [
+"Thigh"
+]
+},
+{
+"id": "hamstrings",
+"match": "^((long|short) head of )?(left|right) (biceps femoris|semitendinosus|semimembranosus)$",
+"mesh": [
+"Hamstring Muscles"
+],
+"group": true
+},
+{
+"id": "gastrocnemius",
+"match": "head of (left|right) gastrocnemius$",
+"mesh": [
+"Leg"
+]
+},
+{
+"id": "soleus",
+"match": "^(left|right) soleus$",
+"mesh": [
+"Leg"
+]
+},
+{
+"id": "calcaneal-tendon",
+"match": "^(left|right) calcaneal tendon$",
+"mesh": [
+"Achilles Tendon"
+]
+},
+{
+"id": "tibialis-anterior",
+"match": "^(left|right) tibialis anterior$",
+"mesh": [
+"Leg"
+]
+},
+{
+"id": "tibialis-posterior",
+"match": "^(left|right) tibialis posterior$",
+"mesh": [
+"Leg"
+]
+},
+{
+"id": "fibularis",
+"match": "^(left|right) fibularis (longus|brevis|tertius)$",
+"mesh": [
+"Leg"
+]
+},
+{
+"id": "pelvic-floor",
+"match": "^((left|right) (coccygeus|iliococcygeus|pubococcygeus|puborectalis)|tendinous arch of levator ani)$",
+"mesh": [
+"Pelvic Floor"
+],
+"group": true
+},
+{
+"id": "external-anal-sphincter",
+"match": "^external anal sphincter$",
+"mesh": [
+"Anal Canal"
+],
+"group": true
+},
+{
+"id": "heart",
+"match": "^wall of heart$",
+"mesh": [
+"Heart"
+]
+},
+{
+"id": "mitral-valve",
+"match": "^mitral valve$",
+"mesh": [
+"Mitral Valve"
+]
+},
+{
+"id": "tricuspid-valve",
+"match": "^tricuspid valve$",
+"mesh": [
+"Tricuspid Valve"
+]
+},
+{
+"id": "pulmonary-valve",
+"match": "^pulmonary valve$",
+"mesh": [
+"Pulmonary Valve"
+]
+},
+{
+"id": "papillary-muscles",
+"match": "papillary muscle",
+"mesh": [
+"Papillary Muscles"
+],
+"group": true
+},
+{
+"id": "thoracic-aorta",
+"match": "^(ascending aorta|arch of aorta|descending aorta)$",
+"mesh": [
+"Aorta, Thoracic"
+],
+"group": true
+},
+{
+"id": "brachiocephalic-artery",
+"match": "^brachiocephalic artery$",
+"mesh": [
+"Brachiocephalic Trunk"
+]
+},
+{
+"id": "common-carotid",
+"match": "^(left|right) common carotid artery$",
+"mesh": [
+"Carotid Artery, Common"
+]
+},
+{
+"id": "subclavian-artery",
+"match": "^(left|right) subclavian artery$",
+"mesh": [
+"Subclavian Artery"
+]
+},
+{
+"id": "coronary-arteries",
+"match": "coronary artery$",
+"mesh": [
+"Coronary Vessels"
+],
+"group": true
+},
+{
+"id": "coronary-sinus",
+"match": "^coronary sinus$",
+"mesh": [
+"Coronary Sinus"
+]
+},
+{
+"id": "pulmonary-artery",
+"match": "^pulmonary artery$",
+"mesh": [
+"Pulmonary Artery"
+]
+},
+{
+"id": "pulmonary-vein",
+"match": "^pulmonary vein$",
+"mesh": [
+"Pulmonary Veins"
+]
+},
+{
+"id": "superior-vena-cava",
+"match": "^superior vena cava$",
+"mesh": [
+"Vena Cava, Superior"
+]
+},
+{
+"id": "inferior-vena-cava",
+"match": "^inferior vena cava$",
+"mesh": [
+"Vena Cava, Inferior"
+]
+},
+{
+"id": "brachiocephalic-vein",
+"match": "^(left|right) brachiocephalic vein$",
+"mesh": [
+"Brachiocephalic Veins"
+]
+},
+{
+"id": "internal-jugular",
+"match": "^(left|right) internal jugular vein$",
+"mesh": [
+"Jugular Veins"
+],
+"group": true
+},
+{
+"id": "subclavian-vein",
+"match": "^(left|right) subclavian vein$",
+"mesh": [
+"Subclavian Vein"
+]
+},
+{
+"id": "celiac-artery",
+"match": "^celiac artery$",
+"mesh": [
+"Celiac Artery"
+]
+},
+{
+"id": "superior-mesenteric-artery",
+"match": "^superior mesenteric artery$",
+"mesh": [
+"Mesenteric Artery, Superior"
+]
+},
+{
+"id": "inferior-mesenteric-artery",
+"match": "^inferior mesenteric artery$",
+"mesh": [
+"Mesenteric Artery, Inferior"
+]
+},
+{
+"id": "splenic-artery",
+"match": "^splenic artery$",
+"mesh": [
+"Splenic Artery"
+]
+},
+{
+"id": "hepatic-artery",
+"match": "^common hepatic artery$",
+"mesh": [
+"Hepatic Artery"
+]
+},
+{
+"id": "gastric-artery",
+"match": "^(left|right) gastric artery$",
+"mesh": [
+"Stomach"
+],
+"group": true
+},
+{
+"id": "renal-artery",
+"match": "^(left|right) renal artery$",
+"mesh": [
+"Renal Artery"
+]
+},
+{
+"id": "renal-vein",
+"match": "^(left|right) renal vein$",
+"mesh": [
+"Renal Veins"
+]
+},
+{
+"id": "splenic-vein",
+"match": "^splenic vein$",
+"mesh": [
+"Splenic Vein"
+]
+},
+{
+"id": "mesenteric-veins",
+"match": "^superior mesenteric vein$",
+"mesh": [
+"Mesenteric Veins"
+]
+},
+{
+"id": "iliac-arteries",
+"match": "^(left|right) (common|external|internal) iliac artery$",
+"mesh": [
+"Iliac Artery"
+],
+"group": true
+},
+{
+"id": "iliac-veins",
+"match": "^(left|right) (common|external|internal) iliac vein$",
+"mesh": [
+"Iliac Vein"
+],
+"group": true
+},
+{
+"id": "trachea",
+"match": "^trachea$",
+"mesh": [
+"Trachea"
+]
+},
+{
+"id": "bronchus",
+"match": "^bronchus$",
+"mesh": [
+"Bronchi"
+]
+},
+{
+"id": "lung",
+"match": "lobe of (left |right )?lung$",
+"mesh": [
+"Lung"
+],
+"group": true
+},
+{
+"id": "esophagus",
+"match": "^esophagus$",
+"mesh": [
+"Esophagus"
+]
+},
+{
+"id": "stomach",
+"match": "^stomach$",
+"mesh": [
+"Stomach"
+]
+},
+{
+"id": "duodenum",
+"match": "^duodenum$",
+"mesh": [
+"Duodenum"
+]
+},
+{
+"id": "jejunum",
+"match": "^jejunum$",
+"mesh": [
+"Jejunum"
+]
+},
+{
+"id": "ileum",
+"match": "^ileum$",
+"mesh": [
+"Ileum"
+]
+},
+{
+"id": "colon",
+"match": "^colon$",
+"mesh": [
+"Colon"
+]
+},
+{
+"id": "taeniae",
+"match": "taenia$",
+"mesh": [
+"Colon"
+],
+"group": true
+},
+{
+"id": "appendix",
+"match": "^appendix$",
+"mesh": [
+"Appendix"
+]
+},
+{
+"id": "rectum",
+"match": "^rectum$",
+"mesh": [
+"Rectum"
+]
+},
+{
+"id": "liver",
+"match": "^liver$",
+"mesh": [
+"Liver"
+]
+},
+{
+"id": "gallbladder",
+"match": "^gallbladder$",
+"mesh": [
+"Gallbladder"
+]
+},
+{
+"id": "pancreas",
+"match": "^pancreas$",
+"mesh": [
+"Pancreas"
+]
+},
+{
+"id": "pancreatic-duct",
+"match": "^pancreatic duct$",
+"mesh": [
+"Pancreatic Ducts"
+]
+},
+{
+"id": "kidney",
+"match": "^(left|right) kidney$",
+"mesh": [
+"Kidney"
+]
+},
+{
+"id": "ureter",
+"match": "^(left|right) ureter$",
+"mesh": [
+"Ureter"
+]
+},
+{
+"id": "urinary-bladder",
+"match": "^urinary bladder$",
+"mesh": [
+"Urinary Bladder"
+]
+},
+{
+"id": "urethra",
+"match": "^urethra$",
+"mesh": [
+"Urethra"
+]
+},
+{
+"id": "prostate",
+"match": "^prostate$",
+"mesh": [
+"Prostate"
+]
+},
+{
+"id": "testis",
+"match": "^(left|right) testis$",
+"mesh": [
+"Testis"
+]
+},
+{
+"id": "epididymis",
+"match": "^(left|right) epididymis$",
+"mesh": [
+"Epididymis"
+]
+},
+{
+"id": "deferent-duct",
+"match": "^(left|right) deferent duct$",
+"mesh": [
+"Vas Deferens"
+]
+},
+{
+"id": "seminal-vesicle",
+"match": "^(left|right) seminal vesicle$",
+"mesh": [
+"Seminal Vesicles"
+]
+},
+{
+"id": "penis",
+"match": "^(corpus cavernosum of penis|corpus spongiosum of penis|glans penis)$",
+"mesh": [
+"Penis"
+],
+"group": true
+},
+{
+"id": "adrenal-gland",
+"match": "^(left|right) adrenal gland$",
+"mesh": [
+"Adrenal Glands"
+]
+},
+{
+"id": "pituitary-gland",
+"match": "^pituitary gland$",
+"mesh": [
+"Pituitary Gland"
+]
+},
+{
+"id": "pineal-body",
+"match": "^pineal body$",
+"mesh": [
+"Pineal Gland"
+]
+},
+{
+"id": "thymus",
+"match": "^(left|right) lobe of thymus$",
+"mesh": [
+"Thymus Gland"
+]
+},
+{
+"id": "spleen",
+"match": "^spleen$",
+"mesh": [
+"Spleen"
+]
+},
+{
+"id": "cerebellum",
+"match": "^cerebellum$",
+"mesh": [
+"Cerebellum"
+]
+},
+{
+"id": "medulla-oblongata",
+"match": "^medulla oblongata$",
+"mesh": [
+"Medulla Oblongata"
+]
+},
+{
+"id": "pons",
+"match": "^pons$",
+"mesh": [
+"Pons"
+]
+},
+{
+"id": "midbrain",
+"match": "^midbrain$",
+"mesh": [
+"Mesencephalon"
+]
+},
+{
+"id": "thalamus",
+"match": "^(left|right) thalamus$",
+"mesh": [
+"Thalamus"
+]
+},
+{
+"id": "hypothalamus",
+"match": "^hypothalamus$",
+"mesh": [
+"Hypothalamus"
+]
+},
+{
+"id": "corpus-callosum",
+"match": "^corpus callosum$",
+"mesh": [
+"Corpus Callosum"
+]
+},
+{
+"id": "hippocampus",
+"match": "^(left|right) hippocampus$",
+"mesh": [
+"Hippocampus"
+]
+},
+{
+"id": "amygdala",
+"match": "^(left|right) amygdala$",
+"mesh": [
+"Amygdala"
+]
+},
+{
+"id": "caudate-nucleus",
+"match": "^(left|right) caudate nucleus$",
+"mesh": [
+"Caudate Nucleus"
+]
+},
+{
+"id": "putamen",
+"match": "^(left|right) putamen$",
+"mesh": [
+"Putamen"
+]
+},
+{
+"id": "globus-pallidus",
+"match": "^(left|right) globus pallidus$",
+"mesh": [
+"Globus Pallidus"
+]
+},
+{
+"id": "precentral-gyrus",
+"match": "^(left|right) precentral gyrus$",
+"mesh": [
+"Motor Cortex"
+]
+},
+{
+"id": "postcentral-gyrus",
+"match": "^(left|right) postcentral gyrus$",
+"mesh": [
+"Somatosensory Cortex"
+]
+},
+{
+"id": "frontal-gyri",
+"match": "^(left|right) (superior|middle) frontal gyrus$",
+"mesh": [
+"Frontal Lobe"
+],
+"group": true
+},
+{
+"id": "temporal-gyri",
+"match": "(superior|middle|inferior) temporal gyrus$",
+"mesh": [
+"Temporal Lobe"
+],
+"group": true
+},
+{
+"id": "parietal-lobe",
+"match": "^(left|right) (angular gyrus|supramarginal gyrus|superior parietal lobule precuneus)$",
+"mesh": [
+"Parietal Lobe"
+],
+"group": true
+},
+{
+"id": "occipital-lobe",
+"match": "^(left|right) occipital lobe$",
+"mesh": [
+"Occipital Lobe"
+]
+},
+{
+"id": "insula",
+"match": "^(left|right) insula$",
+"mesh": [
+"Insular Cortex"
+]
+},
+{
+"id": "cingulate-gyrus",
+"match": "^(left|right) cingulate gyrus$",
+"mesh": [
+"Gyrus Cinguli"
+]
+},
+{
+"id": "parahippocampal-gyrus",
+"match": "^(left|right) parahippocampal gyrus$",
+"mesh": [
+"Parahippocampal Gyrus"
+]
+},
+{
+"id": "fornix",
+"match": "^((left|right) fornix of forebrain|commissure of fornix of forebrain)$",
+"mesh": [
+"Fornix, Brain"
+]
+},
+{
+"id": "septum-pellucidum",
+"match": "^septum pellucidum$",
+"mesh": [
+"Septum Pellucidum"
+]
+},
+{
+"id": "optic-nerve",
+"match": "^(left|right) optic nerve$",
+"mesh": [
+"Optic Nerve"
+]
+},
+{
+"id": "optic-chiasm",
+"match": "^optic chiasm$",
+"mesh": [
+"Optic Chiasm"
+]
+},
+{
+"id": "optic-tract",
+"match": "^(left|right) optic tract$",
+"mesh": [
+"Optic Tract"
+]
+},
+{
+"id": "lateral-ventricle",
+"match": "^(left|right) lateral ventricle$",
+"mesh": [
+"Lateral Ventricles"
+]
+},
+{
+"id": "third-ventricle",
+"match": "^third ventricle$",
+"mesh": [
+"Third Ventricle"
+]
+},
+{
+"id": "fourth-ventricle",
+"match": "^fourth ventricle$",
+"mesh": [
+"Fourth Ventricle"
+]
+},
+{
+"id": "cerebral-aqueduct",
+"match": "^cerebral aqueduct$",
+"mesh": [
+"Cerebral Aqueduct"
+]
+},
+{
+"id": "internal-capsule",
+"match": "limb of (left|right) internal capsule$",
+"mesh": [
+"Internal Capsule"
+],
+"group": true
+},
+{
+"id": "colliculi",
+"match": "^(left|right) (superior|inferior) colliculus$",
+"mesh": [
+"Superior Colliculi",
+"Inferior Colliculi"
+],
+"group": true
+},
+{
+"id": "geniculate",
+"match": "^(left|right) (lateral|medial) geniculate body$",
+"mesh": [
+"Geniculate Bodies"
+],
+"group": true
+},
+{
+"id": "mammillary-body",
+"match": "^mammillary body$",
+"mesh": [
+"Mammillary Bodies"
+]
+},
+{
+"id": "choroid-plexus",
+"match": "^choroid plexus of ",
+"mesh": [
+"Choroid Plexus"
+],
+"group": true
+},
+{
+"id": "eyeball",
+"match": "^eyeball$",
+"mesh": [
+"Eye"
+]
+},
+{
+"id": "ear",
+"match": "^ear$",
+"mesh": [
+"Ear"
+]
+},
+{
+"id": "skin",
+"match": "^skin$",
+"mesh": [
+"Skin"
+]
+},
+{
+"id": "hand-intrinsics",
+"match": "^((superficial|deep|oblique|transverse) head of )?(left|right) (abductor pollicis brevis|flexor pollicis brevis|opponens pollicis|adductor pollicis)$|^(abductor digiti minimi|flexor digiti minimi brevis|opponens digiti minimi) of (left|right) hand$|^set of (lumbricals|dorsal interossei|palmar interossei) of (left|right) hand$",
+"mesh": [
+"Hand"
+]
+},
+{
+"id": "foot-intrinsics",
+"match": "^(left|right) (abductor hallucis|flexor digitorum brevis|flexor accessorius|extensor digitorum brevis|extensor hallucis brevis)$|^((medial|lateral|oblique|transverse) head of )(left|right) (flexor hallucis brevis|adductor hallucis)$|^(abductor digiti minimi|flexor digiti minimi brevis|opponens digiti minimi) of (left|right) foot$|^(first|second|third|fourth) lumbrical of (left|right) foot$|^(first|second|third) plantar interosseous of (left|right) foot$|^set of dorsal interossei of (left|right) foot$",
+"mesh": [
+"Foot"
+]
+},
+{
+"id": "epicranius",
+"match": "^(aponeurosis of epicranius|(left|right) (frontalis|occipitalis|temporoparietalis))$",
+"mesh": [
+"Facial Muscles"
+],
+"group": true
+},
+{
+"id": "facial-expression",
+"match": "^(left|right) (corrugator supercilii|procerus|nasalis|depressor septi nasi|levator labii superioris|levator labii superioris alaeque nasi|zygomaticus major|zygomaticus minor|levator anguli oris|risorius|depressor anguli oris|depressor labii inferioris|mentalis)$",
+"mesh": [
+"Facial Muscles"
+],
+"group": true
+},
+{
+"id": "suprahyoid",
+"match": "^((anterior|posterior) belly of (left|right) digastric|(left|right) (intermediate tendon|mylohyoid|geniohyoid|stylohyoid))$",
+"mesh": [
+"Neck Muscles"
+],
+"group": true
+},
+{
+"id": "infrahyoid",
+"match": "^(left|right) (sternohyoid|sternothyroid|thyrohyoid|omohyoid)$",
+"mesh": [
+"Neck Muscles"
+],
+"group": true
+},
+{
+"id": "prevertebral",
+"match": "part of (left|right) longus colli$|^(left|right) (longus capitis|rectus capitis anterior|rectus capitis lateralis)$",
+"mesh": [
+"Neck Muscles"
+],
+"group": true
+},
+{
+"id": "suboccipital",
+"match": "^(left|right) (rectus capitis posterior major|rectus capitis posterior minor|obliquus capitis superior|obliquus capitis inferior)$",
+"mesh": [
+"Neck Muscles"
+],
+"group": true
+},
+{
+"id": "splenius",
+"match": "^(left|right) splenius (capitis|cervicis)$",
+"mesh": [
+"Neck Muscles"
+],
+"group": true
+},
+{
+"id": "transversospinales",
+"match": "^(left|right) (semispinalis (capitis|cervicis|thoracis)|(cervical|thoracic|lumbar) rotator)$|^thoracic rotator$",
+"mesh": [
+"Paraspinal Muscles"
+],
+"group": true
+},
+{
+"id": "segmental-back",
+"match": "^set of (interspinales (cervicis|thoracis|lumborum)|(anterior|posterior) cervical intertransversarii|(lateral|medial) lumbar intertransversarius muscles|(left|right) levatores costarum (breves|longi))$",
+"mesh": [
+"Paraspinal Muscles"
+],
+"group": true
+},
+{
+"id": "serratus-posterior",
+"match": "^(left|right) serratus posterior (superior|inferior)$",
+"mesh": [
+"Intermediate Back Muscles"
+],
+"group": true
+},
+{
+"id": "hip-rotators",
+"match": "^(left|right) (obturator internus|obturator externus|gemellus superior|gemellus inferior|quadratus femoris)$",
+"mesh": [
+"Hip"
+]
+},
+{
+"id": "leg-extensors",
+"match": "^(left|right) (extensor digitorum longus|extensor hallucis longus)$",
+"mesh": [
+"Leg"
+]
+},
+{
+"id": "leg-deep-flexors",
+"match": "^(left|right) (flexor digitorum longus|flexor hallucis longus|popliteus)$",
+"mesh": [
+"Leg"
+]
+},
+{
+"id": "plantaris",
+"match": "^(left|right) plantaris$",
+"mesh": [
+"Leg"
+]
+},
+{
+"id": "coracobrachialis",
+"match": "^(left|right) coracobrachialis$",
+"mesh": [
+"Arm"
+]
+},
+{
+"id": "subclavius",
+"match": "^(left|right) subclavius$",
+"mesh": [
+"Thoracic Wall"
+]
+},
+{
+"id": "transversus-thoracis",
+"match": "^(left|right) transversus thoracis$",
+"mesh": [
+"Thoracic Wall"
+]
+},
+{
+"id": "pyramidalis",
+"match": "^(left|right) pyramidalis$",
+"mesh": [
+"Abdominal Muscles"
+],
+"group": true
+},
+{
+"id": "flexor-retinaculum",
+"match": "^flexor retinaculum of (left|right) wrist$",
+"mesh": [
+"Wrist"
+]
+},
+{
+"id": "inguinal-ligament",
+"match": "^(left|right) inguinal ligament$",
+"mesh": [
+"Inguinal Canal"
+]
+},
+{
+"id": "interosseous-membrane",
+"match": "^interosseous membrane of (left|right) (forearm|leg)$",
+"mesh": [
+"Forearm",
+"Leg"
+]
+},
+{
+"id": "long-plantar-ligament",
+"match": "^(left|right) long plantar ligament$",
+"mesh": [
+"Foot"
+]
+},
+{
+"id": "gingiva",
+"match": "^gingiva of (upper|lower) jaw$",
+"mesh": [
+"Gingiva"
+]
+},
+{
+"id": "inferior-nasal-concha",
+"match": "^(left|right) inferior nasal concha$",
+"mesh": [
+"Turbinates"
+]
+},
+{
+"id": "lacrimal-bone",
+"match": "^(left|right) lacrimal bone$",
+"mesh": [
+"Facial Bones"
+],
+"group": true
+},
+{
+"id": "palatine-bone",
+"match": "^(left|right) palatine bone$",
+"mesh": [
+"Palate, Hard"
+]
+},
+{
+"id": "vomer",
+"match": "^vomer$",
+"mesh": [
+"Nasal Septum"
+]
+},
+{
+"id": "sesamoid-foot",
+"match": "^sesamoid bone of (left|right) foot$",
+"mesh": [
+"Sesamoid Bones"
+]
+},
+{
+"id": "cardiac-veins",
+"match": "^(great cardiac vein|middle cardiac vein|set of anterior cardiac veins|set of posterior veins of left ventricle)$",
+"mesh": [
+"Coronary Vessels"
+],
+"group": true
+},
+{
+"id": "lips",
+"match": "^labial part of mouth$",
+"mesh": [
+"Lip"
+]
+},
+{
+"id": "nasal-cartilages",
+"match": "^set of nasal cartilages$",
+"mesh": [
+"Nasal Cartilages"
+]
+},
+{
+"id": "eyebrows",
+"match": "^set of eyebrows$",
+"mesh": [
+"Eyebrows"
+]
+},
+{
+"id": "hair",
+"match": "^set of (head|pubic) hairs$",
+"mesh": [
+"Hair"
+]
+},
+{
+"id": "commissures",
+"match": "^(anterior|posterior) commissure$",
+"mesh": [
+"Anterior Commissure, Brain"
+]
+},
+{
+"id": "habenula",
+"match": "^(left|right) habenula$|^habenula$",
+"mesh": [
+"Habenula"
+]
+},
+{
+"id": "stria-medullaris",
+"match": "^(left|right) stria medullaris of thalamus$",
+"mesh": [
+"Thalamus"
+]
+},
+{
+"id": "stria-terminalis",
+"match": "^(left|right) stria terminalis$",
+"mesh": [
+"Septal Nuclei"
+]
+},
+{
+"id": "tuber-cinereum",
+"match": "^tuber cinereum$",
+"mesh": [
+"Hypothalamus, Middle"
+]
+},
+{
+"id": "lamina-terminalis",
+"match": "^lamina terminalis$",
+"mesh": [
+"Third Ventricle"
+]
+},
+{
+"id": "interventricular-foramen",
+"match": "^interventricular foramen$",
+"mesh": [
+"Lateral Ventricles"
+]
+},
+{
+"id": "central-canal",
+"match": "^central canal of spinal cord$",
+"mesh": [
+"Spinal Cord"
+]
+},
+{
+"id": "cerebral-peduncle",
+"match": "^peduncle of midbrain$|^(left|right) peduncle of midbrain$",
+"mesh": [
+"Cerebral Peduncle"
+]
+},
+{
+"id": "brachia",
+"match": "^brachium of (left|right) (superior|inferior) colliculus$",
+"mesh": [
+"Tectum Mesencephali"
+]
+},
+{
+"id": "interpeduncular-fossa",
+"match": "^interpeduncular fossa$",
+"mesh": [
+"Mesencephalon"
+]
+},
+{
+"id": "fusiform-gyrus",
+"match": "^(left|right) fusiform gyrus$",
+"mesh": [
+"Temporal Lobe"
+]
+},
+{
+"id": "orbital-gyri",
+"match": "^orbital gyri straight gyrus$|^(left|right) orbital gyri straight gyrus$",
+"mesh": [
+"Prefrontal Cortex"
+]
+},
+{
+"id": "insular-gyri",
+"match": "^(left|right) accessory short gyrus$",
+"mesh": [
+"Insular Cortex"
+]
+},
+{
+"id": "white-matter",
+"match": "^white matter structure of cerebral hemisphere$|^(left|right) white matter structure of cerebral hemisphere$",
+"mesh": [
+"White Matter"
+]
+}
 ]

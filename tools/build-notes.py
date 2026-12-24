@@ -65,7 +65,7 @@ page = f'''<!DOCTYPE html>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div>
-    <span class="eyebrow">Anatomy atlas · 0.5</span>
+    <span class="eyebrow">Anatomy atlas · 1.0</span>
     <h1>Sources and licences</h1>
   </div>
   <nav class="chips" aria-label="Pages"><a class="chip" href="index.html">Back to the atlas</a></nav>
@@ -102,10 +102,10 @@ page = f'''<!DOCTYPE html>
 </table>
 
 <h2>Software</h2>
-<p><a href="https://threejs.org/">three.js</a> (MIT licence) renders the models; <a href="https://github.com/zeux/meshoptimizer">meshoptimizer</a> (MIT licence) compressed them. The atlas code is released under the MIT licence; see the repository.</p>
+<p><a href="https://threejs.org/">three.js</a> r170 (MIT licence; the renderer, orbit controls and glTF loader are vendored in <code>viewer/vendor/three/</code> with its licence file) renders the models; <a href="https://github.com/zeux/meshoptimizer">meshoptimizer</a> (MIT licence) compressed them, and its decoder is vendored alongside. No script is loaded from a third-party server. The atlas code is released under the MIT licence; see the repository.</p>
 
 <h2>How to cite the atlas</h2>
-<p class="cite">George CB. Anatomy atlas, version 0.5 [interactive atlas]. 2026. Models: BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Definitions: MeSH (NLM). Available from the author.</p>
+<p class="cite">George CB. Anatomy atlas, version 1.0 [interactive atlas]. 2026. Models: BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Definitions: MeSH (NLM). Available from the author.</p>
 <p>Educational demonstration, not clinical guidance. The models represent one individual; sizes and positions vary between people.</p>
 </main>
 <footer class="foot"><p>Meshes: <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>, © The Database Center for Life Science, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en">CC Attribution-Share Alike 2.1 Japan</a>. Definitions: MeSH, U.S. National Library of Medicine. Educational demonstration, not clinical guidance.</p></footer>

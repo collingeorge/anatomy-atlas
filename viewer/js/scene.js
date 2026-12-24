@@ -1,6 +1,6 @@
 // Renderer, camera, lights, camera tweens and the frame loop.
-import * as THREE from 'three';
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import * as THREE from '../vendor/three/three.module.js';
+import { OrbitControls } from '../vendor/three/OrbitControls.js';
 import { reducedMotion } from './state.js';
 
 export const canvas = document.getElementById('view');

@@ -1,5 +1,5 @@
 // Picking, hover, selection, the pinned labels, the info panel, isolation and compare.
-import * as THREE from 'three';
+import * as THREE from '../vendor/three/three.module.js';
 import { S, REGION_LABEL, LAYER_OF, HIGHLIGHT, HIGHLIGHT_2, activeLod, shownMesh, $ } from './state.js';
 import { canvas, camera, controls, moveCamera, onAfterRender } from './scene.js';
 import { applyVisibility } from './visibility.js';

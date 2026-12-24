@@ -396,3 +396,103 @@ A sphere about 24 millimetres in diameter in the orbit, with three coats: the fi
 The organ of hearing and balance. The external ear (auricle and canal) collects sound and leads it to the tympanic membrane; the middle ear, an air-filled cavity in the temporal bone connected to the pharynx by the auditory tube, transmits vibration through the malleus, incus and stapes to the oval window; the inner ear contains the cochlea for hearing and the vestibule and semicircular canals for balance, supplied by the vestibulocochlear nerve.
 == skin
 The largest organ of the body, about 1.5 to 2 square metres in an adult. The epidermis is a keratinised stratified squamous epithelium that renews itself from its basal layer and contains melanocytes; the dermis beneath is a tough layer of collagen and elastin carrying blood vessels, nerves, sweat and sebaceous glands and hair follicles; subcutaneous fat lies below. It protects against injury, infection and water loss, regulates temperature, senses touch, pain and temperature, and synthesises vitamin D.
+== hand-intrinsics
+The small muscles that lie entirely within the hand. The thenar group (abductor pollicis brevis, flexor pollicis brevis, opponens pollicis) forms the ball of the thumb and brings it into opposition; the hypothenar group (abductor, flexor and opponens digiti minimi) forms the ball of the little finger; adductor pollicis draws the thumb against the palm; the four lumbricals flex the knuckles while straightening the fingers; the dorsal interossei spread the fingers and the palmar interossei close them. The median nerve supplies the thenar muscles and the lateral two lumbricals, the ulnar nerve the rest, so an ulnar nerve lesion wastes the interossei and produces a claw hand.
+== foot-intrinsics
+The muscles that arise and insert within the foot, arranged in four layers in the sole with two small extensors on the dorsum. The first layer (abductor hallucis, flexor digitorum brevis, abductor digiti minimi), the second (quadratus plantae or flexor accessorius, and the lumbricals), the third (flexor hallucis brevis, adductor hallucis, flexor digiti minimi brevis) and the fourth (the plantar and dorsal interossei) support the arches and steady the toes in walking; extensor digitorum brevis and extensor hallucis brevis extend the toes. All the plantar muscles are supplied by the medial and lateral plantar nerves from the tibial nerve, and the dorsal extensors by the deep fibular nerve.
+== epicranius
+The muscle of the scalp: frontalis in front and occipitalis behind, joined by the broad epicranial aponeurosis (galea aponeurotica) that slides freely over the skull, with the small temporoparietalis at the side. Frontalis raises the eyebrows and wrinkles the forehead; occipitalis draws the scalp back. Both are supplied by the facial nerve. Scalp wounds gape and bleed freely because the aponeurosis holds the vessels open.
+== facial-expression
+The muscles of facial expression lie in the subcutaneous tissue and insert into the skin, so their contraction moves the face rather than a joint. Around the eye and nose, corrugator supercilii draws the brows together, procerus wrinkles the root of the nose, nasalis flares or compresses the nostrils and depressor septi pulls the nose down. Around the mouth, levator labii superioris and its alaeque nasi part raise the upper lip, zygomaticus major and minor draw the corner of the mouth up in smiling, levator anguli oris and risorius pull it up and sideways, depressor anguli oris and depressor labii inferioris draw it down, and mentalis protrudes the lower lip. All are supplied by the facial nerve, whose paralysis flattens one side of the face.
+== suprahyoid
+Four muscles connect the hyoid bone to the mandible and skull base. Digastric has an anterior belly from the mandible and a posterior belly from the mastoid, joined by an intermediate tendon that runs through a fibrous sling on the hyoid; mylohyoid forms the floor of the mouth; geniohyoid lies above it; stylohyoid descends from the styloid process. Together they raise the hyoid and larynx in swallowing and, with the hyoid fixed, open the mouth. Their nerve supply is mixed: the anterior belly and mylohyoid from the trigeminal nerve, the posterior belly and stylohyoid from the facial nerve, and geniohyoid from the first cervical nerve through the hypoglossal.
+== infrahyoid
+The strap muscles of the front of the neck: sternohyoid and omohyoid superficially, sternothyroid and thyrohyoid beneath. They depress the hyoid and larynx after swallowing and steady the hyoid so that the suprahyoid muscles can open the mouth. They are supplied by the ansa cervicalis (C1 to C3), except thyrohyoid, which receives its first cervical fibres through the hypoglossal nerve. They cover the thyroid gland and are divided or retracted in thyroid surgery.
+== prevertebral
+Deep muscles on the front of the cervical vertebral column, behind the pharynx and the carotid sheath. Longus colli, in superior oblique, vertical and inferior oblique parts, runs along the bodies and transverse processes from the atlas to the third thoracic vertebra; longus capitis, rectus capitis anterior and rectus capitis lateralis reach the base of the skull. They flex the neck and head and are supplied by the anterior rami of the cervical nerves. Hyperextension injuries strain them.
+== suboccipital
+Four small muscles between the occipital bone, the atlas and the axis: rectus capitis posterior major and minor and obliquus capitis superior and inferior. Three of them bound the suboccipital triangle, in whose floor the vertebral artery crosses the posterior arch of the atlas. They extend and rotate the head on the upper cervical joints and are rich in muscle spindles for positioning the head. Supplied by the suboccipital nerve, the dorsal ramus of the first cervical nerve.
+== splenius
+Splenius capitis and splenius cervicis form a bandage-like sheet on the back of the neck, running upward and laterally from the ligamentum nuchae and the upper thoracic spines to the mastoid process and superior nuchal line (capitis) and the transverse processes of the upper cervical vertebrae (cervicis). Together they extend the head and neck; one side alone turns the face to the same side. Supplied by the dorsal rami of the middle cervical nerves.
+== transversospinales
+Deep back muscles that run obliquely upward and medially from transverse processes to spinous processes. Semispinalis, the most superficial, spans about five vertebrae in thoracic, cervical and capitis parts, the last forming the thick column felt beside the midline at the back of the neck; multifidus lies deeper and the rotatores deepest, each spanning one or two segments. They extend and rotate the vertebral column to the opposite side and, more importantly, stabilise individual segments. Supplied by the dorsal rami of the spinal nerves.
+== segmental-back
+Small muscles that join adjacent vertebrae: the interspinales between spinous processes, the intertransversarii between transverse processes, and the levatores costarum from transverse processes to the ribs below. They assist extension and lateral bending and act chiefly as position sensors for the deeper control of posture. Supplied segmentally by the dorsal (and in part the ventral) rami.
+== serratus-posterior
+Two thin muscles between the superficial and deep layers of the back. Serratus posterior superior runs from the lower cervical and upper thoracic spines to the second to fifth ribs and may elevate them in inspiration; serratus posterior inferior runs from the lower thoracic and upper lumbar spines to the lower four ribs and may draw them down. Their respiratory role is slight; they are supplied by the intercostal nerves.
+== hip-rotators
+The short lateral rotators of the hip lie deep to gluteus maximus behind the joint: obturator internus, with the gemelli above and below its tendon, quadratus femoris below, and obturator externus in front of the ischium. They rotate the extended thigh laterally and steady the head of the femur in the acetabulum. Obturator internus and gemellus superior are supplied by the nerve to obturator internus, gemellus inferior and quadratus femoris by the nerve to quadratus femoris, and obturator externus by the obturator nerve.
+== leg-extensors
+Extensor digitorum longus and extensor hallucis longus lie in the anterior compartment of the leg beside tibialis anterior. They arise from the fibula and interosseous membrane, pass beneath the extensor retinacula onto the dorsum of the foot, and extend the toes and the great toe while helping to dorsiflex the ankle. Supplied by the deep fibular nerve; weakness contributes to foot drop, and the tendon of extensor hallucis longus is a landmark for the dorsalis pedis pulse.
+== leg-deep-flexors
+The deep muscles of the back of the leg lie beneath soleus. Flexor digitorum longus from the tibia and flexor hallucis longus from the fibula pass behind the medial malleolus with tibialis posterior to flex the toes and the great toe, and help plantar flex and invert the foot; the latter is the muscle of the final push-off in walking. Popliteus, at the back of the knee, unlocks the extended knee by rotating the femur laterally on the tibia. All are supplied by the tibial nerve.
+== plantaris
+A small muscle with a short belly arising above the lateral femoral condyle and a long slender tendon that runs between gastrocnemius and soleus to the calcaneus. It is a weak plantar flexor and is absent in about one person in ten. Its tendon is used as a graft, and its rupture may be mistaken for a tear of the calcaneal tendon.
+== coracobrachialis
+A slender muscle from the coracoid process to the middle of the medial side of the humeral shaft. It flexes and adducts the arm. The musculocutaneous nerve pierces it on its way to the flexor muscles of the arm.
+== subclavius
+A small muscle beneath the clavicle, from the first rib to the under surface of the clavicle. It steadies and depresses the clavicle and cushions the subclavian vessels when the clavicle breaks. Supplied by the nerve to subclavius from the upper trunk of the brachial plexus.
+== transversus-thoracis
+A thin sheet on the inner surface of the front of the thoracic cage, from the back of the sternum to the costal cartilages of the second to sixth ribs. It draws the costal cartilages downward in expiration and lies over the internal thoracic vessels. Supplied by the intercostal nerves.
+== pyramidalis
+A small triangular muscle in front of the lower rectus abdominis, from the pubis to the linea alba, within the rectus sheath. It tenses the linea alba and is absent in about one person in five.
+== flexor-retinaculum
+A strong band of deep fascia across the front of the wrist, attached to the scaphoid and trapezium on the lateral side and the pisiform and hook of the hamate on the medial side. With the carpal arch beneath it, it forms the carpal tunnel, through which pass the median nerve and the nine long flexor tendons of the fingers and thumb. Swelling in the tunnel compresses the median nerve, causing carpal tunnel syndrome. The ulnar nerve and artery pass superficial to it.
+== inguinal-ligament
+The folded lower border of the aponeurosis of external oblique, stretching from the anterior superior iliac spine to the pubic tubercle. It forms the floor of the inguinal canal above and the upper boundary of the femoral triangle below; the femoral vessels and nerve and iliopsoas pass beneath it. The midpoint between its two ends marks the femoral artery.
+== interosseous-membrane
+A sheet of strong fibres joining the shafts of the radius and ulna in the forearm, and of the tibia and fibula in the leg. It separates the flexor and extensor compartments, gives origin to the deep muscles on either side, and transmits force between the bones. In the forearm its fibres run downward and medially from radius to ulna, so a fall on the hand loads the ulna.
+== long-plantar-ligament
+A strong band in the sole from the under surface of the calcaneus to the cuboid and the bases of the lateral metatarsals, forming a tunnel for the tendon of fibularis longus. It is one of the main passive supports of the lateral longitudinal arch of the foot.
+== gingiva
+The gums: the dense fibrous mucosa, bound to the alveolar bone, that surrounds the necks of the teeth. The gingiva is keratinised and pale pink; inflammation at the margin (gingivitis) is the commonest oral disease and can progress to loss of the supporting bone.
+== inferior-nasal-concha
+A separate curved bone projecting into the nasal cavity from the lateral wall, below the middle concha of the ethmoid. It is covered by thick vascular mucosa that warms and humidifies inspired air and swells in rhinitis. The nasolacrimal duct opens beneath it in the inferior meatus.
+== lacrimal-bone
+The smallest and most fragile bone of the face, in the front of the medial wall of the orbit. With the maxilla it forms the fossa for the lacrimal sac, from which the nasolacrimal duct carries tears to the nose.
+== palatine-bone
+An L-shaped bone behind the maxilla. Its horizontal plate forms the back of the hard palate and its perpendicular plate part of the lateral wall of the nasal cavity; it also contributes to the floor of the orbit and the pterygopalatine fossa. The greater palatine foramen transmits the nerve and vessels of the hard palate.
+== vomer
+A thin plough-shaped bone forming the lower and back part of the nasal septum, articulating with the sphenoid above, the maxillae and palatine bones below, and the perpendicular plate of the ethmoid and septal cartilage in front. Deviation of the septum often involves it.
+== sesamoid-foot
+Two small bones embedded in the tendons of flexor hallucis brevis beneath the head of the first metatarsal. They protect the tendon of flexor hallucis longus, which runs between them, and bear weight at push-off. Inflammation (sesamoiditis) or fracture causes pain under the ball of the great toe.
+== cardiac-veins
+Most venous blood from the heart wall returns through the coronary sinus. The great cardiac vein ascends with the anterior interventricular artery and curves round the left side of the heart into the sinus; the middle cardiac vein accompanies the posterior interventricular artery; the posterior veins of the left ventricle join the sinus from below. The small anterior cardiac veins open directly into the right atrium, and tiny venae cordis minimae open into all chambers.
+== lips
+Two fleshy folds surrounding the opening of the mouth, formed by skin, orbicularis oris and mucous membrane, with the labial glands beneath the mucosa. The red margin (vermilion) has thin skin over a rich capillary bed. The lips close the mouth, shape speech and begin feeding in the infant. Their lymph drains to the submandibular and submental nodes.
+== nasal-cartilages
+Hyaline cartilages that form the lower half of the external nose: the septal cartilage in the midline, the paired lateral nasal cartilages below the nasal bones, and the paired alar cartilages that shape the tip and nostrils. They keep the airway open and give the nose its form; they are the parts remodelled in rhinoplasty.
+== eyebrows
+Arches of thickened skin bearing short coarse hairs above the orbital margins. They shield the eyes from sweat and light and are moved by frontalis, orbicularis oculi and corrugator supercilii in expression.
+== hair
+Keratinised filaments growing from follicles in the dermis, present over the whole skin except the palms, soles and parts of the genitalia. Scalp hair protects against sun and cold; pubic and axillary hair appear at puberty under the influence of androgens. Each follicle has an arrector pili muscle and a sebaceous gland and grows in cycles of growth, regression and rest.
+== commissures
+Bundles of fibres crossing the midline in front of and behind the third ventricle. The anterior commissure, in the lamina terminalis, connects the two temporal lobes and olfactory regions and is a landmark in brain imaging; the posterior commissure, at the junction of the third ventricle and the cerebral aqueduct, carries fibres of the pupillary light reflex between the pretectal nuclei of the two sides.
+== habenula
+A small nucleus in the epithalamus beside the pineal body, receiving the stria medullaris and projecting to the midbrain. It links the limbic forebrain to the brainstem and takes part in reward, aversion and sleep; it is overactive in some depressive states.
+== stria-medullaris
+A fibre bundle running along the upper medial edge of the thalamus from the septal area and hypothalamus to the habenula. It is part of the pathway by which the limbic forebrain reaches the midbrain.
+== stria-terminalis
+A slender fibre bundle that follows the curve of the caudate nucleus from the amygdala to the hypothalamus and septal region, lying in the groove between the caudate and the thalamus. It carries output from the amygdala concerned with fear and stress responses.
+== tuber-cinereum
+The grey swelling on the under surface of the hypothalamus between the optic chiasm and the mammillary bodies, from which the infundibulum descends to the pituitary gland. Its neurons release the hormones that regulate the anterior pituitary into the portal vessels of the stalk.
+== lamina-terminalis
+A thin sheet of grey matter forming the front wall of the third ventricle, from the optic chiasm to the rostrum of the corpus callosum, the remnant of the front end of the embryonic neural tube. It contains the anterior commissure and a circumventricular organ that senses blood osmolality and so controls thirst.
+== interventricular-foramen
+The opening (foramen of Monro) on each side between the frontal horn of the lateral ventricle and the third ventricle, bounded by the fornix in front and the thalamus behind. Cerebrospinal fluid passes through it from the lateral to the third ventricle; a colloid cyst blocking it causes sudden hydrocephalus.
+== central-canal
+The narrow channel running the length of the spinal cord in the centre of the grey matter, continuous above with the fourth ventricle and lined by ependyma. It is usually obliterated in parts in adults; its cystic dilatation is syringomyelia.
+== cerebral-peduncle
+The thick stalks on the front of the midbrain carrying the descending fibres from the cerebral cortex to the pons and spinal cord, including the corticospinal tract. The oculomotor nerve emerges between them in the interpeduncular fossa, and the substantia nigra lies behind them.
+== brachia
+Fibre bundles on the side of the midbrain. The brachium of the inferior colliculus carries auditory fibres from the inferior colliculus to the medial geniculate body; the brachium of the superior colliculus carries visual fibres from the optic tract to the superior colliculus and pretectal area for reflex eye movements and the light reflex.
+== interpeduncular-fossa
+The depression between the two cerebral peduncles on the under surface of the midbrain, floored by the posterior perforated substance through which small arteries enter the brain. The oculomotor nerves emerge from its sides, and the mammillary bodies lie at its front.
+== fusiform-gyrus
+The occipitotemporal gyrus on the under surface of the temporal and occipital lobes, between the inferior temporal and parahippocampal gyri. It takes part in recognising faces, words and objects; damage on the right can cause inability to recognise faces (prosopagnosia).
+== orbital-gyri
+The gyri on the under surface of the frontal lobe resting on the roof of the orbit; the straight gyrus (gyrus rectus) lies most medially, beside the olfactory tract. This orbitofrontal cortex is concerned with judgement, social behaviour and the evaluation of reward, and is damaged in frontal head injuries.
+== insular-gyri
+The insula is folded into short gyri in front and long gyri behind; the accessory short gyrus is the most anterior of the short gyri. This part of the insula receives taste and visceral sensation and takes part in emotional awareness.
+== white-matter
+The deep part of the cerebral hemisphere beneath the cortex, made of myelinated axons: association fibres linking areas within a hemisphere, commissural fibres crossing to the other hemisphere, and projection fibres running to and from the brainstem and spinal cord through the internal capsule. Its pallor comes from myelin. Small-vessel disease and multiple sclerosis affect it selectively.

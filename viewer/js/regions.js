@@ -1,5 +1,5 @@
 // Body-region chips, region boxes, framing and the URL hash.
-import * as THREE from 'three';
+import * as THREE from '../vendor/three/three.module.js';
 import { S, REGION_LABEL, $ } from './state.js';
 import { camera, controls, moveCamera, frameDistance } from './scene.js';
 import { applyVisibility } from './visibility.js';

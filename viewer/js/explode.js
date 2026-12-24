@@ -1,5 +1,5 @@
 // Exploded view: each part slides out from the centre of the focused region.
-import * as THREE from 'three';
+import * as THREE from '../vendor/three/three.module.js';
 import { S, $ } from './state.js';
 import { regionBox } from './regions.js';
 

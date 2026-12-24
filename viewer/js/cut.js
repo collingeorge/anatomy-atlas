@@ -1,5 +1,5 @@
 // Clipping planes with solid cut faces (stencil caps), one cap colour per system.
-import * as THREE from 'three';
+import * as THREE from '../vendor/three/three.module.js';
 import { S, SYSTEM_COLOR, $ } from './state.js';
 import { renderer, scene, camera, onAfterRender } from './scene.js';
 import { regionBox } from './regions.js';

@@ -2723,5 +2723,417 @@
    "A02.835.232.781.324.995"
   ],
   "retrieved": "2026-12-24"
+ },
+ "Anterior Commissure, Brain": {
+  "ui": "D066240",
+  "heading": "Anterior Commissure, Brain",
+  "scope": "Bundle of MYELINATED NERVE FIBERS that connects the two CEREBRAL HEMISPHERES in the LAMINA TERMINALIS. It is located ventral to the SEPTAL NUCLEI, and caudal to the median PREOPTIC NUCLEUS.",
+  "entry": [
+   "Brain Anterior Commissure",
+   "Commissure, Brain Anterior",
+   "Anterior Cerebellar Commissure",
+   "Anterior Cerebellar Commissures",
+   "Cerebellar Commissure, Anterior",
+   "Cerebellar Commissures, Anterior",
+   "Commissure, Anterior Cerebellar"
+  ],
+  "tree": [
+   "A08.186.211.200.885.800.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Carpal Tunnel": {
+  "ui": null,
+  "retrieved": "2026-12-24"
+ },
+ "Cerebral Peduncle": {
+  "ui": "D065850",
+  "heading": "Cerebral Peduncle",
+  "scope": "Ventral portion of the mesencephalon including the MIDBRAIN TEGMENTUM; CRUS CEREBRI; and the PRETECTUM. It does not include tectum mesencephali and TROCHLEAR NERVE.",
+  "entry": [
+   "Peduncle, Cerebral",
+   "Peduncles, Cerebral",
+   "Cerebral Peduncles",
+   "Basis Pedunculi",
+   "Basis Pedunculus",
+   "Pedunculi, Basis",
+   "Pedunculus, Basis"
+  ],
+  "tree": [
+   "A08.186.211.132.659.413"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Eyebrows": {
+  "ui": "D005138",
+  "heading": "Eyebrows",
+  "scope": "Curved rows of HAIR located on the upper edges of the eye sockets.",
+  "entry": [
+   "Eyebrow"
+  ],
+  "tree": [
+   "A01.456.505.420.338",
+   "A17.360.296"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Facial Bones": {
+  "ui": "D005147",
+  "heading": "Facial Bones",
+  "scope": "The facial skeleton, consisting of bones situated between the cranial base and the mandibular region. While some consider the facial bones to comprise the hyoid (HYOID BONE), palatine (HARD PALATE), and zygomatic (ZYGOMA) bones, MANDIBLE, and MAXILLA, others include also the lacrimal and nasal bones, inferior nasal concha, and vomer but exclude the hyoid bone. (Jablonski, Dictionary of Dentistry, 1992, p113)",
+  "entry": [
+   "Bone, Facial",
+   "Bones, Facial",
+   "Facial Bone"
+  ],
+  "tree": [
+   "A02.835.232.781.324"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Foot": {
+  "ui": "D005528",
+  "heading": "Foot",
+  "scope": "The distal extremity of the leg in vertebrates, consisting of the tarsus (ANKLE); METATARSUS; phalanges; and the soft tissues surrounding these bones.",
+  "entry": [
+   "Feet"
+  ],
+  "tree": [
+   "A01.378.610.250"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Gingiva": {
+  "ui": "D005881",
+  "heading": "Gingiva",
+  "scope": "Oral tissue surrounding and attached to TEETH.",
+  "entry": [
+   "Gums",
+   "Gum",
+   "Interdental Papilla",
+   "Papilla, Interdental"
+  ],
+  "tree": [
+   "A14.549.167.646.480"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Habenula": {
+  "ui": "D019262",
+  "heading": "Habenula",
+  "scope": "A small protuberance at the dorsal, posterior corner of the wall of the THIRD VENTRICLE, adjacent to the dorsal THALAMUS and PINEAL BODY. It contains the habenular nuclei and is a major part of the epithalamus.",
+  "entry": [
+   "Habenulas",
+   "Habenula Complex",
+   "Complex, Habenula",
+   "Complices, Habenula",
+   "Habenula Complices",
+   "Nucleus Habenularis",
+   "Habenulari, Nucleus"
+  ],
+  "tree": [
+   "A08.186.211.180.200.360",
+   "A08.186.211.200.317.200.360"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Hair": {
+  "ui": "D006197",
+  "heading": "Hair",
+  "scope": "A filament-like structure consisting of a shaft which projects to the surface of the SKIN from a root which is softer than the shaft and lodges in the cavity of a HAIR FOLLICLE. It is found on most surfaces of the body.",
+  "entry": [
+   "Hairs",
+   "Lanugo",
+   "Fetal Hair",
+   "Fetal Hairs",
+   "Hairs, Fetal",
+   "Hair, Fetal"
+  ],
+  "tree": [
+   "A17.360"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Hand": {
+  "ui": "D006225",
+  "heading": "Hand",
+  "scope": "The distal part of the arm beyond the wrist in humans and primates, that includes the palm, fingers, and thumb.",
+  "entry": [
+   "Hands"
+  ],
+  "tree": [
+   "A01.378.800.667"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Hip": {
+  "ui": "D006615",
+  "heading": "Hip",
+  "scope": "The projecting part on each side of the body, formed by the side of the pelvis and the top portion of the femur.",
+  "entry": [
+   "Hips",
+   "Coxa",
+   "Coxas"
+  ],
+  "tree": [
+   "A01.378.610.400"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Hypothalamus, Middle": {
+  "ui": "D007033",
+  "heading": "Hypothalamus, Middle",
+  "scope": "Middle portion of the hypothalamus containing the arcuate, dorsomedial, ventromedial nuclei, the TUBER CINEREUM and the PITUITARY GLAND.",
+  "entry": [
+   "Middle Hypothalamus",
+   "Hypothalamus, Medial",
+   "Medial Hypothalamus",
+   "Intermediate Hypothalamic Region",
+   "Hypothalamic Region, Intermediate",
+   "Hypothalamic Regions, Intermediate",
+   "Intermediate Hypothalamic Regions"
+  ],
+  "tree": [
+   "A08.186.211.180.497.352",
+   "A08.186.211.200.317.357.352"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Inguinal Canal": {
+  "ui": "D007264",
+  "heading": "Inguinal Canal",
+  "scope": "The tunnel in the lower anterior ABDOMINAL WALL through which the SPERMATIC CORD, in the male; ROUND LIGAMENT, in the female; nerves; and vessels pass. Its internal end is at the deep inguinal ring and its external end is at the superficial inguinal ring.",
+  "entry": [
+   "Canal, Inguinal",
+   "Canals, Inguinal",
+   "Inguinal Canals",
+   "Inguinal Ring",
+   "Inguinal Rings",
+   "Ring, Inguinal",
+   "Rings, Inguinal"
+  ],
+  "tree": [
+   "A01.923.047.412"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Lip": {
+  "ui": "D008046",
+  "heading": "Lip",
+  "scope": "Either of the two fleshy, full-blooded margins of the mouth.",
+  "entry": [
+   "Lips",
+   "Philtrum",
+   "Philtrums"
+  ],
+  "tree": [
+   "A01.456.505.631.515",
+   "A14.549.336"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Nasal Cartilages": {
+  "ui": "D055171",
+  "heading": "Nasal Cartilages",
+  "scope": "Hyaline cartilages in the nose. There are five major nasal cartilages including two lateral, two alar, and one septal.",
+  "entry": [
+   "Cartilage, Nasal",
+   "Cartilages, Nasal",
+   "Nasal Cartilage",
+   "Lateral Nasal Cartilages",
+   "Cartilage, Lateral Nasal",
+   "Cartilages, Lateral Nasal",
+   "Lateral Nasal Cartilage"
+  ],
+  "tree": [
+   "A02.165.407.550",
+   "A04.531.413"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Nasal Septum": {
+  "ui": "D009300",
+  "heading": "Nasal Septum",
+  "scope": "The partition separating the two NASAL CAVITIES in the midplane. It is formed by the SEPTAL NASAL CARTILAGE, parts of skull bones (ETHMOID BONE; VOMER), and membranous parts.",
+  "entry": [
+   "Nasal Septums",
+   "Septum, Nasal",
+   "Septums, Nasal"
+  ],
+  "tree": [
+   "A04.531.591"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Palate, Hard": {
+  "ui": "D021362",
+  "heading": "Palate, Hard",
+  "scope": "The anteriorly located rigid section of the PALATE.",
+  "entry": [
+   "Hard Palates",
+   "Palates, Hard",
+   "Hard Palate",
+   "Palatine Bone",
+   "Bone, Palatine"
+  ],
+  "tree": [
+   "A02.835.232.781.324.502.660",
+   "A14.521.658.660",
+   "A14.549.617.660"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Posterior Commissure": {
+  "ui": null,
+  "retrieved": "2026-12-24"
+ },
+ "Prefrontal Cortex": {
+  "ui": "D017397",
+  "heading": "Prefrontal Cortex",
+  "scope": "The rostral part of the frontal lobe, bounded by the inferior precentral fissure in humans, which receives projection fibers from the MEDIODORSAL NUCLEUS OF THE THALAMUS. The prefrontal cortex receives afferent fibers from numerous structures of the DIENCEPHALON; MESENCEPHALON; and LIMBIC SYSTEM as well as cortical afferents of visual, auditory, and somatic origin.",
+  "entry": [
+   "Cortex, Prefrontal",
+   "Frontal Sulcus",
+   "Sulcus, Frontal",
+   "Superior Frontal Gyrus",
+   "Frontal Gyrus, Superior",
+   "Gyrus, Superior Frontal",
+   "Marginal Gyrus"
+  ],
+  "tree": [
+   "A08.186.211.200.885.287.500.270.700"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Septal Nuclei": {
+  "ui": "D012686",
+  "heading": "Septal Nuclei",
+  "scope": "Neural nuclei situated in the septal region. They have afferent and cholinergic efferent connections with a variety of FOREBRAIN and BRAIN STEM areas including the HIPPOCAMPAL FORMATION, the LATERAL HYPOTHALAMUS, the tegmentum, and the AMYGDALA. Included are the dorsal, lateral, medial, and triangular septal nuclei, septofimbrial nucleus, nucleus of diagonal band, nucleus of anterior commissure, and the nucleus of stria terminalis.",
+  "entry": [
+   "Nuclei, Septal",
+   "Septal Nuclear Complex",
+   "Complex, Septal Nuclear",
+   "Complices, Septal Nuclear",
+   "Nuclear Complex, Septal",
+   "Nuclear Complices, Septal",
+   "Septal Nuclear Complices"
+  ],
+  "tree": [
+   "A08.186.211.180.750.800",
+   "A08.186.211.200.885.750.800"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Sesamoid Bones": {
+  "ui": "D012716",
+  "heading": "Sesamoid Bones",
+  "scope": "Nodular bones which lie within a tendon and slide over another bony surface. The kneecap (see PATELLA) is a sesamoid bone.",
+  "entry": [
+   "Bone, Sesamoid",
+   "Bones, Sesamoid",
+   "Sesamoid Bone"
+  ],
+  "tree": [
+   "A02.835.232.730"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Spinal Cord": {
+  "ui": "D013116",
+  "heading": "Spinal Cord",
+  "scope": "A cylindrical column of tissue that lies within the vertebral canal. It is composed of WHITE MATTER and GRAY MATTER.",
+  "entry": [
+   "Cord, Spinal",
+   "Cords, Spinal",
+   "Spinal Cords",
+   "Myelon",
+   "Myelons",
+   "Medulla Spinalis",
+   "Medulla Spinali"
+  ],
+  "tree": [
+   "A08.186.854"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Tectum Mesencephali": {
+  "ui": "D003336",
+  "heading": "Tectum Mesencephali",
+  "scope": "The dorsal portion or roof of the midbrain which is composed of two pairs of bumps, the INFERIOR COLLICULI and the SUPERIOR COLLICULI. These four colliculi are also called the quadrigeminal bodies (TECTUM MESENCEPHALI). They are centers for sensorimotor integration.",
+  "entry": [
+   "Mesencephalus, Tectum",
+   "Tectum Mesencephalus",
+   "Corpora Quadrigemina",
+   "Lamina Quadrigemina",
+   "Quadrigeminal Plate",
+   "Plate, Quadrigeminal",
+   "Quadrigeminal Plates"
+  ],
+  "tree": [
+   "A08.186.211.132.659.800"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Thoracic Wall": {
+  "ui": "D035441",
+  "heading": "Thoracic Wall",
+  "scope": "The outer margins of the thorax containing SKIN, deep FASCIA; THORACIC VERTEBRAE; RIBS; STERNUM; and MUSCLES.",
+  "entry": [
+   "Wall, Thoracic",
+   "Chest Wall",
+   "Wall, Chest"
+  ],
+  "tree": [
+   "A01.923.761.850"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Turbinates": {
+  "ui": "D014420",
+  "heading": "Turbinates",
+  "scope": "The scroll-like bony plates with curved margins on the lateral wall of the NASAL CAVITY. Turbinates, also called nasal concha, increase the surface area of nasal cavity thus providing a mechanism for rapid warming and humidification of air as it passes to the lung.",
+  "entry": [
+   "Turbinate",
+   "Conchae Nasales",
+   "Conchae Nasale",
+   "Nasal Concha",
+   "Nasal Conchas"
+  ],
+  "tree": [
+   "A02.835.232.781.324.948",
+   "A04.531.898"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "White Matter": {
+  "ui": "D066127",
+  "heading": "White Matter",
+  "scope": "The region of CENTRAL NERVOUS SYSTEM that appears lighter in color than the other type, GRAY MATTER. It mainly consists of MYELINATED NERVE FIBERS and contains few neuronal cell bodies or DENDRITES.",
+  "entry": [
+   "Matters, White",
+   "Matter, White",
+   "White Matters",
+   "Cerebellar White Matter",
+   "Cerebellar White Matters",
+   "Matter, Cerebellar White",
+   "Matters, Cerebellar White"
+  ],
+  "tree": [
+   "A08.186.211.204",
+   "A08.186.854.880"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Wrist": {
+  "ui": "D014953",
+  "heading": "Wrist",
+  "scope": "The region of the upper limb between the metacarpus and the FOREARM.",
+  "entry": [
+   "Wrists"
+  ],
+  "tree": [
+   "A01.378.800.875"
+  ],
+  "retrieved": "2026-12-24"
  }
 }
