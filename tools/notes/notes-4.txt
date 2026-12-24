@@ -1,0 +1,76 @@
+== cerebellum
+The "little brain" in the posterior cranial fossa behind the pons and medulla, connected to the brainstem by three pairs of peduncles. It has two hemispheres and a midline vermis, and its cortex is thrown into fine parallel folia. It coordinates movement, maintains posture and balance and refines motor learning; damage causes ataxia, intention tremor and nystagmus on the same side as the lesion.
+== medulla-oblongata
+The lowest part of the brainstem, continuous with the spinal cord at the foramen magnum. On its front the pyramids carry the corticospinal tracts, which cross in the decussation at its lower end; the olives lie beside them. It contains the centres that control breathing, heart rate and blood pressure and the nuclei of the ninth to twelfth cranial nerves. Compression here is rapidly fatal.
+== pons
+The bulging middle part of the brainstem between the midbrain and the medulla, linked to the cerebellum by the middle cerebellar peduncles. Its basal part carries descending motor fibres and the pontine nuclei that relay cortical signals to the cerebellum; the tegmentum contains the nuclei of the fifth to eighth cranial nerves and the pontine respiratory centres.
+== midbrain
+The short upper part of the brainstem connecting the pons and cerebellum to the forebrain, passing through the tentorial notch. The cerebral peduncles in front carry descending fibres; the tectum behind bears the superior colliculi for visual reflexes and the inferior colliculi for hearing; the tegmentum contains the red nucleus, the substantia nigra, whose degeneration causes Parkinson's disease, and the nuclei of the oculomotor and trochlear nerves. The cerebral aqueduct runs through it.
+== thalamus
+Paired egg-shaped masses of grey matter on either side of the third ventricle, forming the major relay station of the brain. All sensory pathways except smell synapse here before reaching the cerebral cortex, and its nuclei also link the basal ganglia and cerebellum to the motor cortex and take part in consciousness and attention. A small stroke here can abolish sensation on the opposite side of the body.
+== hypothalamus
+A small region forming the floor and lower walls of the third ventricle below the thalamus, including the mammillary bodies, tuber cinereum and infundibulum that leads to the pituitary. Despite its size it regulates body temperature, hunger, thirst, sleep, the autonomic nervous system and the endocrine system through its control of the pituitary gland.
+== corpus-callosum
+The largest bundle of nerve fibres in the brain, a thick arched plate of white matter in the floor of the longitudinal fissure that connects corresponding areas of the two cerebral hemispheres. Its parts are the rostrum, genu, body and splenium. Surgical division, sometimes done for severe epilepsy, produces the "split-brain" syndrome.
+== hippocampus
+A curved ridge of grey matter in the floor of the inferior horn of the lateral ventricle in the medial temporal lobe, named for its resemblance to a seahorse. Together with the neighbouring entorhinal cortex it is essential for forming new memories and for spatial navigation. It is damaged early in Alzheimer's disease and is a common origin of temporal lobe epilepsy.
+== amygdala
+An almond-shaped mass of grey matter in the anterior medial temporal lobe, in front of the hippocampus. It attaches emotional significance to experiences, especially fear, and drives the autonomic and behavioural responses to threat. It is part of the limbic system.
+== caudate-nucleus
+A C-shaped nucleus of grey matter that follows the curve of the lateral ventricle, with a large head bulging into the frontal horn, a body and a tail that ends near the amygdala. With the putamen it forms the striatum, the input part of the basal ganglia, which helps select and initiate movements. It shrinks in Huntington's disease.
+== putamen
+The outer part of the lentiform nucleus, lying lateral to the globus pallidus and separated from the caudate nucleus by the internal capsule except at the front. It forms with the caudate the striatum, receiving input from the motor cortex and dopamine from the substantia nigra, and is involved in the control of movement and habit learning.
+== globus-pallidus
+The inner, paler part of the lentiform nucleus, medial to the putamen and lateral to the internal capsule, divided into external and internal segments. It is the main output nucleus of the basal ganglia, inhibiting the thalamus; its activity is altered in Parkinson's disease and it is a target for deep brain stimulation.
+== precentral-gyrus
+The gyrus in front of the central sulcus, forming the primary motor cortex. Its large pyramidal cells give rise to the corticospinal and corticobulbar tracts that control voluntary movement of the opposite side of the body, mapped upside down with the leg at the top near the midline and the face at the bottom. A stroke here causes contralateral weakness.
+== postcentral-gyrus
+The gyrus behind the central sulcus, forming the primary somatosensory cortex. It receives touch, pressure, pain, temperature and position sense from the opposite half of the body through the thalamus, laid out as a sensory homunculus with the hands and face disproportionately large.
+== frontal-gyri
+The superior, middle and inferior frontal gyri lie in front of the precentral gyrus on the lateral surface of the frontal lobe. They contain the premotor and prefrontal cortex, concerned with planning movement, judgement, personality, working memory and social behaviour. The posterior part of the inferior frontal gyrus on the dominant (usually left) side is Broca's area, needed for producing speech.
+== temporal-gyri
+The superior, middle and inferior temporal gyri run horizontally on the lateral surface of the temporal lobe. The superior gyrus contains the primary auditory cortex, and its posterior part on the dominant side is Wernicke's area, needed for understanding language. The middle and inferior gyri contribute to recognising objects and faces and to memory.
+== parietal-lobe
+The parietal lobe lies behind the central sulcus and above the lateral fissure. Beyond the postcentral gyrus, the superior parietal lobule integrates sensory information for spatial awareness and the supramarginal and angular gyri of the inferior lobule take part in language, reading and calculation. Damage to the right side causes neglect of the left half of space.
+== occipital-lobe
+The most posterior lobe of the cerebrum, behind the parieto-occipital sulcus. The primary visual cortex lies along the calcarine sulcus on its medial surface and receives the visual pathway from the lateral geniculate body, the upper half of the visual field being represented below the sulcus and the lower half above. Surrounding visual association areas interpret colour, movement and form. Damage causes blindness in the opposite half of the visual field.
+== insula
+A lobe of cerebral cortex buried in the depth of the lateral fissure and covered by the opercula of the frontal, parietal and temporal lobes. It receives taste and visceral sensation and takes part in awareness of bodily states, pain and emotion. The middle cerebral artery runs across it.
+== cingulate-gyrus
+An arched gyrus on the medial surface of the hemisphere immediately above the corpus callosum, part of the limbic system. Its anterior part is involved in emotion, motivation and the response to pain; its posterior part in memory and spatial orientation.
+== parahippocampal-gyrus
+The gyrus on the medial surface of the temporal lobe adjacent to the hippocampus, ending in front as the hooked uncus. It contains the entorhinal cortex, the main gateway between the neocortex and the hippocampus, and is one of the first regions to show change in Alzheimer's disease. The uncus may herniate through the tentorial notch when intracranial pressure rises.
+== fornix
+A C-shaped bundle of white matter that carries the main output of the hippocampus. Its two crura arise from the hippocampi, join as the body beneath the corpus callosum, and separate as the columns that descend to the mammillary bodies; the fibres crossing between the crura form the commissure. It is part of the memory circuit, and its damage causes amnesia.
+== septum-pellucidum
+A thin double membrane of grey and white matter stretched between the corpus callosum above and the fornix below, separating the frontal horns of the two lateral ventricles. Its absence or a cavity within it may be seen on brain imaging.
+== optic-nerve
+The second cranial nerve, carrying about a million axons from the retinal ganglion cells through the optic canal to the optic chiasm. It is really a tract of the central nervous system, surrounded by meninges and cerebrospinal fluid, so raised intracranial pressure causes swelling of its head, seen as papilloedema. Damage causes blindness in that eye.
+== optic-chiasm
+The X-shaped junction of the two optic nerves lying above the pituitary gland and in front of the hypothalamus. Fibres from the nasal half of each retina, which see the temporal visual field, cross here to the opposite side, so each optic tract carries the opposite half of the visual field. Compression by a pituitary tumour produces bitemporal hemianopia.
+== optic-tract
+Runs from the optic chiasm around the cerebral peduncle to the lateral geniculate body, carrying fibres from the temporal half of the same retina and the nasal half of the opposite retina, which together see the opposite half of the visual field. Some fibres leave for the superior colliculus and pretectal area for reflex eye movements and the pupillary light reflex.
+== lateral-ventricle
+The largest of the brain's fluid-filled cavities, one in each cerebral hemisphere, C-shaped with a frontal horn, body, posterior horn and inferior (temporal) horn. Choroid plexus in its floor produces most of the cerebrospinal fluid, which drains through the interventricular foramen into the third ventricle. Enlargement is the usual sign of hydrocephalus.
+== third-ventricle
+A narrow midline slit between the two thalami, with the hypothalamus in its floor. It receives cerebrospinal fluid from the lateral ventricles through the interventricular foramina and drains through the cerebral aqueduct into the fourth ventricle. The pineal body projects from its posterior wall.
+== fourth-ventricle
+A tent-shaped cavity between the pons and medulla in front and the cerebellum behind, continuous above with the cerebral aqueduct and below with the central canal of the spinal cord. Cerebrospinal fluid leaves the ventricular system here through the median and two lateral apertures into the subarachnoid space. Obstruction of these openings causes hydrocephalus.
+== cerebral-aqueduct
+A narrow channel about 1.5 centimetres long through the midbrain connecting the third and fourth ventricles, surrounded by periaqueductal grey matter. It is the narrowest part of the ventricular system and a common site of obstruction causing hydrocephalus.
+== internal-capsule
+A broad band of white matter between the thalamus and caudate nucleus medially and the lentiform nucleus laterally, carrying almost all the fibres passing between the cerebral cortex and the brainstem and spinal cord. It has an anterior limb, a genu and a posterior limb, in which the corticospinal fibres lie. Its small perforating arteries are prone to rupture in hypertension, and a stroke here causes paralysis of the opposite side of the body.
+== colliculi
+Four rounded elevations on the back of the midbrain. The superior colliculi receive visual input and direct the eyes and head toward sudden stimuli; the inferior colliculi relay auditory information from the brainstem to the medial geniculate body and the auditory cortex.
+== geniculate
+Two small swellings on the back of each thalamus. The lateral geniculate body receives the optic tract and relays visual information to the occipital cortex; the medial geniculate body receives the auditory pathway from the inferior colliculus and relays it to the auditory cortex in the temporal lobe.
+== mammillary-body
+Paired pea-sized swellings on the under surface of the hypothalamus behind the pituitary stalk, receiving the fornix from the hippocampus and projecting to the thalamus. They are part of the memory circuit and are damaged in the thiamine deficiency of Wernicke's encephalopathy and Korsakoff's syndrome.
+== choroid-plexus
+Tufts of capillaries covered by secretory ependymal cells projecting into the lateral, third and fourth ventricles. They produce about half a litre of cerebrospinal fluid a day by filtering and modifying plasma, the fluid circulating through the ventricles and subarachnoid space before being absorbed into the venous sinuses.
+== eyeball
+A sphere about 24 millimetres in diameter in the orbit, with three coats: the fibrous sclera and transparent cornea outside, the vascular choroid, ciliary body and iris in the middle, and the light-sensitive retina inside. The cornea and lens focus light onto the retina; the iris adjusts the pupil; the ciliary muscle changes the shape of the lens for near vision. The optic nerve leaves at the back, slightly medial to the centre.
+== ear
+The organ of hearing and balance. The external ear (auricle and canal) collects sound and leads it to the tympanic membrane; the middle ear, an air-filled cavity in the temporal bone connected to the pharynx by the auditory tube, transmits vibration through the malleus, incus and stapes to the oval window; the inner ear contains the cochlea for hearing and the vestibule and semicircular canals for balance, supplied by the vestibulocochlear nerve.
+== skin
+The largest organ of the body, about 1.5 to 2 square metres in an adult. The epidermis is a keratinised stratified squamous epithelium that renews itself from its basal layer and contains melanocytes; the dermis beneath is a tough layer of collagen and elastin carrying blood vessels, nerves, sweat and sebaceous glands and hair follicles; subcutaneous fat lies below. It protects against injury, infection and water loss, regulates temperature, senses touch, pain and temperature, and synthesises vitamin D.

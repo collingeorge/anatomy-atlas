@@ -13,7 +13,7 @@
 <body>
 <a class="skip" href="#controls">Skip to controls</a>
 <header class="top">
-  <div class="brand"><span class="eyebrow">Anatomy atlas · 0.4</span><h1>Whole body</h1></div>
+  <div class="brand"><span class="eyebrow">Anatomy atlas · 0.5</span><h1>Whole body</h1></div>
   <nav class="chips" id="regions" aria-label="Body region"></nav>
   <div class="status" id="status" role="status" aria-live="polite">Loading…</div>
 </header>
@@ -66,7 +66,9 @@
         <button type="button" id="side" class="btn">Left</button>
         <button type="button" id="back" class="btn">Back</button>
         <button type="button" id="reset" class="btn">Reset</button>
+        <button type="button" id="share" class="btn">Copy link to this view</button>
       </div>
+      <p class="meta" id="shareHint" role="status" hidden></p>
     </section>
   </aside>
 
@@ -89,6 +91,7 @@
       <button type="button" id="compare" class="btn" aria-pressed="false">Compare with…</button>
       <button type="button" id="clear" class="btn">Clear</button>
     </div>
+    <div id="notes" class="notes" hidden></div>
     <p class="meta" id="compareHint" role="status" hidden></p>
     <div class="compare" id="compareBox" hidden>
       <table>
@@ -111,7 +114,7 @@
 </main>
 
 <footer class="foot">
-  <p>Meshes: <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>, © The Database Center for Life Science, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en">CC Attribution-Share Alike 2.1 Japan</a>; one adult male, segmented from MRI, decimated and compressed for the browser. Sizes are measured from the source meshes. Synonyms are common and Latin names supplied by the atlas, not by the source. Educational demonstration, not clinical guidance.</p>
+  <p>Meshes: <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>, © The Database Center for Life Science, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en">CC Attribution-Share Alike 2.1 Japan</a>; one adult male, segmented from MRI, decimated and compressed for the browser. Sizes are measured from the source meshes. Synonyms are common and Latin names supplied by the atlas, not by the source. Definitions are MeSH scope notes from the U.S. National Library of Medicine; teaching notes are unverified atlas text. <a href="sources.html">Sources, licences and verification key</a>. Educational demonstration, not clinical guidance.</p>
 </footer>
 
 <script type="module" src="app.js"></script>

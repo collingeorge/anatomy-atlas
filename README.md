@@ -2,7 +2,7 @@
 
 An open, browser-based 3D atlas of human anatomy for study: click any structure to name and measure it, show or hide organ systems, cut the body with sliding planes, separate the parts, and fly through regions on guided tours. Built on **BodyParts3D**, an MRI-segmented whole-body dataset with about 2,000 structures labelled with Foundational Model of Anatomy (FMA) terms, so shapes, sizes and positions are those of a real adult body and names come from a controlled vocabulary rather than from the author.
 
-**Status: v0.4.** All 934 BodyParts3D meshes in twelve systems, four peelable layers (skin, muscles, organs, bones) and seven body regions, two detail levels, meshopt-compressed, loaded by layer and region. Cut planes show solid cut faces. Each region has a guided tour. Two structures can be compared side by side. Search understands common and Latin synonyms. The interface passes an axe-core scan and is fully keyboard-operable ([ACCESSIBILITY.md](ACCESSIBILITY.md)). Open `viewer/index.html` over HTTP (`python3 -m http.server --directory viewer`) or see the hosted copy once the site integration lands.
+**Status: v0.5.** All 934 BodyParts3D meshes in twelve systems, four peelable layers (skin, muscles, organs, bones) and seven body regions, two detail levels, meshopt-compressed, loaded by layer and region. Cut planes show solid cut faces. Each region has a guided tour. Two structures can be compared side by side. Search understands common and Latin synonyms. 199 notes cover 684 structures: a verified one-sentence definition from MeSH and an unverified teaching paragraph, each keyed, with a sources and licences page (`viewer/sources.html`). The whole view is in the URL, so a link reproduces it. The interface passes an axe-core scan and is fully keyboard-operable ([ACCESSIBILITY.md](ACCESSIBILITY.md)). Open `viewer/index.html` over HTTP (`python3 -m http.server --directory viewer`) or see the hosted copy once the site integration lands.
 
 Educational tool. Not clinical guidance, not a medical device, and not a substitute for a dissection course or a reviewed textbook. One male subject; see *Limits*.
 
@@ -94,14 +94,23 @@ Plain ES modules, no bundler; three.js is loaded from a CDN in the repository co
 - `tours`: the whole-body fly-through and per-region tours (stops named in `TOURS`), with a live caption that gives the structure's name, systems, measured size and synonyms
 - `search`: the structure list with synonym and spelling folding and keyboard navigation
 - `panels`: layers and peel, systems, reset, keyboard handling for the canvas
+- `notes`: loads `models/notes.json` and renders the definition and note for the selected structure; supplies the definition to tour captions
+- `url`: the whole view in the URL hash (region, selection, compare, layers, peel, cut, explode, detail, hidden systems, camera), written on a slow tick and read at start; the "Copy link to this view" button
 
-Full view state in the URL (cut, peel, selection) is still to come.
+The plain `#thorax` form of the hash still works.
 
 Palette and type follow collinbgeorge.com (navy, gold, Georgia headings, Inter text), with a dark theme from the same tokens.
 
 ## 6. Descriptions and sourcing
 
-Names and identifiers come from the FMA labels shipped with the data and are shown as given. Teaching notes are written per structure, one short paragraph each, with a reference to a standard text (for example Gray's Anatomy, Moore's Clinically Oriented Anatomy) or a primary source, and carry the same verification key used in the author's other work: (P) checked against the record, (F) checked against the full text, (U) unverified. Notes are added in order of teaching importance: the 150 most examined structures first, then by region. A structure without a note shows its name, system and measurements only; the atlas never fills a gap with generated text presented as sourced.
+Names and identifiers come from the FMA labels shipped with the data and are shown as given. Each note has two parts, each with its own verification key, (P) checked against the bibliographic record, (F) checked against the full text or the record itself, (U) unverified:
+
+- **Definition (F).** The scope note of the matching Medical Subject Headings (MeSH) descriptor, quoted verbatim from the National Library of Medicine record retrieved through NCBI E-utilities (`tools/fetch-mesh.py`, results in `tools/notes/mesh.json` with the descriptor id and retrieval date). Of the 199 notes, 116 use the descriptor for the structure itself, 10 a descriptor that lists the structure as an entry term, 59 the descriptor for the group the structure belongs to (hamstring muscles, carpal bones) and 14 a broader heading (forearm, buttocks); the panel says which. Tour captions show the definition only in the first two cases.
+- **Note (U).** A teaching paragraph written for the atlas: what the structure is, where it lies, what it does and the points most often examined. These have not yet been checked against a reference text and are labelled unverified in the panel and on the sources page. The reference against which they are to be checked is Standring S, ed. Gray's Anatomy, 42nd ed., Elsevier, 2020 (bibliographic record verified in the NLM Catalog, ID 9918646086806676; key P). Checking a note against the text raises its key to F.
+
+The map from structures to descriptors is `tools/notes/map.json`, the note text is `tools/notes/notes.txt`, and `tools/build-notes.py` assembles `viewer/models/notes.json` and generates `viewer/sources.html`. Bilateral structures and the named parts of one muscle share a note. A structure without a note shows its name, systems and measurements only; the atlas never fills a gap with generated text presented as sourced.
+
+StatPearls (NCBI Bookshelf) and the FMA's own definitions were considered as sources; neither could be retrieved from the build environment, so they remain options for a later release.
 
 ## 7. Site integration
 
@@ -115,8 +124,8 @@ The atlas is its own repository, pinned by the CM-2026 site builder like the oth
 | 0.2 | Whole-body skeleton and viscera, region files, meshopt, low and high detail, region in the URL | Done: 413 parts, 48 files, low set 0.59 M triangles on a phone, render test green |
 | 0.3 | Muscular, nervous and sense systems, skin; layers with a peel slider; search with synonyms and keyboard | Done: all 934 mirror meshes in; every system and layer toggles; search matches synonyms and spellings |
 | 0.4 | Module split, cut caps, tours per region, compare mode, keyboard and screen-reader pass | Done: tours for all seven regions plus the fly-through; axe-core 0 violations in light, dark and phone layouts; checklist in ACCESSIBILITY.md |
-| 0.5 | Sourced notes for the first 150 structures; licence and citation pages | Notes verified and keyed |
-| 1.0 | Site launch at /anatomy; remaining notes scheduled by region | Live, budgets met, render tests green |
+| 0.5 | Sourced notes for the first 150 structures; licence and citation pages | Done: 199 notes over 684 structures, MeSH definitions keyed F, teaching notes keyed U, sources page, full view state in the URL |
+| 1.0 | Site launch at /anatomy; vendored three.js; notes checked against the reference text, remaining structures scheduled by region | Live, budgets met, render tests green |
 
 ## 9. Limits
 
@@ -124,7 +133,8 @@ The atlas is its own repository, pinned by the CM-2026 site builder like the oth
 - **No tissue texture.** Surfaces are flat-shaded by system. Photoreal dissection appearance exists only in commercial atlases and is out of scope.
 - **Coverage.** Peripheral nerves, lymphatics, small vessels and fascia are sparse or absent in the source.
 - **Source artefacts.** Some source meshes contain inner surfaces or non-manifold triangles (the skin is the known example). The pipeline flags but does not yet repair them.
-- **Labels.** FMA names are shown as shipped. Where a source label is known to be imprecise, the note says so and gives the Terminologia Anatomica term.
+- **Labels.** FMA names are shown as shipped, including American spellings (esophagus) and a few source quirks (the tooth names). Search accepts British spellings.
+- **Notes.** The teaching paragraphs are unverified (U) until checked against the reference text; the definitions are MeSH scope notes, which are terse and for some structures only cover the group or region (the panel says which). 250 structures, mostly small muscles of the hand, foot and face, intervertebral discs and brain subdivisions, have no note yet.
 
 ## 10. Licences
 
@@ -132,7 +142,7 @@ Code: MIT (`LICENSE`). Derived meshes and manifest: CC BY-SA 2.1 JP, with attrib
 
 ## 11. Disclosure of AI assistance
 
-The pipeline, viewer and this plan were drafted and built with Claude Code under the author's direction; the author set the scope, checked the output, and is responsible for errors. Anatomical names and geometry come from the source dataset, not from the AI tools, and no teaching note is published without a source checked by the author.
+The pipeline, viewer and this plan were drafted and built with Claude Code under the author's direction; the author set the scope, checked the output, and is responsible for errors. Anatomical names and geometry come from the source dataset, not from the AI tools. Definitions are quoted from MeSH. The teaching notes were drafted with AI assistance and are published labelled unverified (U) until the author has checked each against the reference text; a note is never shown as sourced before that check.
 
 ## 12. Running it
 

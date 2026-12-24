@@ -38,16 +38,16 @@ function label(which, mesh) {
   labels[which].textContent = mesh.userData.info.name; labels[which].dataset.id = mesh.userData.id;
 }
 export function select(mesh) {
-  if (compareArming && mesh && mesh !== S.selected) { setCompare(mesh); compareArming = false; return; }
+  if (compareArming && mesh && mesh !== S.selected) { setCompare(mesh); endCompareArming(); return; }
   if (S.selected) S.selected.material.emissive.setHex(0);
   S.selected = mesh;
-  if (!mesh) { setCompare(null, true); if (S.isolated) { S.isolated = false; applyVisibility(); } }
+  if (!mesh) { setCompare(null, true); endCompareArming(); if (S.isolated) { S.isolated = false; applyVisibility(); } }
   document.querySelectorAll('#partList li').forEach(li => li.classList.toggle('is-sel', !!mesh && li.dataset.id === mesh.userData.id));
   const facts = $('infoFacts'), btns = $('infoBtns');
   if (!mesh) {
     $('infoName').textContent = 'Nothing selected';
     $('infoSys').textContent = 'Click any part of the model. Hover to preview its name.';
-    facts.hidden = true; btns.hidden = true; label('selected', null); $('compareBox').hidden = true; return;
+    facts.hidden = true; btns.hidden = true; label('selected', null); $('compareBox').hidden = true; document.dispatchEvent(new CustomEvent('atlas:select', { detail: null })); return;
   }
   mesh.material.emissive.setHex(HIGHLIGHT);
   const p = mesh.userData.info;
@@ -61,6 +61,7 @@ export function select(mesh) {
   $('ffaces').textContent = `${p.faces[mesh.userData.lod].toLocaleString()} triangles (${mesh.userData.lod === 'hi' ? 'high' : 'low'} detail, from ${p.srcFaces.toLocaleString()})`;
   facts.hidden = false; btns.hidden = false;
   label('selected', mesh);
+  document.dispatchEvent(new CustomEvent('atlas:select', { detail: p }));
   if (S.compare) renderCompare();
   if (S.isolated) applyVisibility();
 }
@@ -122,4 +123,5 @@ export function initSelect() {
   onAfterRender(updateLabels);
 }
 export const isCompareArming = () => compareArming;
+export const armCompare = () => { compareArming = true; };
 export const endCompareArming = () => { compareArming = false; $('compareHint').hidden = true; };

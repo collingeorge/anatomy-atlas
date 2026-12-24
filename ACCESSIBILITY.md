@@ -1,12 +1,15 @@
-# Accessibility checklist (v0.4)
+# Accessibility checklist (v0.5)
 
-Checked on 2026-12-23 against the viewer at milestone 0.4 with headless Chromium, `tools/render-test.js` and axe-core 4 (`@axe-core/playwright`, rule sets wcag2a, wcag2aa, wcag21aa, best-practice). "Passes" below means the automated check passed or the behaviour was exercised by the test; a 3D canvas has limits that no checklist removes, and they are listed at the end.
+Checked on 2026-12-24 against the viewer at milestone 0.5 with headless Chromium, `tools/render-test.js` and axe-core 4 (`@axe-core/playwright`, rule sets wcag2a, wcag2aa, wcag21aa, best-practice). "Passes" below means the automated check passed or the behaviour was exercised by the test; a 3D canvas has limits that no checklist removes, and they are listed at the end.
 
 | Item | Status | How it is met |
 |---|---|---|
 | Automated scan, light theme | 0 violations, 49 rules passed | axe on the desktop page after loading |
 | Automated scan, dark theme | 0 violations, 47 rules passed | axe with `prefers-color-scheme: dark` |
 | Automated scan, phone layout | 0 violations, 45 rules passed | axe at 390 px wide |
+| Automated scan, sources page | 0 violations, 35 rules passed | axe on `sources.html` |
+| Notes readable without colour | Passes | Verification keys are letters (P, F, U) in badges with a title, and the sources page spells each out; the MeSH link names the descriptor |
+| Share link | Passes | "Copy link to this view" is a button; the result is announced in a status region and, if the clipboard is unavailable, the link is shown as text |
 | Keyboard: every control reachable and operable | Passes | Native buttons, checkboxes, sliders and a select; region chips and the cut-plane group are buttons with `aria-pressed` and `role="radio"` plus `aria-checked`; Tab from the canvas lands on the first layer checkbox |
 | Keyboard: the model itself | Passes | The canvas is focusable (`role="application"`, instructions in its label). Arrow keys orbit, Shift speeds up, `+` and `-` zoom, Enter selects the structure under the centre, Backspace clears |
 | Keyboard: search and list | Passes | `/` focuses search from anywhere outside a text field; arrows move through results (`aria-activedescendant`), Enter selects and flies to the structure, Escape clears |

@@ -116,7 +116,27 @@ async function stable(p) {
   console.log('keyboard pick at centre:', (await p.textContent('#infoName')).trim());
   await p.keyboard.press('Backspace'); await p.waitForTimeout(200);
   await p.keyboard.press('Tab'); console.log('tab from canvas lands on:', await p.evaluate(() => document.activeElement.id || document.activeElement.className));
+  // 0.5: notes, share link, URL round trip, sources page
+  await p.keyboard.press('/'); await p.keyboard.type('kneecap'); await p.waitForTimeout(200); await p.keyboard.press('Enter'); await p.waitForTimeout(1500);
+  const noteTxt = (await p.textContent('#notes')).replace(/\s+/g, ' ');
+  console.log('notes for patella:', /flat, triangular bone/.test(noteTxt) ? 'MeSH definition present' : 'MISSING DEFINITION', '|', /largest sesamoid/.test(noteTxt) ? 'atlas note present' : 'MISSING NOTE', '|', (await p.$$('#notes .key--f')).length, 'F', (await p.$$('#notes .key--u')).length, 'U');
+  if (!/flat, triangular bone/.test(noteTxt) || !/largest sesamoid/.test(noteTxt)) errs.push('notes missing for patella');
+  await p.screenshot({ path: `${OUT}/16-notes.png` });
+  await p.click('.chip[data-region="thorax"]'); await p.waitForTimeout(2500);
+  await p.check('#focusOnly'); await p.click('.seg__btn[data-axis="z"]'); await p.fill('#cut', '40'); await p.dispatchEvent('#cut', 'input'); await p.fill('#explode', '20'); await p.dispatchEvent('#explode', 'input');
+  await p.fill('#search', 'arch of aorta'); await p.waitForTimeout(200); await p.focus('#search'); await p.keyboard.press('Enter'); await p.waitForTimeout(2500);
+  const hash = await p.evaluate(() => location.hash); console.log('url state:', hash.slice(0, 120));
+  await p.goto(BASE + hash); await settled(p); await stable(p); await p.waitForTimeout(800);
+  console.log('after reload:', (await p.textContent('#infoName')).trim(), '| region', await p.evaluate(() => document.querySelector('.chip.is-on').textContent), '| cut', await p.evaluate(() => document.querySelector('.seg__btn.is-on').dataset.axis + ' ' + document.getElementById('cut').value), '| explode', await p.inputValue('#explode'), '| focusOnly', await p.isChecked('#focusOnly'), '| hash same:', (await p.evaluate(() => location.hash)) === hash);
+  if ((await p.textContent('#infoName')).trim() !== 'arch of aorta') errs.push('url state did not restore selection');
+  await p.screenshot({ path: `${OUT}/17-url-restored.png` });
+  await p.click('#share'); await p.waitForTimeout(300); console.log('share:', (await p.textContent('#shareHint')).slice(0, 40));
+  await p.click('#reset'); await p.waitForTimeout(1200);
   await axe(p, 'light', errs);
+  const sp = await ctx.newPage(); await sp.goto(BASE.replace('index.html', 'sources.html')); await sp.waitForTimeout(500);
+  console.log('sources page:', await sp.title(), '| rows', (await sp.$$('.srcs tbody tr')).length, '| F badges', (await sp.$$('.key--f')).length);
+  await sp.screenshot({ path: `${OUT}/18-sources.png`, fullPage: false });
+  await axe(sp, 'sources', errs); await sp.close();
 
   const dk = await b.newContext({ viewport: { width: 1400, height: 900 }, deviceScaleFactor: 1, colorScheme: 'dark' });
   const d = await dk.newPage(); d.on('pageerror', e => errs.push('dark pageerror: ' + e.message)); await routeCdn(d);

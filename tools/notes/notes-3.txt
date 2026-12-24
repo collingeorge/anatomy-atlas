@@ -1,0 +1,122 @@
+== heart
+A four-chambered muscular pump in the middle mediastinum, enclosed in the pericardium, about the size of a closed fist. The right atrium receives venous blood from the venae cavae and passes it through the tricuspid valve to the right ventricle, which pumps it to the lungs; the left atrium receives oxygenated blood from the pulmonary veins and passes it through the mitral valve to the thick-walled left ventricle, which pumps it into the aorta. The apex lies in the fifth left intercostal space in the midclavicular line. The wall has three layers: epicardium, myocardium and endocardium.
+== mitral-valve
+The left atrioventricular valve, with two cusps (anterior and posterior) anchored by chordae tendineae to the papillary muscles of the left ventricle. It closes at the start of ventricular systole, producing the first heart sound, and is best heard at the apex. Rheumatic disease and prolapse are its common disorders.
+== tricuspid-valve
+The right atrioventricular valve, with three cusps attached by chordae tendineae to the papillary muscles of the right ventricle. It prevents regurgitation into the right atrium during ventricular systole and is heard at the lower left sternal edge.
+== pulmonary-valve
+Three semilunar cusps at the origin of the pulmonary trunk from the right ventricle. It opens in systole and closes in diastole, its closure contributing to the second heart sound. It is heard in the second left intercostal space.
+== papillary-muscles
+Conical projections of ventricular myocardium whose apices give rise to the chordae tendineae of the atrioventricular valves. By contracting with the ventricle they hold the cusps closed and prevent them from everting into the atria. Rupture after myocardial infarction causes acute valve regurgitation.
+== thoracic-aorta
+The great artery leaves the left ventricle as the ascending aorta, which gives off the coronary arteries, arches backward over the left main bronchus as the arch of the aorta, giving off the brachiocephalic trunk and the left common carotid and left subclavian arteries, and descends on the left of the vertebral column as the descending thoracic aorta to pass through the diaphragm at the twelfth thoracic vertebra. The arch begins and ends at the level of the sternal angle.
+== brachiocephalic-artery
+The first and largest branch of the arch of the aorta, ascending behind the manubrium to divide behind the right sternoclavicular joint into the right common carotid and right subclavian arteries. There is no corresponding vessel on the left.
+== common-carotid
+The right arises from the brachiocephalic trunk and the left directly from the aortic arch. Each ascends in the carotid sheath with the internal jugular vein and vagus nerve and divides at the upper border of the thyroid cartilage into the external carotid, which supplies the face and neck, and the internal carotid, which supplies the brain and eye. The pulse is felt beside the larynx, and the carotid sinus at the bifurcation monitors blood pressure.
+== subclavian-artery
+The right arises from the brachiocephalic trunk and the left from the aortic arch. Each arches over the first rib between scalenus anterior and medius, grooving the rib, and becomes the axillary artery at the outer border of the rib. Branches include the vertebral artery to the brain, the internal thoracic artery to the chest wall and the thyrocervical trunk.
+== coronary-arteries
+The right and left coronary arteries arise from the aortic sinuses just above the aortic valve. The left trunk divides into the anterior interventricular (left anterior descending) and circumflex branches; the right runs in the atrioventricular groove giving a marginal branch and, in most people, the posterior interventricular branch. They fill mainly in diastole. Occlusion of a branch causes myocardial infarction in the territory it supplies.
+== coronary-sinus
+The main vein of the heart, lying in the posterior atrioventricular groove and opening into the right atrium between the inferior vena cava and the tricuspid valve. It receives the great, middle and small cardiac veins.
+== pulmonary-artery
+The pulmonary trunk arises from the right ventricle and divides beneath the arch of the aorta into right and left pulmonary arteries, which carry deoxygenated blood to the lungs. The left artery is connected to the aortic arch by the ligamentum arteriosum, the remnant of the fetal ductus arteriosus. Emboli from the leg veins lodge in its branches.
+== pulmonary-vein
+Usually four veins, two from each lung, carry oxygenated blood from the lungs to the left atrium. They have no valves. Their openings in the atrium are a common source of the electrical activity that triggers atrial fibrillation.
+== superior-vena-cava
+Formed behind the first right costal cartilage by the union of the two brachiocephalic veins, it descends to enter the right atrium at the third costal cartilage, receiving the azygos vein. It drains the head, neck, upper limbs and chest wall. Obstruction by a mediastinal tumour causes facial swelling and distended neck veins.
+== inferior-vena-cava
+The largest vein, formed by the union of the common iliac veins at the fifth lumbar vertebra. It ascends to the right of the aorta, receives the renal and hepatic veins, pierces the central tendon of the diaphragm at the eighth thoracic vertebra and opens into the right atrium. It drains the lower limbs, pelvis and abdomen.
+== brachiocephalic-vein
+Each is formed behind the sternoclavicular joint by the union of the internal jugular and subclavian veins. The left is longer and crosses the midline behind the manubrium to join the right and form the superior vena cava. They receive the vertebral, internal thoracic and inferior thyroid veins.
+== internal-jugular
+The chief vein of the head and neck, beginning at the jugular foramen as the continuation of the sigmoid sinus and descending in the carotid sheath lateral to the carotid arteries to join the subclavian vein. Its pulsation reflects right atrial pressure and is used to estimate the jugular venous pressure. It is a common site for central venous catheterisation.
+== subclavian-vein
+The continuation of the axillary vein from the outer border of the first rib, passing in front of scalenus anterior to join the internal jugular vein behind the sternoclavicular joint. The thoracic duct opens at the left junction. It is often used for central venous lines, with the risk of pneumothorax.
+== celiac-artery
+A short wide trunk from the front of the aorta just below the diaphragm, at the twelfth thoracic vertebra, dividing into the left gastric, splenic and common hepatic arteries. It supplies the foregut: stomach, lower oesophagus, proximal duodenum, liver, gallbladder, pancreas and spleen.
+== superior-mesenteric-artery
+Arises from the aorta at the first lumbar vertebra, just below the coeliac trunk, and passes down behind the neck of the pancreas and in front of the third part of the duodenum into the mesentery. It supplies the midgut: the small intestine from the lower duodenum to the proximal two thirds of the transverse colon, through the jejunal, ileal, ileocolic, right colic and middle colic branches. Acute occlusion causes bowel infarction.
+== inferior-mesenteric-artery
+Arises from the aorta at the third lumbar vertebra and supplies the hindgut: the distal transverse colon, descending and sigmoid colon and upper rectum, through the left colic, sigmoid and superior rectal arteries. Its anastomosis with the superior mesenteric artery along the colon (the marginal artery) is weakest at the splenic flexure.
+== splenic-artery
+The largest branch of the coeliac trunk, running a tortuous course along the upper border of the pancreas to the hilum of the spleen. It gives pancreatic branches, short gastric arteries and the left gastro-omental artery before dividing into splenic branches.
+== hepatic-artery
+The common hepatic artery runs from the coeliac trunk to the right, gives off the gastroduodenal and right gastric arteries and continues as the hepatic artery proper in the free edge of the lesser omentum to the porta hepatis, where it divides into right and left hepatic arteries. It supplies about a quarter of the liver's blood, the rest arriving through the portal vein.
+== gastric-artery
+The left gastric artery, from the coeliac trunk, and the right gastric, from the hepatic artery, anastomose along the lesser curvature of the stomach. The left gastric also sends branches to the lower oesophagus. Erosion of these arteries by an ulcer of the lesser curvature causes serious bleeding.
+== renal-artery
+Large paired branches of the aorta at the level of the first to second lumbar vertebrae, the right passing behind the inferior vena cava. Each divides near the hilum into segmental end arteries. The kidneys receive about a fifth of the cardiac output. Narrowing of a renal artery causes hypertension.
+== renal-vein
+Each emerges from the hilum in front of the artery and drains into the inferior vena cava. The left is longer, crosses in front of the aorta beneath the superior mesenteric artery, and receives the left suprarenal and left gonadal veins; a left-sided varicocele may reflect its obstruction.
+== splenic-vein
+Runs from the hilum of the spleen behind the pancreas, receiving the inferior mesenteric vein, and joins the superior mesenteric vein behind the neck of the pancreas to form the portal vein. Thrombosis, often from pancreatitis, causes gastric varices.
+== mesenteric-veins
+The superior mesenteric vein accompanies its artery in the mesentery, draining the small intestine and right colon, and joins the splenic vein behind the neck of the pancreas to form the hepatic portal vein, which carries nutrient-rich blood to the liver.
+== iliac-arteries
+The aorta divides at the fourth lumbar vertebra into the common iliac arteries, each of which divides in front of the sacroiliac joint into the external iliac, which runs along the pelvic brim and becomes the femoral artery beneath the inguinal ligament, and the internal iliac, which supplies the pelvic viscera, perineum and gluteal region. Atheroma at the bifurcation causes claudication of the buttock and thigh.
+== iliac-veins
+The external iliac vein continues the femoral vein above the inguinal ligament and joins the internal iliac vein, which drains the pelvis, to form the common iliac vein; the two common iliac veins unite behind the right common iliac artery at the fifth lumbar vertebra to form the inferior vena cava. The left common iliac vein is compressed by the right common iliac artery, predisposing to left-sided deep vein thrombosis.
+== trachea
+A fibrocartilaginous tube about 10 to 12 centimetres long, held open by fifteen to twenty C-shaped cartilages with the gap closed posteriorly by the trachealis muscle against the oesophagus. It begins below the cricoid cartilage at the sixth cervical vertebra and divides at the sternal angle into the two main bronchi. The isthmus of the thyroid gland crosses its second to fourth rings, the site of tracheostomy.
+== bronchus
+The trachea divides into the right and left main bronchi at the carina. The right main bronchus is wider, shorter and more vertical, so inhaled foreign bodies lodge there more often. Each main bronchus divides into lobar bronchi (three on the right, two on the left) and then segmental bronchi, one for each bronchopulmonary segment. Cartilage plates keep them open; smooth muscle in their walls narrows them in asthma.
+== lung
+The paired organs of gas exchange, each enclosed in its pleural sac. The right lung has three lobes separated by the oblique and horizontal fissures; the left has two lobes and a cardiac notch, with the lingula hanging below it. Each lung is divided into bronchopulmonary segments, each with its own segmental bronchus and artery, which allows segmental resection. The hilum transmits the main bronchus, pulmonary artery and veins, bronchial vessels, nerves and lymphatics.
+== esophagus
+A muscular tube about 25 centimetres long from the pharynx at the sixth cervical vertebra, behind the trachea and left atrium, through the diaphragm at the tenth thoracic vertebra to the stomach. It is narrowed at its origin, where the aortic arch and left main bronchus cross it, and at the diaphragm, sites where swallowed objects stick. Its upper third is striated muscle and the lower third smooth. The lower end is a common site of varices in portal hypertension and of reflux disease.
+== stomach
+A J-shaped dilatation of the gut in the left upper abdomen, between the oesophagus at the cardia and the duodenum at the pylorus, with a fundus, body and pyloric part and lesser and greater curvatures. Its rugose mucosa secretes acid, pepsinogen and intrinsic factor and its three muscle layers churn food into chyme. It is supplied by all three branches of the coeliac trunk and lies in front of the pancreas, spleen and left kidney.
+== duodenum
+The first and widest part of the small intestine, about 25 centimetres long, curving in a C around the head of the pancreas and mostly retroperitoneal. The bile and pancreatic ducts open into its second part at the major duodenal papilla. The first part is the usual site of duodenal ulcer, which may erode the gastroduodenal artery behind it. The duodenum ends at the duodenojejunal flexure, fixed by the suspensory muscle (ligament of Treitz).
+== jejunum
+The proximal two fifths of the small intestine beyond the duodenum, lying mostly in the upper left abdomen. Compared with the ileum it has a thicker wall, taller circular folds, a redder colour and fewer arterial arcades with longer straight vessels. Most absorption of nutrients occurs here.
+== ileum
+The distal three fifths of the small intestine, lying mainly in the lower right abdomen and pelvis and ending at the ileocaecal valve. Its wall is thinner than the jejunum's, with more arterial arcades, more fat in the mesentery and aggregated lymphoid nodules (Peyer's patches). The terminal ileum absorbs vitamin B12 and bile salts and is the commonest site of Crohn's disease.
+== colon
+The large intestine from the caecum to the rectum, about 1.5 metres long: ascending, transverse, descending and sigmoid parts around the margins of the abdomen. It is recognised by its three longitudinal muscle bands (taeniae coli), sacculations (haustra) and fatty appendices epiploicae. It absorbs water and electrolytes and stores faeces. The ascending and descending parts are retroperitoneal; the transverse and sigmoid parts hang on mesenteries.
+== taeniae
+Three ribbon-like bands of longitudinal muscle on the colon and caecum, named for their relations: mesocolic, omental and free. They are shorter than the bowel they lie on, which puckers the wall into haustra, and they converge on the base of the appendix, a guide to finding it at operation.
+== appendix
+A blind-ended tube arising from the posteromedial wall of the caecum below the ileocaecal valve, usually 6 to 10 centimetres long and most often lying behind the caecum. Its position is marked on the surface by McBurney's point, a third of the way from the anterior superior iliac spine to the umbilicus. Its wall is rich in lymphoid tissue. Appendicitis is the commonest cause of acute abdominal surgery.
+== rectum
+The last 12 to 15 centimetres of the large intestine, beginning in front of the third sacral vertebra and following the curve of the sacrum to the anal canal. It has no taeniae, haustra or mesentery, and its lower part dilates as the ampulla to store faeces. The upper third is covered by peritoneum in front and at the sides. It is examined by digital palpation and is a frequent site of carcinoma.
+== liver
+The largest gland, weighing about 1.5 kilograms, in the right upper abdomen beneath the diaphragm and protected by the ribs. It has right and left anatomical lobes, with the caudate and quadrate lobes on the visceral surface, and eight functional segments defined by the branching of the portal vein and hepatic artery. It receives blood from the hepatic artery and portal vein and drains through the hepatic veins into the inferior vena cava. It makes bile and plasma proteins, stores glycogen and metabolises drugs and toxins.
+== gallbladder
+A pear-shaped sac on the visceral surface of the liver, holding 30 to 50 millilitres of bile, which it concentrates and discharges into the duodenum through the cystic and common bile ducts in response to fat in a meal. Its fundus projects below the liver margin at the tip of the ninth costal cartilage. Gallstones are common and may obstruct the cystic duct, causing cholecystitis.
+== pancreas
+A soft lobulated retroperitoneal gland lying across the posterior abdominal wall at the level of the first and second lumbar vertebrae, with its head in the curve of the duodenum, its neck over the superior mesenteric vessels, and its body and tail reaching the hilum of the spleen. Its exocrine acini secrete digestive enzymes into the pancreatic duct, and the islets of Langerhans secrete insulin and glucagon into the blood. Carcinoma of the head obstructs the bile duct and causes painless jaundice.
+== pancreatic-duct
+The main duct runs the length of the gland from tail to head, collecting from the lobules, and joins the common bile duct at the hepatopancreatic ampulla to open on the major duodenal papilla, guarded by the sphincter of Oddi. An accessory duct often opens separately above it. A gallstone impacted at the ampulla can cause pancreatitis.
+== kidney
+Paired retroperitoneal organs on the posterior abdominal wall from the twelfth thoracic to the third lumbar vertebra, the right lying lower because of the liver. Each has a cortex and medullary pyramids whose papillae drain into minor and major calyces and the renal pelvis, which narrows to the ureter at the hilum. The kidneys filter the plasma to form urine, regulate blood pressure, salt and water balance, and produce erythropoietin and active vitamin D. Each is capped by a suprarenal gland.
+== ureter
+A muscular tube about 25 centimetres long carrying urine from the renal pelvis to the bladder, running down over psoas major, crossing the bifurcation of the common iliac artery at the pelvic brim and passing obliquely through the bladder wall. It is narrowest at the pelviureteric junction, the pelvic brim and the bladder wall, where stones lodge, producing loin-to-groin pain.
+== urinary-bladder
+A hollow muscular reservoir in the pelvis behind the pubic symphysis, rising into the abdomen as it fills. The detrusor muscle expels urine; the trigone, between the two ureteric openings and the internal urethral orifice, is smooth and sensitive. It holds about 400 to 500 millilitres comfortably. Emptying is controlled by parasympathetic nerves from the second to fourth sacral segments and the voluntary external urethral sphincter.
+== urethra
+The tube conveying urine from the bladder to the exterior, about 20 centimetres long in the male, where it has prostatic, membranous and spongy parts and also carries semen, and about 4 centimetres in the female. The external sphincter of striated muscle surrounds the membranous part. Enlargement of the prostate obstructs the male urethra.
+== prostate
+A fibromuscular gland about the size of a chestnut surrounding the first part of the male urethra below the bladder, in front of the rectum, through which it can be palpated. It secretes a component of semen, and the ejaculatory ducts pass through it to open into the urethra. Benign enlargement of its transitional zone obstructs urination in older men; carcinoma arises mainly in its peripheral zone.
+== testis
+The paired male gonads, each about 4 to 5 centimetres long, suspended in the scrotum by the spermatic cord. They produce spermatozoa in the seminiferous tubules and testosterone in the interstitial cells. They develop on the posterior abdominal wall and descend through the inguinal canal before birth, taking their blood supply from the abdominal aorta and draining lymph to the para-aortic nodes. Torsion of the spermatic cord is a surgical emergency.
+== epididymis
+A tightly coiled tube about 6 metres long packed into a comma-shaped body along the posterior border of the testis, with a head, body and tail. Spermatozoa mature and are stored here before passing into the deferent duct. It is a common site of infection.
+== deferent-duct
+A thick-walled muscular tube (vas deferens) carrying spermatozoa from the tail of the epididymis through the spermatic cord and inguinal canal, over the pelvic brim and behind the bladder, where it joins the duct of the seminal vesicle to form the ejaculatory duct. Its firm cord-like feel in the scrotum allows vasectomy under local anaesthesia.
+== seminal-vesicle
+Paired coiled glands about 5 centimetres long behind the bladder and above the prostate, each joining the deferent duct to form an ejaculatory duct. They secrete the alkaline, fructose-rich fluid that makes up most of the volume of semen.
+== penis
+Composed of three cylinders of erectile tissue: the paired corpora cavernosa on the dorsum and the corpus spongiosum below, which surrounds the urethra and expands at the tip as the glans. Erection follows parasympathetic dilatation of the arteries filling the cavernous spaces. The glans is covered by the prepuce (foreskin) unless circumcised.
+== adrenal-gland
+Paired endocrine glands capping the upper poles of the kidneys, the right pyramidal and the left crescentic. The cortex secretes aldosterone, cortisol and androgens under control of the pituitary; the medulla, derived from neural crest, secretes adrenaline and noradrenaline in response to sympathetic stimulation. They are drained by a single suprarenal vein on each side.
+== pituitary-gland
+The master endocrine gland, about the size of a pea, lying in the sella turcica of the sphenoid bone and connected to the hypothalamus by a stalk. The anterior lobe secretes growth hormone, prolactin, and the thyroid-, adrenal- and gonad-stimulating hormones under hypothalamic control; the posterior lobe releases oxytocin and vasopressin made in the hypothalamus. The optic chiasm lies just above it, so tumours cause loss of the temporal visual fields.
+== pineal-body
+A small cone-shaped gland projecting from the back of the third ventricle above the superior colliculi. It secretes melatonin in response to darkness and helps regulate circadian rhythms. It often calcifies in adults and so is visible on skull radiographs as a midline marker.
+== thymus
+A bilobed lymphoid organ in the anterior mediastinum behind the manubrium, large in childhood and replaced by fat after puberty. Lymphocytes from the bone marrow mature here into T cells and learn to tolerate the body's own tissues. It is often enlarged or tumorous in myasthenia gravis.
+== spleen
+A soft purple organ about the size of a fist in the left upper abdomen beneath the diaphragm, against the ninth to eleventh ribs, behind the stomach and above the left kidney. It filters the blood, removing old red cells, and is a major site of immune response; in the fetus it forms blood cells. It is normally not palpable and must enlarge to about twice its size to be felt below the costal margin. Being friable and vascular it is easily ruptured by blunt trauma.

@@ -60,6 +60,7 @@ export function applyCut() {
   }
   S.parts.forEach(p => { for (const m of Object.values(p.meshes)) m.material.clippingPlanes = on ? [cutPlane] : []; });
 }
+export const cutState = () => ({ axis: cutAxis, flip: cutFlip, depth: +$('cut').value, caps: capsOn });
 export function setCut(axis, flip, depth) {
   cutAxis = axis; if (flip !== undefined) { cutFlip = flip; $('flip').checked = flip; } if (depth !== undefined) $('cut').value = depth;
   document.querySelectorAll('.seg__btn').forEach(x => { const on = x.dataset.axis === axis; x.classList.toggle('is-on', on); x.setAttribute('aria-checked', on); });

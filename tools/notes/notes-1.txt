@@ -1,0 +1,92 @@
+== frontal-bone
+Forms the forehead, the roof of each orbit and the floor of the anterior cranial fossa. It meets the parietal bones at the coronal suture and the nasal bones and maxillae at the root of the nose. The frontal sinuses lie within it above the orbits. In the newborn it is paired; the metopic suture between the halves normally fuses in early childhood.
+== parietal-bone
+Paired, roughly quadrilateral bones forming most of the roof and sides of the cranial vault. They meet each other at the sagittal suture, the frontal bone at the coronal suture and the occipital bone at the lambdoid suture. The inner surface is grooved by the middle meningeal artery, which is at risk in fractures of the thin pterion region anteroinferiorly.
+== temporal-bone
+Houses the middle and inner ear and forms part of the side and base of the skull. Its squamous part contributes to the cranial vault, the petrous part contains the labyrinth and the carotid canal, the mastoid process gives attachment to sternocleidomastoid, and the zygomatic process joins the zygomatic bone. The mandibular fossa receives the head of the mandible at the temporomandibular joint. The facial nerve traverses it in the facial canal and exits at the stylomastoid foramen.
+== occipital-bone
+Forms the back and much of the base of the skull. The foramen magnum transmits the medulla oblongata, the vertebral arteries and the spinal accessory nerves. The occipital condyles on either side of the foramen articulate with the atlas. The external occipital protuberance is palpable in the midline and gives attachment to the ligamentum nuchae.
+== sphenoid-bone
+A single bone at the centre of the skull base, shaped like a bat with a body, lesser and greater wings and pterygoid processes. The body contains the sphenoidal sinuses and carries the sella turcica, in which the pituitary gland sits. The optic canal, superior orbital fissure, and the foramina rotundum, ovale and spinosum pass through it, transmitting the optic nerve, the ocular motor nerves and the divisions of the trigeminal nerve.
+== ethmoid
+A light, cuboidal bone between the orbits at the roof of the nasal cavity. Its cribriform plate transmits the olfactory nerve fibres to the olfactory bulbs, the perpendicular plate forms the upper part of the nasal septum, and the paired labyrinths contain the ethmoidal air cells and bear the superior and middle nasal conchae. The thin lamina papyracea forms most of the medial orbital wall.
+== maxilla
+Paired bones that form the upper jaw, most of the hard palate, the floor of the orbit and the lateral wall of the nasal cavity. Each contains the maxillary sinus, the largest paranasal sinus, and bears the upper teeth in its alveolar process. The infraorbital foramen below the orbit transmits the infraorbital nerve and vessels.
+== mandible
+The lower jaw and the only movable bone of the skull. A horseshoe-shaped body carries the lower teeth and the mental foramen; each ramus rises to a condylar process, which articulates with the temporal bone at the temporomandibular joint, and a coronoid process, to which temporalis attaches. The inferior alveolar nerve runs through the mandibular canal to supply the lower teeth.
+== zygomatic-bone
+The cheekbone, forming the prominence of the cheek, part of the lateral wall and floor of the orbit, and with the temporal bone the zygomatic arch. Masseter arises from its lower border and the arch.
+== nasal-bone
+Small paired bones forming the bridge of the nose. They articulate with the frontal bone above and the maxillae at the sides, and support the nasal cartilages below. They are the most commonly fractured bones of the face.
+== hyoid-bone
+A U-shaped bone in the anterior neck at the level of the third cervical vertebra, suspended by muscles and ligaments and articulating with no other bone. The suprahyoid muscles attach it to the mandible and skull base and the infrahyoid muscles to the sternum, thyroid cartilage and scapula. It supports the tongue and floor of the mouth and is involved in swallowing.
+== atlas
+The first cervical vertebra, a ring without a body or spinous process. Its lateral masses carry concave superior facets for the occipital condyles, permitting nodding, and flat inferior facets for the axis. The anterior arch articulates with the dens of the axis, held by the transverse ligament. The vertebral artery grooves the posterior arch before entering the foramen magnum.
+== axis
+The second cervical vertebra, recognised by the dens (odontoid process) projecting upward from its body to form a pivot within the ring of the atlas. Rotation of the head occurs mainly at the atlanto-axial joints. Fractures of the dens and rupture of the transverse ligament threaten the spinal cord.
+== cervical-vertebra
+The third to seventh cervical vertebrae have small bodies, a triangular vertebral foramen and a transverse foramen in each transverse process for the vertebral artery (the seventh usually transmits only veins). The spinous processes of the third to sixth are typically bifid; the seventh (vertebra prominens) has a long spine that is the first easily palpable in the midline of the neck.
+== thoracic-vertebra
+Twelve vertebrae that articulate with the ribs. Costal facets on the sides of the bodies and on the transverse processes receive the rib heads and tubercles. The bodies are heart-shaped, the vertebral foramen is round and the long spinous processes slope downward, overlapping the vertebra below.
+== lumbar-vertebra
+Five large vertebrae that carry the weight of the trunk. They have massive kidney-shaped bodies, short thick spinous processes and no costal facets or transverse foramina. The spinal cord ends at about the first or second lumbar vertebra; below this the vertebral canal contains the cauda equina, which is why lumbar puncture is performed at the third to fourth or fourth to fifth interspace.
+== intervertebral-disk
+Fibrocartilaginous joints between adjacent vertebral bodies, from the axis to the sacrum. Each has a tough outer anulus fibrosus of concentric lamellae and a gelatinous nucleus pulposus that distributes load. The discs make up about a quarter of the length of the vertebral column. Posterolateral herniation of the nucleus may compress a spinal nerve root.
+== sacrum
+Five fused vertebrae forming the posterior wall of the pelvis. Its upper surface articulates with the fifth lumbar vertebra, its auricular surfaces with the ilia at the sacroiliac joints, and its apex with the coccyx. Four pairs of anterior and posterior sacral foramina transmit the ventral and dorsal rami of the sacral nerves. The sacral canal ends at the sacral hiatus, used for caudal anaesthesia.
+== sternum
+The breastbone: the manubrium, body and xiphoid process. The manubrium articulates with the clavicles and first costal cartilages and meets the body at the sternal angle, a palpable landmark at the level of the second costal cartilage and the fourth to fifth thoracic intervertebral disc. The body receives the second to seventh costal cartilages. The xiphoid process is cartilaginous in youth and ossifies in adult life.
+== rib
+Twelve pairs of curved flat bones forming most of the thoracic cage. Each typical rib has a head that articulates with two vertebral bodies, a neck, a tubercle that articulates with a transverse process, and a shaft with a costal groove that shelters the intercostal vein, artery and nerve. Ribs one to seven reach the sternum by their own costal cartilages, eight to ten join the cartilage above, and eleven and twelve are free.
+== costal-cartilage
+Bars of hyaline cartilage that prolong the ribs forward and give the thoracic wall its elasticity. The first seven reach the sternum directly; the eighth to tenth fuse with the cartilage above to form the costal margin. They calcify progressively with age.
+== clavicle
+The collarbone, an S-shaped strut between the manubrium and the acromion that holds the upper limb clear of the trunk. It is the first bone to begin ossifying and the most commonly fractured long bone, usually at the junction of its middle and lateral thirds. The subclavian vessels and the brachial plexus pass behind its medial half.
+== scapula
+The shoulder blade, a flat triangular bone on the posterolateral thoracic wall over the second to seventh ribs. The spine divides its dorsal surface into supraspinous and infraspinous fossae and continues laterally as the acromion; the coracoid process projects forward; the glenoid cavity articulates with the head of the humerus. Seventeen muscles attach to it.
+== humerus
+The bone of the arm. Its head articulates with the glenoid cavity of the scapula; the anatomical neck, greater and lesser tubercles, and the surgical neck (where the axillary nerve and posterior circumflex humeral vessels lie) are above the shaft. The radial nerve spirals in the groove on the back of the shaft. The distal end bears the capitulum for the radius, the trochlea for the ulna and the medial and lateral epicondyles.
+== radius
+The lateral bone of the forearm. Its small disc-shaped head articulates with the capitulum and the radial notch of the ulna, allowing pronation and supination. The radial tuberosity receives the biceps tendon. The expanded distal end carries the wrist joint and the styloid process; fractures here are common after a fall on the outstretched hand.
+== ulna
+The medial bone of the forearm, larger proximally where the olecranon and coronoid process grip the trochlea of the humerus at the hinge of the elbow. The radial notch receives the head of the radius. Distally the small head and styloid process are separated from the carpus by an articular disc.
+== scaphoid
+The largest bone of the proximal carpal row, lying in the floor of the anatomical snuffbox. It is the most commonly fractured carpal bone; because its blood supply enters distally, fractures of the waist risk avascular necrosis of the proximal fragment.
+== lunate
+The crescent-shaped bone in the middle of the proximal carpal row, articulating with the radius above and the capitate below. It is the carpal bone most often dislocated, usually anteriorly, where it may compress the median nerve in the carpal tunnel.
+== carpal
+The eight carpal bones lie in two rows: scaphoid, lunate, triquetral and pisiform proximally; trapezium, trapezoid, capitate and hamate distally. Together they form an arch whose concavity, roofed by the flexor retinaculum, is the carpal tunnel. The pisiform is a sesamoid bone in the tendon of flexor carpi ulnaris; the hook of the hamate and the tubercles of the scaphoid and trapezium are palpable landmarks.
+== metacarpal
+Five miniature long bones in the palm, numbered from the thumb. Each has a base articulating with the distal carpal row, a shaft and a rounded head forming the knuckle. The first metacarpal has a saddle joint with the trapezium that permits opposition of the thumb.
+== phalanx-hand
+The bones of the fingers: two in the thumb and three in each of the other digits. The proximal and middle phalanges have bases, shafts and heads with trochlear joint surfaces; the distal phalanx ends in a tuft that supports the nail bed.
+== hip-bone
+Formed by the fusion of the ilium, ischium and pubis, which meet in the acetabulum, the cup that receives the head of the femur. The two hip bones meet anteriorly at the pubic symphysis and articulate behind with the sacrum. The obturator foramen below the acetabulum is almost closed by a membrane. The iliac crest, anterior superior iliac spine, ischial tuberosity and pubic tubercle are important surface landmarks.
+== femur
+The longest and strongest bone of the body. The head sits in the acetabulum, joined to the shaft by a neck set at about 125 degrees, a common site of fracture in the elderly. The greater and lesser trochanters receive the gluteal and iliopsoas muscles. The linea aspera runs along the back of the shaft, and the medial and lateral condyles articulate with the tibia and patella at the knee.
+== patella
+The largest sesamoid bone, developed in the tendon of quadriceps femoris in front of the knee. Its posterior surface articulates with the femoral condyles. It increases the lever arm of the quadriceps and protects the front of the joint.
+== tibia
+The shin bone, the weight-bearing bone of the leg. Its expanded upper end carries the medial and lateral condyles, which receive the femoral condyles through the menisci, and the tibial tuberosity for the patellar ligament. The subcutaneous anteromedial surface makes it vulnerable to open fractures. Its lower end forms the medial malleolus and the roof of the ankle joint.
+== fibula
+The slender lateral bone of the leg, which bears little weight but gives attachment to muscles and stabilises the ankle. The head lies below the lateral tibial condyle, with the common fibular nerve winding around the neck, where it is easily injured. The lower end forms the lateral malleolus.
+== talus
+The ankle bone, which transmits the weight of the body from the tibia to the foot. Its trochlea sits in the mortise formed by the tibia and fibula, its head articulates with the navicular, and its body rests on the calcaneus. No muscles attach to it, and much of its surface is articular, so fractures risk avascular necrosis.
+== calcaneus
+The heel bone, the largest tarsal bone. It receives the calcaneal (Achilles) tendon at its posterior tuberosity, supports the talus above, and articulates with the cuboid in front. The sustentaculum tali on its medial side supports the head of the talus. It is the most commonly fractured tarsal bone, typically after a fall from a height.
+== tarsal
+Seven bones form the tarsus: talus, calcaneus, navicular, cuboid and the three cuneiforms. The navicular and the cuneiforms lie in the medial column of the foot, the cuboid in the lateral column. Together with the metatarsals they form the longitudinal and transverse arches of the foot.
+== metatarsal
+Five long bones of the forefoot, numbered from the great toe. The first is short and thick and carries much of the weight in walking; two sesamoid bones lie beneath its head. The base of the fifth projects laterally and is palpable along the lateral border of the foot; it is a frequent fracture site.
+== phalanx-foot
+The bones of the toes: two in the great toe and three in each of the others. They are shorter than those of the fingers, and the middle and distal phalanges of the small toes are often fused.
+== incisor
+The eight chisel-shaped front teeth, two central and two lateral in each jaw, used for cutting food. Each has a single root. The permanent incisors erupt at about six to nine years of age.
+== canine
+The four pointed teeth at the corners of the dental arches, with the longest roots of any teeth. They tear food and guide the jaws in lateral movements. The permanent canines erupt at about nine to twelve years.
+== premolar
+The eight bicuspid teeth between the canines and the molars, two in each quadrant. They have two cusps and usually a single root, and replace the deciduous molars at about ten to twelve years.
+== molar
+The twelve large grinding teeth at the back of the dental arches, three in each quadrant. Upper molars usually have three roots and lower molars two. The first molars erupt at about six years, the second at about twelve, and the third (wisdom teeth), if present, in the late teens or twenties.
+== thyroid-cartilage
+The largest cartilage of the larynx, formed by two laminae that meet in the midline at the laryngeal prominence (Adam's apple), more marked in men. The vocal folds attach to its inner surface. Its superior horns connect to the hyoid bone and its inferior horns articulate with the cricoid cartilage.
