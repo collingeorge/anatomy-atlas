@@ -8,6 +8,7 @@ import { ensure } from './loader.js';
 import { select } from './select.js';
 import { setCut, applyCut } from './cut.js';
 import { setPeel } from './panels.js';
+import { definitionFor } from './notes.js';
 
 // Stops name structures exactly as the manifest does. peel: 1 shows muscles, 2 organs and vessels, 3 bones only.
 export const TOURS = {
@@ -60,7 +61,8 @@ export async function startTour() {
     const dir = new THREE.Vector3(Math.sin(az) * Math.cos(el), Math.sin(el), Math.cos(az) * Math.cos(el));
     moveCamera(mc.clone().add(dir.multiplyScalar(size)), mc, 2000);
     const info = p.info;
-    caption(`<span class="caption__n">${i + 1} / ${stops.length}</span> <strong>${info.name}</strong> · ${info.systems.join(', ')} · ${info.extentCm[0]} × ${info.extentCm[1]} × ${info.extentCm[2]} cm${info.aka?.length ? ' · also ' + info.aka.slice(0, 2).join(', ') : ''}`);
+    const def = definitionFor(info.id);
+    caption(`<span class="caption__n">${i + 1} / ${stops.length}</span> <strong>${info.name}</strong> · ${info.systems.join(', ')} · ${info.extentCm[0]} × ${info.extentCm[1]} × ${info.extentCm[2]} cm${info.aka?.length ? ' · also ' + info.aka.slice(0, 2).join(', ') : ''}${def ? `<br><span class="caption__def">${def} <span class="caption__key">MeSH</span></span>` : ''}`);
     await sleep(4600);
   }
   if (t.cancel) return;

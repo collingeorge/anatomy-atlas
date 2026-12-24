@@ -1,0 +1,108 @@
+== temporalis
+A fan-shaped muscle of mastication arising from the temporal fossa and inserting by a tendon that passes deep to the zygomatic arch onto the coronoid process of the mandible. Its anterior fibres elevate the mandible and its posterior fibres retract it. Supplied by the deep temporal branches of the mandibular nerve.
+== masseter
+The most powerful muscle of mastication, running from the zygomatic arch to the lateral surface of the ramus and angle of the mandible. Its superficial part passes downward and backward, its deep part more vertically. It elevates the mandible to close the jaw and is easily felt when the teeth are clenched. Supplied by the masseteric nerve from the mandibular division of the trigeminal nerve.
+== lateral-pterygoid
+Two heads arise from the greater wing of the sphenoid and the lateral pterygoid plate and converge on the neck of the mandible and the articular disc of the temporomandibular joint. Acting together the two muscles protrude the mandible and open the mouth; acting alternately they produce the side-to-side movements of chewing. Supplied by the mandibular nerve.
+== medial-pterygoid
+Arises mainly from the medial surface of the lateral pterygoid plate and inserts on the inner surface of the angle of the mandible, mirroring the masseter on the inside of the ramus. It elevates and protrudes the mandible and helps grind from side to side. Supplied by the mandibular nerve.
+== orbicularis-oculi
+The sphincter of the eyelids, lying in the eyelids (palpebral part) and around the orbital margin (orbital part). The palpebral part closes the eye gently in blinking and sleep; the orbital part closes it forcibly. It is supplied by the facial nerve, and its paralysis leaves the eye unprotected.
+== orbicularis-oris
+The sphincter of the mouth, encircling the lips with fibres drawn from the other facial muscles. It closes and protrudes the lips, as in whistling and speech. Supplied by the buccal and mandibular branches of the facial nerve.
+== buccinator
+The muscle of the cheek, running from the maxilla, mandible and pterygomandibular raphe to blend with orbicularis oris. It presses the cheek against the teeth to keep food between the molars and expels air from the mouth. The parotid duct pierces it. Supplied by the buccal branches of the facial nerve.
+== sternocleidomastoid
+The prominent strap of the side of the neck, arising by two heads from the manubrium and the medial clavicle and inserting on the mastoid process and superior nuchal line. One muscle turns the face to the opposite side and tilts the head toward its own shoulder; both together flex the neck. It divides the neck into anterior and posterior triangles. Supplied by the accessory nerve, with proprioceptive fibres from the second and third cervical nerves.
+== platysma
+A thin sheet in the superficial fascia of the neck, arising from the fascia over pectoralis major and deltoid and inserting on the mandible and the skin of the lower face. It tenses the skin of the neck and draws down the corners of the mouth. Supplied by the cervical branch of the facial nerve.
+== scalenes
+Three muscles passing from the transverse processes of the cervical vertebrae to the first two ribs. Scalenus anterior and medius insert on the first rib, with the subclavian artery and the roots of the brachial plexus emerging between them and the subclavian vein in front; scalenus posterior reaches the second rib. They flex the neck laterally and elevate the upper ribs in forced inspiration.
+== trapezius
+A large triangular muscle from the skull, ligamentum nuchae and the spines of all the thoracic vertebrae to the lateral clavicle, acromion and spine of the scapula. Its descending part elevates the shoulder, its transverse part retracts the scapula and its ascending part depresses it; together the upper and lower parts rotate the scapula to raise the arm above the head. Supplied by the accessory nerve.
+== latissimus-dorsi
+The broad muscle of the lower back, arising from the lower thoracic spines, the thoracolumbar fascia, the iliac crest and the lower ribs, and twisting to insert in the floor of the intertubercular groove of the humerus. It extends, adducts and medially rotates the arm, as in climbing and swimming. Supplied by the thoracodorsal nerve.
+== rhomboids
+Rhomboid minor and major pass downward and laterally from the lower cervical and upper thoracic spines to the medial border of the scapula. They retract and elevate the scapula and fix it to the chest wall. Supplied by the dorsal scapular nerve.
+== levator-scapulae
+A strap muscle from the transverse processes of the upper cervical vertebrae to the superior angle of the scapula. It elevates the scapula and helps rotate it downward. Supplied by the dorsal scapular nerve and branches of the third and fourth cervical nerves.
+== erector-spinae
+The great extensor of the back, lying in the groove beside the spinous processes in three longitudinal columns: iliocostalis laterally, longissimus in the middle and spinalis medially, each with lumbar, thoracic, cervical and in some cases capitis parts. Arising from the sacrum, iliac crest and lumbar spines, the columns insert in stepwise fashion on the ribs, transverse processes and skull. Acting together they extend the vertebral column and head; acting on one side they bend it laterally. Supplied segmentally by the dorsal rami of the spinal nerves.
+== multifidus
+Short bundles of the deep back that run from the sacrum, transverse processes and mamillary processes up two to four vertebrae to the spinous processes above. It stabilises the vertebrae and contributes to extension and rotation. Supplied by the dorsal rami.
+== deltoid
+The thick triangular muscle that rounds the shoulder, arising from the lateral clavicle, acromion and scapular spine and inserting on the deltoid tuberosity of the humerus. Its acromial part abducts the arm beyond the first fifteen degrees, the clavicular part flexes and medially rotates, and the spinal part extends and laterally rotates. Supplied by the axillary nerve, which may be injured in shoulder dislocation and fractures of the surgical neck.
+== pectoralis-major
+The large fan-shaped muscle of the chest. Its clavicular part arises from the medial clavicle, its sternocostal part from the sternum and upper six costal cartilages, and its abdominal part from the aponeurosis of external oblique; the fibres converge on the lateral lip of the intertubercular groove of the humerus. It adducts and medially rotates the arm, the clavicular part flexing and the sternocostal part extending it from the raised position. Supplied by the medial and lateral pectoral nerves.
+== pectoralis-minor
+A thin triangular muscle deep to pectoralis major, from the third to fifth ribs to the coracoid process. It draws the scapula forward and downward and steadies it. The axillary artery is described in three parts by its relationship to this muscle. Supplied by the medial pectoral nerve.
+== serratus-anterior
+Arises by fleshy digitations from the upper eight or nine ribs on the side of the chest and passes backward to the medial border of the scapula. It protracts the scapula, as in punching, and its lower fibres rotate the scapula upward to raise the arm above the head. Paralysis of its nerve, the long thoracic, produces a winged scapula.
+== rotator-cuff
+Supraspinatus, infraspinatus and teres minor pass from the scapula to the greater tubercle of the humerus, and subscapularis to the lesser tubercle. Their tendons blend with the capsule of the shoulder joint and hold the humeral head in the shallow glenoid cavity. Supraspinatus begins abduction, infraspinatus and teres minor rotate the arm laterally, and subscapularis rotates it medially. The supraspinatus tendon is the most frequently torn.
+== teres-major
+A thick muscle from the inferior angle of the scapula to the medial lip of the intertubercular groove of the humerus. It adducts and medially rotates the arm and extends it from the flexed position, working with latissimus dorsi. Supplied by the lower subscapular nerve.
+== biceps-brachii
+The long head arises from the supraglenoid tubercle inside the shoulder joint and the short head from the coracoid process; the two bellies unite and insert on the radial tuberosity and, by the bicipital aponeurosis, into the deep fascia of the forearm. It is a powerful supinator of the forearm and a flexor of the elbow, and the long head helps stabilise the shoulder. Supplied by the musculocutaneous nerve (C5, C6); its tendon reflex tests the C5 and C6 segments.
+== triceps-brachii
+The only muscle of the back of the arm. The long head arises from the infraglenoid tubercle, the lateral and medial heads from the back of the humerus above and below the radial groove; all three insert on the olecranon. It is the principal extensor of the elbow. Supplied by the radial nerve (C7, C8); its tendon reflex tests C7.
+== brachialis
+Lies deep to biceps, arising from the lower half of the front of the humerus and inserting on the coronoid process and tuberosity of the ulna. It is the main flexor of the elbow in all positions of the forearm. Supplied mainly by the musculocutaneous nerve, with a contribution from the radial nerve.
+== brachioradialis
+Arises from the lateral supracondylar ridge of the humerus and inserts just above the radial styloid, forming the lateral border of the cubital fossa. It flexes the elbow, most effectively with the forearm midway between pronation and supination. Although a flexor it is supplied by the radial nerve, and its reflex tests the C6 segment.
+== forearm-flexors
+The flexor muscles of the forearm arise mainly from the common flexor origin on the medial epicondyle of the humerus. The superficial group (pronator teres, flexor carpi radialis, palmaris longus, flexor carpi ulnaris) and the intermediate flexor digitorum superficialis flex the wrist and fingers and pronate the forearm; the deep group (flexor digitorum profundus, flexor pollicis longus, pronator quadratus) flexes the terminal phalanges and pronates. All are supplied by the median nerve except flexor carpi ulnaris and the ulnar half of flexor digitorum profundus, which are supplied by the ulnar nerve.
+== forearm-extensors
+The extensor muscles of the forearm arise mainly from the lateral epicondyle (common extensor origin) and the back of the radius and ulna. The superficial group (brachioradialis, extensor carpi radialis longus and brevis, extensor digitorum, extensor digiti minimi, extensor carpi ulnaris, anconeus) extends the wrist and fingers; the deep group (supinator, abductor pollicis longus, extensor pollicis brevis and longus, extensor indicis) supinates and moves the thumb and index finger. All are supplied by the radial nerve or its posterior interosseous branch. Overuse of the common extensor origin produces tennis elbow.
+== intercostals
+Three layers of muscle fill each intercostal space. The external intercostals run downward and forward and elevate the ribs in inspiration; the internal intercostals run downward and backward and depress the ribs in forced expiration; the innermost layer is incomplete. The intercostal vein, artery and nerve run between the internal and innermost layers along the lower border of the rib above, so a needle is passed just above a rib to avoid them.
+== diaphragm
+The dome-shaped musculotendinous sheet separating the thorax from the abdomen and the principal muscle of breathing. Its fibres arise from the xiphoid process, the lower six costal cartilages and the lumbar vertebrae by two crura, and converge on a central tendon. The inferior vena cava passes through the tendon at the level of the eighth thoracic vertebra, the oesophagus through the muscle at the tenth and the aorta behind it at the twelfth. Supplied by the phrenic nerves (C3 to C5); contraction flattens the domes and enlarges the thorax.
+== rectus-abdominis
+A long strap muscle running from the pubic crest and symphysis to the fifth to seventh costal cartilages and xiphoid process, enclosed in the rectus sheath and interrupted by three or more tendinous intersections that produce the "six-pack". It flexes the trunk, compresses the abdomen and stabilises the pelvis. Supplied by the lower six thoracic nerves.
+== obliques
+External oblique, the outermost flat muscle of the abdominal wall, runs downward and forward from the lower eight ribs to the iliac crest and the linea alba; its lower border is thickened as the inguinal ligament. Internal oblique lies beneath it with fibres running upward and forward from the thoracolumbar fascia, iliac crest and inguinal ligament. Together they compress the abdomen, flex and rotate the trunk, and their aponeuroses form the rectus sheath. Supplied by the lower thoracic and first lumbar nerves.
+== transversus-abdominis
+The deepest of the flat abdominal muscles, with horizontal fibres from the lower costal cartilages, thoracolumbar fascia, iliac crest and inguinal ligament to the linea alba. It acts like a corset, compressing the abdominal contents and supporting the lumbar spine. Its lower fibres join those of internal oblique to form the conjoint tendon behind the superficial inguinal ring.
+== linea-alba
+The midline tendinous raphe of the anterior abdominal wall, formed by the interlacing aponeuroses of the flat abdominal muscles, extending from the xiphoid process to the pubic symphysis. It is relatively bloodless and is used for midline surgical incisions. The umbilicus lies within it.
+== quadratus-lumborum
+A quadrilateral muscle of the posterior abdominal wall between the twelfth rib, the lumbar transverse processes and the iliac crest. It bends the trunk to its own side, fixes the twelfth rib during inspiration and helps extend the lumbar spine. Supplied by the twelfth thoracic and upper lumbar nerves.
+== psoas-major
+A long fusiform muscle arising from the sides of the twelfth thoracic and all the lumbar vertebrae and their discs, running down the posterior abdominal wall and beneath the inguinal ligament to the lesser trochanter, where it joins iliacus as the iliopsoas tendon. It is the chief flexor of the hip and, with the thigh fixed, flexes the trunk. Supplied by the lumbar plexus (L1 to L3). An abscess from the lumbar spine may track along its sheath to the groin.
+== iliacus
+A triangular muscle filling the iliac fossa and joining psoas major to insert on the lesser trochanter. With psoas it forms iliopsoas, the most powerful flexor of the hip. Supplied by the femoral nerve.
+== gluteus-maximus
+The largest and most superficial gluteal muscle, from the ilium behind the posterior gluteal line, the sacrum and the sacrotuberous ligament to the iliotibial tract and the gluteal tuberosity of the femur. It extends and laterally rotates the thigh and is used chiefly in climbing stairs, rising from sitting and running rather than ordinary walking. Supplied by the inferior gluteal nerve. Intramuscular injections are given in its upper outer quadrant to avoid the sciatic nerve.
+== gluteus-medius-minimus
+Fan-shaped muscles from the outer surface of the ilium to the greater trochanter, lying deep to gluteus maximus. They abduct the thigh and, more importantly, hold the pelvis level when the opposite foot is lifted in walking. Weakness, as after injury to their nerve, the superior gluteal, causes the pelvis to sag to the unsupported side (Trendelenburg sign).
+== piriformis
+Arises from the front of the sacrum, leaves the pelvis through the greater sciatic foramen and inserts on the greater trochanter. It laterally rotates and abducts the thigh. It is the key landmark of the gluteal region: the superior gluteal vessels and nerve emerge above it and the inferior gluteal vessels and nerve, the sciatic nerve and the pudendal nerve below it.
+== tensor-fasciae-latae
+A short muscle arising from the anterior iliac crest and anterior superior iliac spine and inserting into the iliotibial tract. It tenses the fascia lata, steadies the extended knee and assists in flexion, abduction and medial rotation of the hip. Supplied by the superior gluteal nerve.
+== iliotibial-tract
+A thickened band of the fascia lata along the lateral thigh, from the iliac tubercle to the lateral condyle of the tibia. It receives the insertions of tensor fasciae latae and most of gluteus maximus and braces the knee when standing. Friction over the lateral femoral condyle causes pain in runners.
+== quadriceps
+The great extensor of the knee, in four parts: rectus femoris from the ilium, and vastus lateralis, vastus medialis and vastus intermedius from the shaft of the femur. All insert through the patella and the patellar ligament on the tibial tuberosity. Rectus femoris also flexes the hip. Supplied by the femoral nerve (L2 to L4); the knee jerk tests L3 and L4.
+== sartorius
+The longest muscle in the body, a narrow strap running obliquely from the anterior superior iliac spine across the front of the thigh to the medial surface of the tibia. It flexes, abducts and laterally rotates the hip and flexes the knee, the combination used to sit cross-legged. It forms the lateral boundary of the femoral triangle. Supplied by the femoral nerve.
+== adductors
+The muscles of the medial thigh: adductor longus, brevis and magnus, gracilis and pectineus, arising from the pubis and ischium and inserting along the linea aspera of the femur (gracilis on the tibia). They adduct the thigh and help stabilise the pelvis in walking. Most are supplied by the obturator nerve; pectineus by the femoral nerve and the hamstring part of adductor magnus by the sciatic. The femoral vessels pass through the adductor hiatus in adductor magnus to reach the popliteal fossa.
+== hamstrings
+Biceps femoris, semitendinosus and semimembranosus arise from the ischial tuberosity (the short head of biceps from the femur) and cross both the hip and the knee, inserting on the fibula and tibia. They extend the hip and flex the knee. Supplied by the tibial part of the sciatic nerve, except the short head of biceps by the common fibular part. Their tendons form the upper boundaries of the popliteal fossa, and strains are common in sprinting.
+== gastrocnemius
+The superficial muscle of the calf, arising by medial and lateral heads from the femoral condyles and inserting with soleus through the calcaneal tendon. It plantar flexes the foot and flexes the knee, providing the push-off in walking and running. Supplied by the tibial nerve (S1, S2); the ankle jerk tests S1.
+== soleus
+A broad flat muscle deep to gastrocnemius, arising from the back of the tibia, the fibula and a tendinous arch between them, and inserting through the calcaneal tendon. It plantar flexes the foot and, because it does not cross the knee, works in all knee positions; it is the main postural muscle preventing the body from falling forward in standing, and its venous plexus acts as a pump. Supplied by the tibial nerve.
+== calcaneal-tendon
+The thickest and strongest tendon in the body, formed by gastrocnemius and soleus and inserting on the posterior surface of the calcaneus. It transmits the force of plantar flexion. Rupture, often in middle-aged athletes, is felt as a blow to the back of the heel and leaves the patient unable to stand on tiptoe.
+== tibialis-anterior
+The most medial muscle of the front of the leg, from the lateral tibial condyle and upper shaft to the medial cuneiform and first metatarsal. It dorsiflexes and inverts the foot and holds up the medial arch. Supplied by the deep fibular nerve; paralysis causes foot drop.
+== tibialis-posterior
+The deepest muscle of the back of the leg, from the tibia, fibula and interosseous membrane, passing behind the medial malleolus to the navicular and neighbouring tarsals. It inverts and plantar flexes the foot and is the main support of the medial longitudinal arch. Supplied by the tibial nerve.
+== fibularis
+Fibularis (peroneus) longus and brevis lie on the lateral side of the leg and pass behind the lateral malleolus; longus crosses the sole to the medial cuneiform and first metatarsal, brevis inserts on the base of the fifth metatarsal. They evert and plantar flex the foot and support the arches. Fibularis tertius, on the front of the leg, dorsiflexes and everts. Longus and brevis are supplied by the superficial fibular nerve, tertius by the deep fibular nerve.
+== pelvic-floor
+Levator ani (puborectalis, pubococcygeus and iliococcygeus) and coccygeus form the muscular floor of the pelvis, arising from the pubis, the tendinous arch of the obturator fascia and the ischial spine and meeting in the midline. The sling of puborectalis around the anorectal junction maintains continence; the whole floor supports the pelvic viscera and resists rises in abdominal pressure. Supplied by the nerve to levator ani (S3, S4) and the pudendal nerve. Weakness after childbirth leads to prolapse and incontinence.
+== external-anal-sphincter
+A ring of striated muscle surrounding the anal canal below the internal sphincter, under voluntary control. It is supplied by the inferior rectal branch of the pudendal nerve (S2 to S4) and maintains continence, relaxing during defaecation.

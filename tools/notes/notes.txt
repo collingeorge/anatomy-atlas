@@ -1,0 +1,398 @@
+== frontal-bone
+Forms the forehead, the roof of each orbit and the floor of the anterior cranial fossa. It meets the parietal bones at the coronal suture and the nasal bones and maxillae at the root of the nose. The frontal sinuses lie within it above the orbits. In the newborn it is paired; the metopic suture between the halves normally fuses in early childhood.
+== parietal-bone
+Paired, roughly quadrilateral bones forming most of the roof and sides of the cranial vault. They meet each other at the sagittal suture, the frontal bone at the coronal suture and the occipital bone at the lambdoid suture. The inner surface is grooved by the middle meningeal artery, which is at risk in fractures of the thin pterion region anteroinferiorly.
+== temporal-bone
+Houses the middle and inner ear and forms part of the side and base of the skull. Its squamous part contributes to the cranial vault, the petrous part contains the labyrinth and the carotid canal, the mastoid process gives attachment to sternocleidomastoid, and the zygomatic process joins the zygomatic bone. The mandibular fossa receives the head of the mandible at the temporomandibular joint. The facial nerve traverses it in the facial canal and exits at the stylomastoid foramen.
+== occipital-bone
+Forms the back and much of the base of the skull. The foramen magnum transmits the medulla oblongata, the vertebral arteries and the spinal accessory nerves. The occipital condyles on either side of the foramen articulate with the atlas. The external occipital protuberance is palpable in the midline and gives attachment to the ligamentum nuchae.
+== sphenoid-bone
+A single bone at the centre of the skull base, shaped like a bat with a body, lesser and greater wings and pterygoid processes. The body contains the sphenoidal sinuses and carries the sella turcica, in which the pituitary gland sits. The optic canal, superior orbital fissure, and the foramina rotundum, ovale and spinosum pass through it, transmitting the optic nerve, the ocular motor nerves and the divisions of the trigeminal nerve.
+== ethmoid
+A light, cuboidal bone between the orbits at the roof of the nasal cavity. Its cribriform plate transmits the olfactory nerve fibres to the olfactory bulbs, the perpendicular plate forms the upper part of the nasal septum, and the paired labyrinths contain the ethmoidal air cells and bear the superior and middle nasal conchae. The thin lamina papyracea forms most of the medial orbital wall.
+== maxilla
+Paired bones that form the upper jaw, most of the hard palate, the floor of the orbit and the lateral wall of the nasal cavity. Each contains the maxillary sinus, the largest paranasal sinus, and bears the upper teeth in its alveolar process. The infraorbital foramen below the orbit transmits the infraorbital nerve and vessels.
+== mandible
+The lower jaw and the only movable bone of the skull. A horseshoe-shaped body carries the lower teeth and the mental foramen; each ramus rises to a condylar process, which articulates with the temporal bone at the temporomandibular joint, and a coronoid process, to which temporalis attaches. The inferior alveolar nerve runs through the mandibular canal to supply the lower teeth.
+== zygomatic-bone
+The cheekbone, forming the prominence of the cheek, part of the lateral wall and floor of the orbit, and with the temporal bone the zygomatic arch. Masseter arises from its lower border and the arch.
+== nasal-bone
+Small paired bones forming the bridge of the nose. They articulate with the frontal bone above and the maxillae at the sides, and support the nasal cartilages below. They are the most commonly fractured bones of the face.
+== hyoid-bone
+A U-shaped bone in the anterior neck at the level of the third cervical vertebra, suspended by muscles and ligaments and articulating with no other bone. The suprahyoid muscles attach it to the mandible and skull base and the infrahyoid muscles to the sternum, thyroid cartilage and scapula. It supports the tongue and floor of the mouth and is involved in swallowing.
+== atlas
+The first cervical vertebra, a ring without a body or spinous process. Its lateral masses carry concave superior facets for the occipital condyles, permitting nodding, and flat inferior facets for the axis. The anterior arch articulates with the dens of the axis, held by the transverse ligament. The vertebral artery grooves the posterior arch before entering the foramen magnum.
+== axis
+The second cervical vertebra, recognised by the dens (odontoid process) projecting upward from its body to form a pivot within the ring of the atlas. Rotation of the head occurs mainly at the atlanto-axial joints. Fractures of the dens and rupture of the transverse ligament threaten the spinal cord.
+== cervical-vertebra
+The third to seventh cervical vertebrae have small bodies, a triangular vertebral foramen and a transverse foramen in each transverse process for the vertebral artery (the seventh usually transmits only veins). The spinous processes of the third to sixth are typically bifid; the seventh (vertebra prominens) has a long spine that is the first easily palpable in the midline of the neck.
+== thoracic-vertebra
+Twelve vertebrae that articulate with the ribs. Costal facets on the sides of the bodies and on the transverse processes receive the rib heads and tubercles. The bodies are heart-shaped, the vertebral foramen is round and the long spinous processes slope downward, overlapping the vertebra below.
+== lumbar-vertebra
+Five large vertebrae that carry the weight of the trunk. They have massive kidney-shaped bodies, short thick spinous processes and no costal facets or transverse foramina. The spinal cord ends at about the first or second lumbar vertebra; below this the vertebral canal contains the cauda equina, which is why lumbar puncture is performed at the third to fourth or fourth to fifth interspace.
+== intervertebral-disk
+Fibrocartilaginous joints between adjacent vertebral bodies, from the axis to the sacrum. Each has a tough outer anulus fibrosus of concentric lamellae and a gelatinous nucleus pulposus that distributes load. The discs make up about a quarter of the length of the vertebral column. Posterolateral herniation of the nucleus may compress a spinal nerve root.
+== sacrum
+Five fused vertebrae forming the posterior wall of the pelvis. Its upper surface articulates with the fifth lumbar vertebra, its auricular surfaces with the ilia at the sacroiliac joints, and its apex with the coccyx. Four pairs of anterior and posterior sacral foramina transmit the ventral and dorsal rami of the sacral nerves. The sacral canal ends at the sacral hiatus, used for caudal anaesthesia.
+== sternum
+The breastbone: the manubrium, body and xiphoid process. The manubrium articulates with the clavicles and first costal cartilages and meets the body at the sternal angle, a palpable landmark at the level of the second costal cartilage and the fourth to fifth thoracic intervertebral disc. The body receives the second to seventh costal cartilages. The xiphoid process is cartilaginous in youth and ossifies in adult life.
+== rib
+Twelve pairs of curved flat bones forming most of the thoracic cage. Each typical rib has a head that articulates with two vertebral bodies, a neck, a tubercle that articulates with a transverse process, and a shaft with a costal groove that shelters the intercostal vein, artery and nerve. Ribs one to seven reach the sternum by their own costal cartilages, eight to ten join the cartilage above, and eleven and twelve are free.
+== costal-cartilage
+Bars of hyaline cartilage that prolong the ribs forward and give the thoracic wall its elasticity. The first seven reach the sternum directly; the eighth to tenth fuse with the cartilage above to form the costal margin. They calcify progressively with age.
+== clavicle
+The collarbone, an S-shaped strut between the manubrium and the acromion that holds the upper limb clear of the trunk. It is the first bone to begin ossifying and the most commonly fractured long bone, usually at the junction of its middle and lateral thirds. The subclavian vessels and the brachial plexus pass behind its medial half.
+== scapula
+The shoulder blade, a flat triangular bone on the posterolateral thoracic wall over the second to seventh ribs. The spine divides its dorsal surface into supraspinous and infraspinous fossae and continues laterally as the acromion; the coracoid process projects forward; the glenoid cavity articulates with the head of the humerus. Seventeen muscles attach to it.
+== humerus
+The bone of the arm. Its head articulates with the glenoid cavity of the scapula; the anatomical neck, greater and lesser tubercles, and the surgical neck (where the axillary nerve and posterior circumflex humeral vessels lie) are above the shaft. The radial nerve spirals in the groove on the back of the shaft. The distal end bears the capitulum for the radius, the trochlea for the ulna and the medial and lateral epicondyles.
+== radius
+The lateral bone of the forearm. Its small disc-shaped head articulates with the capitulum and the radial notch of the ulna, allowing pronation and supination. The radial tuberosity receives the biceps tendon. The expanded distal end carries the wrist joint and the styloid process; fractures here are common after a fall on the outstretched hand.
+== ulna
+The medial bone of the forearm, larger proximally where the olecranon and coronoid process grip the trochlea of the humerus at the hinge of the elbow. The radial notch receives the head of the radius. Distally the small head and styloid process are separated from the carpus by an articular disc.
+== scaphoid
+The largest bone of the proximal carpal row, lying in the floor of the anatomical snuffbox. It is the most commonly fractured carpal bone; because its blood supply enters distally, fractures of the waist risk avascular necrosis of the proximal fragment.
+== lunate
+The crescent-shaped bone in the middle of the proximal carpal row, articulating with the radius above and the capitate below. It is the carpal bone most often dislocated, usually anteriorly, where it may compress the median nerve in the carpal tunnel.
+== carpal
+The eight carpal bones lie in two rows: scaphoid, lunate, triquetral and pisiform proximally; trapezium, trapezoid, capitate and hamate distally. Together they form an arch whose concavity, roofed by the flexor retinaculum, is the carpal tunnel. The pisiform is a sesamoid bone in the tendon of flexor carpi ulnaris; the hook of the hamate and the tubercles of the scaphoid and trapezium are palpable landmarks.
+== metacarpal
+Five miniature long bones in the palm, numbered from the thumb. Each has a base articulating with the distal carpal row, a shaft and a rounded head forming the knuckle. The first metacarpal has a saddle joint with the trapezium that permits opposition of the thumb.
+== phalanx-hand
+The bones of the fingers: two in the thumb and three in each of the other digits. The proximal and middle phalanges have bases, shafts and heads with trochlear joint surfaces; the distal phalanx ends in a tuft that supports the nail bed.
+== hip-bone
+Formed by the fusion of the ilium, ischium and pubis, which meet in the acetabulum, the cup that receives the head of the femur. The two hip bones meet anteriorly at the pubic symphysis and articulate behind with the sacrum. The obturator foramen below the acetabulum is almost closed by a membrane. The iliac crest, anterior superior iliac spine, ischial tuberosity and pubic tubercle are important surface landmarks.
+== femur
+The longest and strongest bone of the body. The head sits in the acetabulum, joined to the shaft by a neck set at about 125 degrees, a common site of fracture in the elderly. The greater and lesser trochanters receive the gluteal and iliopsoas muscles. The linea aspera runs along the back of the shaft, and the medial and lateral condyles articulate with the tibia and patella at the knee.
+== patella
+The largest sesamoid bone, developed in the tendon of quadriceps femoris in front of the knee. Its posterior surface articulates with the femoral condyles. It increases the lever arm of the quadriceps and protects the front of the joint.
+== tibia
+The shin bone, the weight-bearing bone of the leg. Its expanded upper end carries the medial and lateral condyles, which receive the femoral condyles through the menisci, and the tibial tuberosity for the patellar ligament. The subcutaneous anteromedial surface makes it vulnerable to open fractures. Its lower end forms the medial malleolus and the roof of the ankle joint.
+== fibula
+The slender lateral bone of the leg, which bears little weight but gives attachment to muscles and stabilises the ankle. The head lies below the lateral tibial condyle, with the common fibular nerve winding around the neck, where it is easily injured. The lower end forms the lateral malleolus.
+== talus
+The ankle bone, which transmits the weight of the body from the tibia to the foot. Its trochlea sits in the mortise formed by the tibia and fibula, its head articulates with the navicular, and its body rests on the calcaneus. No muscles attach to it, and much of its surface is articular, so fractures risk avascular necrosis.
+== calcaneus
+The heel bone, the largest tarsal bone. It receives the calcaneal (Achilles) tendon at its posterior tuberosity, supports the talus above, and articulates with the cuboid in front. The sustentaculum tali on its medial side supports the head of the talus. It is the most commonly fractured tarsal bone, typically after a fall from a height.
+== tarsal
+Seven bones form the tarsus: talus, calcaneus, navicular, cuboid and the three cuneiforms. The navicular and the cuneiforms lie in the medial column of the foot, the cuboid in the lateral column. Together with the metatarsals they form the longitudinal and transverse arches of the foot.
+== metatarsal
+Five long bones of the forefoot, numbered from the great toe. The first is short and thick and carries much of the weight in walking; two sesamoid bones lie beneath its head. The base of the fifth projects laterally and is palpable along the lateral border of the foot; it is a frequent fracture site.
+== phalanx-foot
+The bones of the toes: two in the great toe and three in each of the others. They are shorter than those of the fingers, and the middle and distal phalanges of the small toes are often fused.
+== incisor
+The eight chisel-shaped front teeth, two central and two lateral in each jaw, used for cutting food. Each has a single root. The permanent incisors erupt at about six to nine years of age.
+== canine
+The four pointed teeth at the corners of the dental arches, with the longest roots of any teeth. They tear food and guide the jaws in lateral movements. The permanent canines erupt at about nine to twelve years.
+== premolar
+The eight bicuspid teeth between the canines and the molars, two in each quadrant. They have two cusps and usually a single root, and replace the deciduous molars at about ten to twelve years.
+== molar
+The twelve large grinding teeth at the back of the dental arches, three in each quadrant. Upper molars usually have three roots and lower molars two. The first molars erupt at about six years, the second at about twelve, and the third (wisdom teeth), if present, in the late teens or twenties.
+== thyroid-cartilage
+The largest cartilage of the larynx, formed by two laminae that meet in the midline at the laryngeal prominence (Adam's apple), more marked in men. The vocal folds attach to its inner surface. Its superior horns connect to the hyoid bone and its inferior horns articulate with the cricoid cartilage.
+== temporalis
+A fan-shaped muscle of mastication arising from the temporal fossa and inserting by a tendon that passes deep to the zygomatic arch onto the coronoid process of the mandible. Its anterior fibres elevate the mandible and its posterior fibres retract it. Supplied by the deep temporal branches of the mandibular nerve.
+== masseter
+The most powerful muscle of mastication, running from the zygomatic arch to the lateral surface of the ramus and angle of the mandible. Its superficial part passes downward and backward, its deep part more vertically. It elevates the mandible to close the jaw and is easily felt when the teeth are clenched. Supplied by the masseteric nerve from the mandibular division of the trigeminal nerve.
+== lateral-pterygoid
+Two heads arise from the greater wing of the sphenoid and the lateral pterygoid plate and converge on the neck of the mandible and the articular disc of the temporomandibular joint. Acting together the two muscles protrude the mandible and open the mouth; acting alternately they produce the side-to-side movements of chewing. Supplied by the mandibular nerve.
+== medial-pterygoid
+Arises mainly from the medial surface of the lateral pterygoid plate and inserts on the inner surface of the angle of the mandible, mirroring the masseter on the inside of the ramus. It elevates and protrudes the mandible and helps grind from side to side. Supplied by the mandibular nerve.
+== orbicularis-oculi
+The sphincter of the eyelids, lying in the eyelids (palpebral part) and around the orbital margin (orbital part). The palpebral part closes the eye gently in blinking and sleep; the orbital part closes it forcibly. It is supplied by the facial nerve, and its paralysis leaves the eye unprotected.
+== orbicularis-oris
+The sphincter of the mouth, encircling the lips with fibres drawn from the other facial muscles. It closes and protrudes the lips, as in whistling and speech. Supplied by the buccal and mandibular branches of the facial nerve.
+== buccinator
+The muscle of the cheek, running from the maxilla, mandible and pterygomandibular raphe to blend with orbicularis oris. It presses the cheek against the teeth to keep food between the molars and expels air from the mouth. The parotid duct pierces it. Supplied by the buccal branches of the facial nerve.
+== sternocleidomastoid
+The prominent strap of the side of the neck, arising by two heads from the manubrium and the medial clavicle and inserting on the mastoid process and superior nuchal line. One muscle turns the face to the opposite side and tilts the head toward its own shoulder; both together flex the neck. It divides the neck into anterior and posterior triangles. Supplied by the accessory nerve, with proprioceptive fibres from the second and third cervical nerves.
+== platysma
+A thin sheet in the superficial fascia of the neck, arising from the fascia over pectoralis major and deltoid and inserting on the mandible and the skin of the lower face. It tenses the skin of the neck and draws down the corners of the mouth. Supplied by the cervical branch of the facial nerve.
+== scalenes
+Three muscles passing from the transverse processes of the cervical vertebrae to the first two ribs. Scalenus anterior and medius insert on the first rib, with the subclavian artery and the roots of the brachial plexus emerging between them and the subclavian vein in front; scalenus posterior reaches the second rib. They flex the neck laterally and elevate the upper ribs in forced inspiration.
+== trapezius
+A large triangular muscle from the skull, ligamentum nuchae and the spines of all the thoracic vertebrae to the lateral clavicle, acromion and spine of the scapula. Its descending part elevates the shoulder, its transverse part retracts the scapula and its ascending part depresses it; together the upper and lower parts rotate the scapula to raise the arm above the head. Supplied by the accessory nerve.
+== latissimus-dorsi
+The broad muscle of the lower back, arising from the lower thoracic spines, the thoracolumbar fascia, the iliac crest and the lower ribs, and twisting to insert in the floor of the intertubercular groove of the humerus. It extends, adducts and medially rotates the arm, as in climbing and swimming. Supplied by the thoracodorsal nerve.
+== rhomboids
+Rhomboid minor and major pass downward and laterally from the lower cervical and upper thoracic spines to the medial border of the scapula. They retract and elevate the scapula and fix it to the chest wall. Supplied by the dorsal scapular nerve.
+== levator-scapulae
+A strap muscle from the transverse processes of the upper cervical vertebrae to the superior angle of the scapula. It elevates the scapula and helps rotate it downward. Supplied by the dorsal scapular nerve and branches of the third and fourth cervical nerves.
+== erector-spinae
+The great extensor of the back, lying in the groove beside the spinous processes in three longitudinal columns: iliocostalis laterally, longissimus in the middle and spinalis medially, each with lumbar, thoracic, cervical and in some cases capitis parts. Arising from the sacrum, iliac crest and lumbar spines, the columns insert in stepwise fashion on the ribs, transverse processes and skull. Acting together they extend the vertebral column and head; acting on one side they bend it laterally. Supplied segmentally by the dorsal rami of the spinal nerves.
+== multifidus
+Short bundles of the deep back that run from the sacrum, transverse processes and mamillary processes up two to four vertebrae to the spinous processes above. It stabilises the vertebrae and contributes to extension and rotation. Supplied by the dorsal rami.
+== deltoid
+The thick triangular muscle that rounds the shoulder, arising from the lateral clavicle, acromion and scapular spine and inserting on the deltoid tuberosity of the humerus. Its acromial part abducts the arm beyond the first fifteen degrees, the clavicular part flexes and medially rotates, and the spinal part extends and laterally rotates. Supplied by the axillary nerve, which may be injured in shoulder dislocation and fractures of the surgical neck.
+== pectoralis-major
+The large fan-shaped muscle of the chest. Its clavicular part arises from the medial clavicle, its sternocostal part from the sternum and upper six costal cartilages, and its abdominal part from the aponeurosis of external oblique; the fibres converge on the lateral lip of the intertubercular groove of the humerus. It adducts and medially rotates the arm, the clavicular part flexing and the sternocostal part extending it from the raised position. Supplied by the medial and lateral pectoral nerves.
+== pectoralis-minor
+A thin triangular muscle deep to pectoralis major, from the third to fifth ribs to the coracoid process. It draws the scapula forward and downward and steadies it. The axillary artery is described in three parts by its relationship to this muscle. Supplied by the medial pectoral nerve.
+== serratus-anterior
+Arises by fleshy digitations from the upper eight or nine ribs on the side of the chest and passes backward to the medial border of the scapula. It protracts the scapula, as in punching, and its lower fibres rotate the scapula upward to raise the arm above the head. Paralysis of its nerve, the long thoracic, produces a winged scapula.
+== rotator-cuff
+Supraspinatus, infraspinatus and teres minor pass from the scapula to the greater tubercle of the humerus, and subscapularis to the lesser tubercle. Their tendons blend with the capsule of the shoulder joint and hold the humeral head in the shallow glenoid cavity. Supraspinatus begins abduction, infraspinatus and teres minor rotate the arm laterally, and subscapularis rotates it medially. The supraspinatus tendon is the most frequently torn.
+== teres-major
+A thick muscle from the inferior angle of the scapula to the medial lip of the intertubercular groove of the humerus. It adducts and medially rotates the arm and extends it from the flexed position, working with latissimus dorsi. Supplied by the lower subscapular nerve.
+== biceps-brachii
+The long head arises from the supraglenoid tubercle inside the shoulder joint and the short head from the coracoid process; the two bellies unite and insert on the radial tuberosity and, by the bicipital aponeurosis, into the deep fascia of the forearm. It is a powerful supinator of the forearm and a flexor of the elbow, and the long head helps stabilise the shoulder. Supplied by the musculocutaneous nerve (C5, C6); its tendon reflex tests the C5 and C6 segments.
+== triceps-brachii
+The only muscle of the back of the arm. The long head arises from the infraglenoid tubercle, the lateral and medial heads from the back of the humerus above and below the radial groove; all three insert on the olecranon. It is the principal extensor of the elbow. Supplied by the radial nerve (C7, C8); its tendon reflex tests C7.
+== brachialis
+Lies deep to biceps, arising from the lower half of the front of the humerus and inserting on the coronoid process and tuberosity of the ulna. It is the main flexor of the elbow in all positions of the forearm. Supplied mainly by the musculocutaneous nerve, with a contribution from the radial nerve.
+== brachioradialis
+Arises from the lateral supracondylar ridge of the humerus and inserts just above the radial styloid, forming the lateral border of the cubital fossa. It flexes the elbow, most effectively with the forearm midway between pronation and supination. Although a flexor it is supplied by the radial nerve, and its reflex tests the C6 segment.
+== forearm-flexors
+The flexor muscles of the forearm arise mainly from the common flexor origin on the medial epicondyle of the humerus. The superficial group (pronator teres, flexor carpi radialis, palmaris longus, flexor carpi ulnaris) and the intermediate flexor digitorum superficialis flex the wrist and fingers and pronate the forearm; the deep group (flexor digitorum profundus, flexor pollicis longus, pronator quadratus) flexes the terminal phalanges and pronates. All are supplied by the median nerve except flexor carpi ulnaris and the ulnar half of flexor digitorum profundus, which are supplied by the ulnar nerve.
+== forearm-extensors
+The extensor muscles of the forearm arise mainly from the lateral epicondyle (common extensor origin) and the back of the radius and ulna. The superficial group (brachioradialis, extensor carpi radialis longus and brevis, extensor digitorum, extensor digiti minimi, extensor carpi ulnaris, anconeus) extends the wrist and fingers; the deep group (supinator, abductor pollicis longus, extensor pollicis brevis and longus, extensor indicis) supinates and moves the thumb and index finger. All are supplied by the radial nerve or its posterior interosseous branch. Overuse of the common extensor origin produces tennis elbow.
+== intercostals
+Three layers of muscle fill each intercostal space. The external intercostals run downward and forward and elevate the ribs in inspiration; the internal intercostals run downward and backward and depress the ribs in forced expiration; the innermost layer is incomplete. The intercostal vein, artery and nerve run between the internal and innermost layers along the lower border of the rib above, so a needle is passed just above a rib to avoid them.
+== diaphragm
+The dome-shaped musculotendinous sheet separating the thorax from the abdomen and the principal muscle of breathing. Its fibres arise from the xiphoid process, the lower six costal cartilages and the lumbar vertebrae by two crura, and converge on a central tendon. The inferior vena cava passes through the tendon at the level of the eighth thoracic vertebra, the oesophagus through the muscle at the tenth and the aorta behind it at the twelfth. Supplied by the phrenic nerves (C3 to C5); contraction flattens the domes and enlarges the thorax.
+== rectus-abdominis
+A long strap muscle running from the pubic crest and symphysis to the fifth to seventh costal cartilages and xiphoid process, enclosed in the rectus sheath and interrupted by three or more tendinous intersections that produce the "six-pack". It flexes the trunk, compresses the abdomen and stabilises the pelvis. Supplied by the lower six thoracic nerves.
+== obliques
+External oblique, the outermost flat muscle of the abdominal wall, runs downward and forward from the lower eight ribs to the iliac crest and the linea alba; its lower border is thickened as the inguinal ligament. Internal oblique lies beneath it with fibres running upward and forward from the thoracolumbar fascia, iliac crest and inguinal ligament. Together they compress the abdomen, flex and rotate the trunk, and their aponeuroses form the rectus sheath. Supplied by the lower thoracic and first lumbar nerves.
+== transversus-abdominis
+The deepest of the flat abdominal muscles, with horizontal fibres from the lower costal cartilages, thoracolumbar fascia, iliac crest and inguinal ligament to the linea alba. It acts like a corset, compressing the abdominal contents and supporting the lumbar spine. Its lower fibres join those of internal oblique to form the conjoint tendon behind the superficial inguinal ring.
+== linea-alba
+The midline tendinous raphe of the anterior abdominal wall, formed by the interlacing aponeuroses of the flat abdominal muscles, extending from the xiphoid process to the pubic symphysis. It is relatively bloodless and is used for midline surgical incisions. The umbilicus lies within it.
+== quadratus-lumborum
+A quadrilateral muscle of the posterior abdominal wall between the twelfth rib, the lumbar transverse processes and the iliac crest. It bends the trunk to its own side, fixes the twelfth rib during inspiration and helps extend the lumbar spine. Supplied by the twelfth thoracic and upper lumbar nerves.
+== psoas-major
+A long fusiform muscle arising from the sides of the twelfth thoracic and all the lumbar vertebrae and their discs, running down the posterior abdominal wall and beneath the inguinal ligament to the lesser trochanter, where it joins iliacus as the iliopsoas tendon. It is the chief flexor of the hip and, with the thigh fixed, flexes the trunk. Supplied by the lumbar plexus (L1 to L3). An abscess from the lumbar spine may track along its sheath to the groin.
+== iliacus
+A triangular muscle filling the iliac fossa and joining psoas major to insert on the lesser trochanter. With psoas it forms iliopsoas, the most powerful flexor of the hip. Supplied by the femoral nerve.
+== gluteus-maximus
+The largest and most superficial gluteal muscle, from the ilium behind the posterior gluteal line, the sacrum and the sacrotuberous ligament to the iliotibial tract and the gluteal tuberosity of the femur. It extends and laterally rotates the thigh and is used chiefly in climbing stairs, rising from sitting and running rather than ordinary walking. Supplied by the inferior gluteal nerve. Intramuscular injections are given in its upper outer quadrant to avoid the sciatic nerve.
+== gluteus-medius-minimus
+Fan-shaped muscles from the outer surface of the ilium to the greater trochanter, lying deep to gluteus maximus. They abduct the thigh and, more importantly, hold the pelvis level when the opposite foot is lifted in walking. Weakness, as after injury to their nerve, the superior gluteal, causes the pelvis to sag to the unsupported side (Trendelenburg sign).
+== piriformis
+Arises from the front of the sacrum, leaves the pelvis through the greater sciatic foramen and inserts on the greater trochanter. It laterally rotates and abducts the thigh. It is the key landmark of the gluteal region: the superior gluteal vessels and nerve emerge above it and the inferior gluteal vessels and nerve, the sciatic nerve and the pudendal nerve below it.
+== tensor-fasciae-latae
+A short muscle arising from the anterior iliac crest and anterior superior iliac spine and inserting into the iliotibial tract. It tenses the fascia lata, steadies the extended knee and assists in flexion, abduction and medial rotation of the hip. Supplied by the superior gluteal nerve.
+== iliotibial-tract
+A thickened band of the fascia lata along the lateral thigh, from the iliac tubercle to the lateral condyle of the tibia. It receives the insertions of tensor fasciae latae and most of gluteus maximus and braces the knee when standing. Friction over the lateral femoral condyle causes pain in runners.
+== quadriceps
+The great extensor of the knee, in four parts: rectus femoris from the ilium, and vastus lateralis, vastus medialis and vastus intermedius from the shaft of the femur. All insert through the patella and the patellar ligament on the tibial tuberosity. Rectus femoris also flexes the hip. Supplied by the femoral nerve (L2 to L4); the knee jerk tests L3 and L4.
+== sartorius
+The longest muscle in the body, a narrow strap running obliquely from the anterior superior iliac spine across the front of the thigh to the medial surface of the tibia. It flexes, abducts and laterally rotates the hip and flexes the knee, the combination used to sit cross-legged. It forms the lateral boundary of the femoral triangle. Supplied by the femoral nerve.
+== adductors
+The muscles of the medial thigh: adductor longus, brevis and magnus, gracilis and pectineus, arising from the pubis and ischium and inserting along the linea aspera of the femur (gracilis on the tibia). They adduct the thigh and help stabilise the pelvis in walking. Most are supplied by the obturator nerve; pectineus by the femoral nerve and the hamstring part of adductor magnus by the sciatic. The femoral vessels pass through the adductor hiatus in adductor magnus to reach the popliteal fossa.
+== hamstrings
+Biceps femoris, semitendinosus and semimembranosus arise from the ischial tuberosity (the short head of biceps from the femur) and cross both the hip and the knee, inserting on the fibula and tibia. They extend the hip and flex the knee. Supplied by the tibial part of the sciatic nerve, except the short head of biceps by the common fibular part. Their tendons form the upper boundaries of the popliteal fossa, and strains are common in sprinting.
+== gastrocnemius
+The superficial muscle of the calf, arising by medial and lateral heads from the femoral condyles and inserting with soleus through the calcaneal tendon. It plantar flexes the foot and flexes the knee, providing the push-off in walking and running. Supplied by the tibial nerve (S1, S2); the ankle jerk tests S1.
+== soleus
+A broad flat muscle deep to gastrocnemius, arising from the back of the tibia, the fibula and a tendinous arch between them, and inserting through the calcaneal tendon. It plantar flexes the foot and, because it does not cross the knee, works in all knee positions; it is the main postural muscle preventing the body from falling forward in standing, and its venous plexus acts as a pump. Supplied by the tibial nerve.
+== calcaneal-tendon
+The thickest and strongest tendon in the body, formed by gastrocnemius and soleus and inserting on the posterior surface of the calcaneus. It transmits the force of plantar flexion. Rupture, often in middle-aged athletes, is felt as a blow to the back of the heel and leaves the patient unable to stand on tiptoe.
+== tibialis-anterior
+The most medial muscle of the front of the leg, from the lateral tibial condyle and upper shaft to the medial cuneiform and first metatarsal. It dorsiflexes and inverts the foot and holds up the medial arch. Supplied by the deep fibular nerve; paralysis causes foot drop.
+== tibialis-posterior
+The deepest muscle of the back of the leg, from the tibia, fibula and interosseous membrane, passing behind the medial malleolus to the navicular and neighbouring tarsals. It inverts and plantar flexes the foot and is the main support of the medial longitudinal arch. Supplied by the tibial nerve.
+== fibularis
+Fibularis (peroneus) longus and brevis lie on the lateral side of the leg and pass behind the lateral malleolus; longus crosses the sole to the medial cuneiform and first metatarsal, brevis inserts on the base of the fifth metatarsal. They evert and plantar flex the foot and support the arches. Fibularis tertius, on the front of the leg, dorsiflexes and everts. Longus and brevis are supplied by the superficial fibular nerve, tertius by the deep fibular nerve.
+== pelvic-floor
+Levator ani (puborectalis, pubococcygeus and iliococcygeus) and coccygeus form the muscular floor of the pelvis, arising from the pubis, the tendinous arch of the obturator fascia and the ischial spine and meeting in the midline. The sling of puborectalis around the anorectal junction maintains continence; the whole floor supports the pelvic viscera and resists rises in abdominal pressure. Supplied by the nerve to levator ani (S3, S4) and the pudendal nerve. Weakness after childbirth leads to prolapse and incontinence.
+== external-anal-sphincter
+A ring of striated muscle surrounding the anal canal below the internal sphincter, under voluntary control. It is supplied by the inferior rectal branch of the pudendal nerve (S2 to S4) and maintains continence, relaxing during defaecation.
+== heart
+A four-chambered muscular pump in the middle mediastinum, enclosed in the pericardium, about the size of a closed fist. The right atrium receives venous blood from the venae cavae and passes it through the tricuspid valve to the right ventricle, which pumps it to the lungs; the left atrium receives oxygenated blood from the pulmonary veins and passes it through the mitral valve to the thick-walled left ventricle, which pumps it into the aorta. The apex lies in the fifth left intercostal space in the midclavicular line. The wall has three layers: epicardium, myocardium and endocardium.
+== mitral-valve
+The left atrioventricular valve, with two cusps (anterior and posterior) anchored by chordae tendineae to the papillary muscles of the left ventricle. It closes at the start of ventricular systole, producing the first heart sound, and is best heard at the apex. Rheumatic disease and prolapse are its common disorders.
+== tricuspid-valve
+The right atrioventricular valve, with three cusps attached by chordae tendineae to the papillary muscles of the right ventricle. It prevents regurgitation into the right atrium during ventricular systole and is heard at the lower left sternal edge.
+== pulmonary-valve
+Three semilunar cusps at the origin of the pulmonary trunk from the right ventricle. It opens in systole and closes in diastole, its closure contributing to the second heart sound. It is heard in the second left intercostal space.
+== papillary-muscles
+Conical projections of ventricular myocardium whose apices give rise to the chordae tendineae of the atrioventricular valves. By contracting with the ventricle they hold the cusps closed and prevent them from everting into the atria. Rupture after myocardial infarction causes acute valve regurgitation.
+== thoracic-aorta
+The great artery leaves the left ventricle as the ascending aorta, which gives off the coronary arteries, arches backward over the left main bronchus as the arch of the aorta, giving off the brachiocephalic trunk and the left common carotid and left subclavian arteries, and descends on the left of the vertebral column as the descending thoracic aorta to pass through the diaphragm at the twelfth thoracic vertebra. The arch begins and ends at the level of the sternal angle.
+== brachiocephalic-artery
+The first and largest branch of the arch of the aorta, ascending behind the manubrium to divide behind the right sternoclavicular joint into the right common carotid and right subclavian arteries. There is no corresponding vessel on the left.
+== common-carotid
+The right arises from the brachiocephalic trunk and the left directly from the aortic arch. Each ascends in the carotid sheath with the internal jugular vein and vagus nerve and divides at the upper border of the thyroid cartilage into the external carotid, which supplies the face and neck, and the internal carotid, which supplies the brain and eye. The pulse is felt beside the larynx, and the carotid sinus at the bifurcation monitors blood pressure.
+== subclavian-artery
+The right arises from the brachiocephalic trunk and the left from the aortic arch. Each arches over the first rib between scalenus anterior and medius, grooving the rib, and becomes the axillary artery at the outer border of the rib. Branches include the vertebral artery to the brain, the internal thoracic artery to the chest wall and the thyrocervical trunk.
+== coronary-arteries
+The right and left coronary arteries arise from the aortic sinuses just above the aortic valve. The left trunk divides into the anterior interventricular (left anterior descending) and circumflex branches; the right runs in the atrioventricular groove giving a marginal branch and, in most people, the posterior interventricular branch. They fill mainly in diastole. Occlusion of a branch causes myocardial infarction in the territory it supplies.
+== coronary-sinus
+The main vein of the heart, lying in the posterior atrioventricular groove and opening into the right atrium between the inferior vena cava and the tricuspid valve. It receives the great, middle and small cardiac veins.
+== pulmonary-artery
+The pulmonary trunk arises from the right ventricle and divides beneath the arch of the aorta into right and left pulmonary arteries, which carry deoxygenated blood to the lungs. The left artery is connected to the aortic arch by the ligamentum arteriosum, the remnant of the fetal ductus arteriosus. Emboli from the leg veins lodge in its branches.
+== pulmonary-vein
+Usually four veins, two from each lung, carry oxygenated blood from the lungs to the left atrium. They have no valves. Their openings in the atrium are a common source of the electrical activity that triggers atrial fibrillation.
+== superior-vena-cava
+Formed behind the first right costal cartilage by the union of the two brachiocephalic veins, it descends to enter the right atrium at the third costal cartilage, receiving the azygos vein. It drains the head, neck, upper limbs and chest wall. Obstruction by a mediastinal tumour causes facial swelling and distended neck veins.
+== inferior-vena-cava
+The largest vein, formed by the union of the common iliac veins at the fifth lumbar vertebra. It ascends to the right of the aorta, receives the renal and hepatic veins, pierces the central tendon of the diaphragm at the eighth thoracic vertebra and opens into the right atrium. It drains the lower limbs, pelvis and abdomen.
+== brachiocephalic-vein
+Each is formed behind the sternoclavicular joint by the union of the internal jugular and subclavian veins. The left is longer and crosses the midline behind the manubrium to join the right and form the superior vena cava. They receive the vertebral, internal thoracic and inferior thyroid veins.
+== internal-jugular
+The chief vein of the head and neck, beginning at the jugular foramen as the continuation of the sigmoid sinus and descending in the carotid sheath lateral to the carotid arteries to join the subclavian vein. Its pulsation reflects right atrial pressure and is used to estimate the jugular venous pressure. It is a common site for central venous catheterisation.
+== subclavian-vein
+The continuation of the axillary vein from the outer border of the first rib, passing in front of scalenus anterior to join the internal jugular vein behind the sternoclavicular joint. The thoracic duct opens at the left junction. It is often used for central venous lines, with the risk of pneumothorax.
+== celiac-artery
+A short wide trunk from the front of the aorta just below the diaphragm, at the twelfth thoracic vertebra, dividing into the left gastric, splenic and common hepatic arteries. It supplies the foregut: stomach, lower oesophagus, proximal duodenum, liver, gallbladder, pancreas and spleen.
+== superior-mesenteric-artery
+Arises from the aorta at the first lumbar vertebra, just below the coeliac trunk, and passes down behind the neck of the pancreas and in front of the third part of the duodenum into the mesentery. It supplies the midgut: the small intestine from the lower duodenum to the proximal two thirds of the transverse colon, through the jejunal, ileal, ileocolic, right colic and middle colic branches. Acute occlusion causes bowel infarction.
+== inferior-mesenteric-artery
+Arises from the aorta at the third lumbar vertebra and supplies the hindgut: the distal transverse colon, descending and sigmoid colon and upper rectum, through the left colic, sigmoid and superior rectal arteries. Its anastomosis with the superior mesenteric artery along the colon (the marginal artery) is weakest at the splenic flexure.
+== splenic-artery
+The largest branch of the coeliac trunk, running a tortuous course along the upper border of the pancreas to the hilum of the spleen. It gives pancreatic branches, short gastric arteries and the left gastro-omental artery before dividing into splenic branches.
+== hepatic-artery
+The common hepatic artery runs from the coeliac trunk to the right, gives off the gastroduodenal and right gastric arteries and continues as the hepatic artery proper in the free edge of the lesser omentum to the porta hepatis, where it divides into right and left hepatic arteries. It supplies about a quarter of the liver's blood, the rest arriving through the portal vein.
+== gastric-artery
+The left gastric artery, from the coeliac trunk, and the right gastric, from the hepatic artery, anastomose along the lesser curvature of the stomach. The left gastric also sends branches to the lower oesophagus. Erosion of these arteries by an ulcer of the lesser curvature causes serious bleeding.
+== renal-artery
+Large paired branches of the aorta at the level of the first to second lumbar vertebrae, the right passing behind the inferior vena cava. Each divides near the hilum into segmental end arteries. The kidneys receive about a fifth of the cardiac output. Narrowing of a renal artery causes hypertension.
+== renal-vein
+Each emerges from the hilum in front of the artery and drains into the inferior vena cava. The left is longer, crosses in front of the aorta beneath the superior mesenteric artery, and receives the left suprarenal and left gonadal veins; a left-sided varicocele may reflect its obstruction.
+== splenic-vein
+Runs from the hilum of the spleen behind the pancreas, receiving the inferior mesenteric vein, and joins the superior mesenteric vein behind the neck of the pancreas to form the portal vein. Thrombosis, often from pancreatitis, causes gastric varices.
+== mesenteric-veins
+The superior mesenteric vein accompanies its artery in the mesentery, draining the small intestine and right colon, and joins the splenic vein behind the neck of the pancreas to form the hepatic portal vein, which carries nutrient-rich blood to the liver.
+== iliac-arteries
+The aorta divides at the fourth lumbar vertebra into the common iliac arteries, each of which divides in front of the sacroiliac joint into the external iliac, which runs along the pelvic brim and becomes the femoral artery beneath the inguinal ligament, and the internal iliac, which supplies the pelvic viscera, perineum and gluteal region. Atheroma at the bifurcation causes claudication of the buttock and thigh.
+== iliac-veins
+The external iliac vein continues the femoral vein above the inguinal ligament and joins the internal iliac vein, which drains the pelvis, to form the common iliac vein; the two common iliac veins unite behind the right common iliac artery at the fifth lumbar vertebra to form the inferior vena cava. The left common iliac vein is compressed by the right common iliac artery, predisposing to left-sided deep vein thrombosis.
+== trachea
+A fibrocartilaginous tube about 10 to 12 centimetres long, held open by fifteen to twenty C-shaped cartilages with the gap closed posteriorly by the trachealis muscle against the oesophagus. It begins below the cricoid cartilage at the sixth cervical vertebra and divides at the sternal angle into the two main bronchi. The isthmus of the thyroid gland crosses its second to fourth rings, the site of tracheostomy.
+== bronchus
+The trachea divides into the right and left main bronchi at the carina. The right main bronchus is wider, shorter and more vertical, so inhaled foreign bodies lodge there more often. Each main bronchus divides into lobar bronchi (three on the right, two on the left) and then segmental bronchi, one for each bronchopulmonary segment. Cartilage plates keep them open; smooth muscle in their walls narrows them in asthma.
+== lung
+The paired organs of gas exchange, each enclosed in its pleural sac. The right lung has three lobes separated by the oblique and horizontal fissures; the left has two lobes and a cardiac notch, with the lingula hanging below it. Each lung is divided into bronchopulmonary segments, each with its own segmental bronchus and artery, which allows segmental resection. The hilum transmits the main bronchus, pulmonary artery and veins, bronchial vessels, nerves and lymphatics.
+== esophagus
+A muscular tube about 25 centimetres long from the pharynx at the sixth cervical vertebra, behind the trachea and left atrium, through the diaphragm at the tenth thoracic vertebra to the stomach. It is narrowed at its origin, where the aortic arch and left main bronchus cross it, and at the diaphragm, sites where swallowed objects stick. Its upper third is striated muscle and the lower third smooth. The lower end is a common site of varices in portal hypertension and of reflux disease.
+== stomach
+A J-shaped dilatation of the gut in the left upper abdomen, between the oesophagus at the cardia and the duodenum at the pylorus, with a fundus, body and pyloric part and lesser and greater curvatures. Its rugose mucosa secretes acid, pepsinogen and intrinsic factor and its three muscle layers churn food into chyme. It is supplied by all three branches of the coeliac trunk and lies in front of the pancreas, spleen and left kidney.
+== duodenum
+The first and widest part of the small intestine, about 25 centimetres long, curving in a C around the head of the pancreas and mostly retroperitoneal. The bile and pancreatic ducts open into its second part at the major duodenal papilla. The first part is the usual site of duodenal ulcer, which may erode the gastroduodenal artery behind it. The duodenum ends at the duodenojejunal flexure, fixed by the suspensory muscle (ligament of Treitz).
+== jejunum
+The proximal two fifths of the small intestine beyond the duodenum, lying mostly in the upper left abdomen. Compared with the ileum it has a thicker wall, taller circular folds, a redder colour and fewer arterial arcades with longer straight vessels. Most absorption of nutrients occurs here.
+== ileum
+The distal three fifths of the small intestine, lying mainly in the lower right abdomen and pelvis and ending at the ileocaecal valve. Its wall is thinner than the jejunum's, with more arterial arcades, more fat in the mesentery and aggregated lymphoid nodules (Peyer's patches). The terminal ileum absorbs vitamin B12 and bile salts and is the commonest site of Crohn's disease.
+== colon
+The large intestine from the caecum to the rectum, about 1.5 metres long: ascending, transverse, descending and sigmoid parts around the margins of the abdomen. It is recognised by its three longitudinal muscle bands (taeniae coli), sacculations (haustra) and fatty appendices epiploicae. It absorbs water and electrolytes and stores faeces. The ascending and descending parts are retroperitoneal; the transverse and sigmoid parts hang on mesenteries.
+== taeniae
+Three ribbon-like bands of longitudinal muscle on the colon and caecum, named for their relations: mesocolic, omental and free. They are shorter than the bowel they lie on, which puckers the wall into haustra, and they converge on the base of the appendix, a guide to finding it at operation.
+== appendix
+A blind-ended tube arising from the posteromedial wall of the caecum below the ileocaecal valve, usually 6 to 10 centimetres long and most often lying behind the caecum. Its position is marked on the surface by McBurney's point, a third of the way from the anterior superior iliac spine to the umbilicus. Its wall is rich in lymphoid tissue. Appendicitis is the commonest cause of acute abdominal surgery.
+== rectum
+The last 12 to 15 centimetres of the large intestine, beginning in front of the third sacral vertebra and following the curve of the sacrum to the anal canal. It has no taeniae, haustra or mesentery, and its lower part dilates as the ampulla to store faeces. The upper third is covered by peritoneum in front and at the sides. It is examined by digital palpation and is a frequent site of carcinoma.
+== liver
+The largest gland, weighing about 1.5 kilograms, in the right upper abdomen beneath the diaphragm and protected by the ribs. It has right and left anatomical lobes, with the caudate and quadrate lobes on the visceral surface, and eight functional segments defined by the branching of the portal vein and hepatic artery. It receives blood from the hepatic artery and portal vein and drains through the hepatic veins into the inferior vena cava. It makes bile and plasma proteins, stores glycogen and metabolises drugs and toxins.
+== gallbladder
+A pear-shaped sac on the visceral surface of the liver, holding 30 to 50 millilitres of bile, which it concentrates and discharges into the duodenum through the cystic and common bile ducts in response to fat in a meal. Its fundus projects below the liver margin at the tip of the ninth costal cartilage. Gallstones are common and may obstruct the cystic duct, causing cholecystitis.
+== pancreas
+A soft lobulated retroperitoneal gland lying across the posterior abdominal wall at the level of the first and second lumbar vertebrae, with its head in the curve of the duodenum, its neck over the superior mesenteric vessels, and its body and tail reaching the hilum of the spleen. Its exocrine acini secrete digestive enzymes into the pancreatic duct, and the islets of Langerhans secrete insulin and glucagon into the blood. Carcinoma of the head obstructs the bile duct and causes painless jaundice.
+== pancreatic-duct
+The main duct runs the length of the gland from tail to head, collecting from the lobules, and joins the common bile duct at the hepatopancreatic ampulla to open on the major duodenal papilla, guarded by the sphincter of Oddi. An accessory duct often opens separately above it. A gallstone impacted at the ampulla can cause pancreatitis.
+== kidney
+Paired retroperitoneal organs on the posterior abdominal wall from the twelfth thoracic to the third lumbar vertebra, the right lying lower because of the liver. Each has a cortex and medullary pyramids whose papillae drain into minor and major calyces and the renal pelvis, which narrows to the ureter at the hilum. The kidneys filter the plasma to form urine, regulate blood pressure, salt and water balance, and produce erythropoietin and active vitamin D. Each is capped by a suprarenal gland.
+== ureter
+A muscular tube about 25 centimetres long carrying urine from the renal pelvis to the bladder, running down over psoas major, crossing the bifurcation of the common iliac artery at the pelvic brim and passing obliquely through the bladder wall. It is narrowest at the pelviureteric junction, the pelvic brim and the bladder wall, where stones lodge, producing loin-to-groin pain.
+== urinary-bladder
+A hollow muscular reservoir in the pelvis behind the pubic symphysis, rising into the abdomen as it fills. The detrusor muscle expels urine; the trigone, between the two ureteric openings and the internal urethral orifice, is smooth and sensitive. It holds about 400 to 500 millilitres comfortably. Emptying is controlled by parasympathetic nerves from the second to fourth sacral segments and the voluntary external urethral sphincter.
+== urethra
+The tube conveying urine from the bladder to the exterior, about 20 centimetres long in the male, where it has prostatic, membranous and spongy parts and also carries semen, and about 4 centimetres in the female. The external sphincter of striated muscle surrounds the membranous part. Enlargement of the prostate obstructs the male urethra.
+== prostate
+A fibromuscular gland about the size of a chestnut surrounding the first part of the male urethra below the bladder, in front of the rectum, through which it can be palpated. It secretes a component of semen, and the ejaculatory ducts pass through it to open into the urethra. Benign enlargement of its transitional zone obstructs urination in older men; carcinoma arises mainly in its peripheral zone.
+== testis
+The paired male gonads, each about 4 to 5 centimetres long, suspended in the scrotum by the spermatic cord. They produce spermatozoa in the seminiferous tubules and testosterone in the interstitial cells. They develop on the posterior abdominal wall and descend through the inguinal canal before birth, taking their blood supply from the abdominal aorta and draining lymph to the para-aortic nodes. Torsion of the spermatic cord is a surgical emergency.
+== epididymis
+A tightly coiled tube about 6 metres long packed into a comma-shaped body along the posterior border of the testis, with a head, body and tail. Spermatozoa mature and are stored here before passing into the deferent duct. It is a common site of infection.
+== deferent-duct
+A thick-walled muscular tube (vas deferens) carrying spermatozoa from the tail of the epididymis through the spermatic cord and inguinal canal, over the pelvic brim and behind the bladder, where it joins the duct of the seminal vesicle to form the ejaculatory duct. Its firm cord-like feel in the scrotum allows vasectomy under local anaesthesia.
+== seminal-vesicle
+Paired coiled glands about 5 centimetres long behind the bladder and above the prostate, each joining the deferent duct to form an ejaculatory duct. They secrete the alkaline, fructose-rich fluid that makes up most of the volume of semen.
+== penis
+Composed of three cylinders of erectile tissue: the paired corpora cavernosa on the dorsum and the corpus spongiosum below, which surrounds the urethra and expands at the tip as the glans. Erection follows parasympathetic dilatation of the arteries filling the cavernous spaces. The glans is covered by the prepuce (foreskin) unless circumcised.
+== adrenal-gland
+Paired endocrine glands capping the upper poles of the kidneys, the right pyramidal and the left crescentic. The cortex secretes aldosterone, cortisol and androgens under control of the pituitary; the medulla, derived from neural crest, secretes adrenaline and noradrenaline in response to sympathetic stimulation. They are drained by a single suprarenal vein on each side.
+== pituitary-gland
+The master endocrine gland, about the size of a pea, lying in the sella turcica of the sphenoid bone and connected to the hypothalamus by a stalk. The anterior lobe secretes growth hormone, prolactin, and the thyroid-, adrenal- and gonad-stimulating hormones under hypothalamic control; the posterior lobe releases oxytocin and vasopressin made in the hypothalamus. The optic chiasm lies just above it, so tumours cause loss of the temporal visual fields.
+== pineal-body
+A small cone-shaped gland projecting from the back of the third ventricle above the superior colliculi. It secretes melatonin in response to darkness and helps regulate circadian rhythms. It often calcifies in adults and so is visible on skull radiographs as a midline marker.
+== thymus
+A bilobed lymphoid organ in the anterior mediastinum behind the manubrium, large in childhood and replaced by fat after puberty. Lymphocytes from the bone marrow mature here into T cells and learn to tolerate the body's own tissues. It is often enlarged or tumorous in myasthenia gravis.
+== spleen
+A soft purple organ about the size of a fist in the left upper abdomen beneath the diaphragm, against the ninth to eleventh ribs, behind the stomach and above the left kidney. It filters the blood, removing old red cells, and is a major site of immune response; in the fetus it forms blood cells. It is normally not palpable and must enlarge to about twice its size to be felt below the costal margin. Being friable and vascular it is easily ruptured by blunt trauma.
+== cerebellum
+The "little brain" in the posterior cranial fossa behind the pons and medulla, connected to the brainstem by three pairs of peduncles. It has two hemispheres and a midline vermis, and its cortex is thrown into fine parallel folia. It coordinates movement, maintains posture and balance and refines motor learning; damage causes ataxia, intention tremor and nystagmus on the same side as the lesion.
+== medulla-oblongata
+The lowest part of the brainstem, continuous with the spinal cord at the foramen magnum. On its front the pyramids carry the corticospinal tracts, which cross in the decussation at its lower end; the olives lie beside them. It contains the centres that control breathing, heart rate and blood pressure and the nuclei of the ninth to twelfth cranial nerves. Compression here is rapidly fatal.
+== pons
+The bulging middle part of the brainstem between the midbrain and the medulla, linked to the cerebellum by the middle cerebellar peduncles. Its basal part carries descending motor fibres and the pontine nuclei that relay cortical signals to the cerebellum; the tegmentum contains the nuclei of the fifth to eighth cranial nerves and the pontine respiratory centres.
+== midbrain
+The short upper part of the brainstem connecting the pons and cerebellum to the forebrain, passing through the tentorial notch. The cerebral peduncles in front carry descending fibres; the tectum behind bears the superior colliculi for visual reflexes and the inferior colliculi for hearing; the tegmentum contains the red nucleus, the substantia nigra, whose degeneration causes Parkinson's disease, and the nuclei of the oculomotor and trochlear nerves. The cerebral aqueduct runs through it.
+== thalamus
+Paired egg-shaped masses of grey matter on either side of the third ventricle, forming the major relay station of the brain. All sensory pathways except smell synapse here before reaching the cerebral cortex, and its nuclei also link the basal ganglia and cerebellum to the motor cortex and take part in consciousness and attention. A small stroke here can abolish sensation on the opposite side of the body.
+== hypothalamus
+A small region forming the floor and lower walls of the third ventricle below the thalamus, including the mammillary bodies, tuber cinereum and infundibulum that leads to the pituitary. Despite its size it regulates body temperature, hunger, thirst, sleep, the autonomic nervous system and the endocrine system through its control of the pituitary gland.
+== corpus-callosum
+The largest bundle of nerve fibres in the brain, a thick arched plate of white matter in the floor of the longitudinal fissure that connects corresponding areas of the two cerebral hemispheres. Its parts are the rostrum, genu, body and splenium. Surgical division, sometimes done for severe epilepsy, produces the "split-brain" syndrome.
+== hippocampus
+A curved ridge of grey matter in the floor of the inferior horn of the lateral ventricle in the medial temporal lobe, named for its resemblance to a seahorse. Together with the neighbouring entorhinal cortex it is essential for forming new memories and for spatial navigation. It is damaged early in Alzheimer's disease and is a common origin of temporal lobe epilepsy.
+== amygdala
+An almond-shaped mass of grey matter in the anterior medial temporal lobe, in front of the hippocampus. It attaches emotional significance to experiences, especially fear, and drives the autonomic and behavioural responses to threat. It is part of the limbic system.
+== caudate-nucleus
+A C-shaped nucleus of grey matter that follows the curve of the lateral ventricle, with a large head bulging into the frontal horn, a body and a tail that ends near the amygdala. With the putamen it forms the striatum, the input part of the basal ganglia, which helps select and initiate movements. It shrinks in Huntington's disease.
+== putamen
+The outer part of the lentiform nucleus, lying lateral to the globus pallidus and separated from the caudate nucleus by the internal capsule except at the front. It forms with the caudate the striatum, receiving input from the motor cortex and dopamine from the substantia nigra, and is involved in the control of movement and habit learning.
+== globus-pallidus
+The inner, paler part of the lentiform nucleus, medial to the putamen and lateral to the internal capsule, divided into external and internal segments. It is the main output nucleus of the basal ganglia, inhibiting the thalamus; its activity is altered in Parkinson's disease and it is a target for deep brain stimulation.
+== precentral-gyrus
+The gyrus in front of the central sulcus, forming the primary motor cortex. Its large pyramidal cells give rise to the corticospinal and corticobulbar tracts that control voluntary movement of the opposite side of the body, mapped upside down with the leg at the top near the midline and the face at the bottom. A stroke here causes contralateral weakness.
+== postcentral-gyrus
+The gyrus behind the central sulcus, forming the primary somatosensory cortex. It receives touch, pressure, pain, temperature and position sense from the opposite half of the body through the thalamus, laid out as a sensory homunculus with the hands and face disproportionately large.
+== frontal-gyri
+The superior, middle and inferior frontal gyri lie in front of the precentral gyrus on the lateral surface of the frontal lobe. They contain the premotor and prefrontal cortex, concerned with planning movement, judgement, personality, working memory and social behaviour. The posterior part of the inferior frontal gyrus on the dominant (usually left) side is Broca's area, needed for producing speech.
+== temporal-gyri
+The superior, middle and inferior temporal gyri run horizontally on the lateral surface of the temporal lobe. The superior gyrus contains the primary auditory cortex, and its posterior part on the dominant side is Wernicke's area, needed for understanding language. The middle and inferior gyri contribute to recognising objects and faces and to memory.
+== parietal-lobe
+The parietal lobe lies behind the central sulcus and above the lateral fissure. Beyond the postcentral gyrus, the superior parietal lobule integrates sensory information for spatial awareness and the supramarginal and angular gyri of the inferior lobule take part in language, reading and calculation. Damage to the right side causes neglect of the left half of space.
+== occipital-lobe
+The most posterior lobe of the cerebrum, behind the parieto-occipital sulcus. The primary visual cortex lies along the calcarine sulcus on its medial surface and receives the visual pathway from the lateral geniculate body, the upper half of the visual field being represented below the sulcus and the lower half above. Surrounding visual association areas interpret colour, movement and form. Damage causes blindness in the opposite half of the visual field.
+== insula
+A lobe of cerebral cortex buried in the depth of the lateral fissure and covered by the opercula of the frontal, parietal and temporal lobes. It receives taste and visceral sensation and takes part in awareness of bodily states, pain and emotion. The middle cerebral artery runs across it.
+== cingulate-gyrus
+An arched gyrus on the medial surface of the hemisphere immediately above the corpus callosum, part of the limbic system. Its anterior part is involved in emotion, motivation and the response to pain; its posterior part in memory and spatial orientation.
+== parahippocampal-gyrus
+The gyrus on the medial surface of the temporal lobe adjacent to the hippocampus, ending in front as the hooked uncus. It contains the entorhinal cortex, the main gateway between the neocortex and the hippocampus, and is one of the first regions to show change in Alzheimer's disease. The uncus may herniate through the tentorial notch when intracranial pressure rises.
+== fornix
+A C-shaped bundle of white matter that carries the main output of the hippocampus. Its two crura arise from the hippocampi, join as the body beneath the corpus callosum, and separate as the columns that descend to the mammillary bodies; the fibres crossing between the crura form the commissure. It is part of the memory circuit, and its damage causes amnesia.
+== septum-pellucidum
+A thin double membrane of grey and white matter stretched between the corpus callosum above and the fornix below, separating the frontal horns of the two lateral ventricles. Its absence or a cavity within it may be seen on brain imaging.
+== optic-nerve
+The second cranial nerve, carrying about a million axons from the retinal ganglion cells through the optic canal to the optic chiasm. It is really a tract of the central nervous system, surrounded by meninges and cerebrospinal fluid, so raised intracranial pressure causes swelling of its head, seen as papilloedema. Damage causes blindness in that eye.
+== optic-chiasm
+The X-shaped junction of the two optic nerves lying above the pituitary gland and in front of the hypothalamus. Fibres from the nasal half of each retina, which see the temporal visual field, cross here to the opposite side, so each optic tract carries the opposite half of the visual field. Compression by a pituitary tumour produces bitemporal hemianopia.
+== optic-tract
+Runs from the optic chiasm around the cerebral peduncle to the lateral geniculate body, carrying fibres from the temporal half of the same retina and the nasal half of the opposite retina, which together see the opposite half of the visual field. Some fibres leave for the superior colliculus and pretectal area for reflex eye movements and the pupillary light reflex.
+== lateral-ventricle
+The largest of the brain's fluid-filled cavities, one in each cerebral hemisphere, C-shaped with a frontal horn, body, posterior horn and inferior (temporal) horn. Choroid plexus in its floor produces most of the cerebrospinal fluid, which drains through the interventricular foramen into the third ventricle. Enlargement is the usual sign of hydrocephalus.
+== third-ventricle
+A narrow midline slit between the two thalami, with the hypothalamus in its floor. It receives cerebrospinal fluid from the lateral ventricles through the interventricular foramina and drains through the cerebral aqueduct into the fourth ventricle. The pineal body projects from its posterior wall.
+== fourth-ventricle
+A tent-shaped cavity between the pons and medulla in front and the cerebellum behind, continuous above with the cerebral aqueduct and below with the central canal of the spinal cord. Cerebrospinal fluid leaves the ventricular system here through the median and two lateral apertures into the subarachnoid space. Obstruction of these openings causes hydrocephalus.
+== cerebral-aqueduct
+A narrow channel about 1.5 centimetres long through the midbrain connecting the third and fourth ventricles, surrounded by periaqueductal grey matter. It is the narrowest part of the ventricular system and a common site of obstruction causing hydrocephalus.
+== internal-capsule
+A broad band of white matter between the thalamus and caudate nucleus medially and the lentiform nucleus laterally, carrying almost all the fibres passing between the cerebral cortex and the brainstem and spinal cord. It has an anterior limb, a genu and a posterior limb, in which the corticospinal fibres lie. Its small perforating arteries are prone to rupture in hypertension, and a stroke here causes paralysis of the opposite side of the body.
+== colliculi
+Four rounded elevations on the back of the midbrain. The superior colliculi receive visual input and direct the eyes and head toward sudden stimuli; the inferior colliculi relay auditory information from the brainstem to the medial geniculate body and the auditory cortex.
+== geniculate
+Two small swellings on the back of each thalamus. The lateral geniculate body receives the optic tract and relays visual information to the occipital cortex; the medial geniculate body receives the auditory pathway from the inferior colliculus and relays it to the auditory cortex in the temporal lobe.
+== mammillary-body
+Paired pea-sized swellings on the under surface of the hypothalamus behind the pituitary stalk, receiving the fornix from the hippocampus and projecting to the thalamus. They are part of the memory circuit and are damaged in the thiamine deficiency of Wernicke's encephalopathy and Korsakoff's syndrome.
+== choroid-plexus
+Tufts of capillaries covered by secretory ependymal cells projecting into the lateral, third and fourth ventricles. They produce about half a litre of cerebrospinal fluid a day by filtering and modifying plasma, the fluid circulating through the ventricles and subarachnoid space before being absorbed into the venous sinuses.
+== eyeball
+A sphere about 24 millimetres in diameter in the orbit, with three coats: the fibrous sclera and transparent cornea outside, the vascular choroid, ciliary body and iris in the middle, and the light-sensitive retina inside. The cornea and lens focus light onto the retina; the iris adjusts the pupil; the ciliary muscle changes the shape of the lens for near vision. The optic nerve leaves at the back, slightly medial to the centre.
+== ear
+The organ of hearing and balance. The external ear (auricle and canal) collects sound and leads it to the tympanic membrane; the middle ear, an air-filled cavity in the temporal bone connected to the pharynx by the auditory tube, transmits vibration through the malleus, incus and stapes to the oval window; the inner ear contains the cochlea for hearing and the vestibule and semicircular canals for balance, supplied by the vestibulocochlear nerve.
+== skin
+The largest organ of the body, about 1.5 to 2 square metres in an adult. The epidermis is a keratinised stratified squamous epithelium that renews itself from its basal layer and contains melanocytes; the dermis beneath is a tough layer of collagen and elastin carrying blood vessels, nerves, sweat and sebaceous glands and hair follicles; subcutaneous fat lies below. It protects against injury, infection and water loss, regulates temperature, senses touch, pain and temperature, and synthesises vitamin D.

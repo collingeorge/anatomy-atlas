@@ -1,0 +1,2727 @@
+{
+ "Abdominal Muscles": {
+  "ui": "D000009",
+  "heading": "Abdominal Muscles",
+  "scope": "Muscles forming the ABDOMINAL WALL including RECTUS ABDOMINIS; ABDOMINAL OBLIQUE MUSCLES, transversus abdominis, pyramidalis muscles and quadratus abdominis.",
+  "entry": [
+   "Abdominal Muscle",
+   "Muscle, Abdominal",
+   "Muscles, Abdominal",
+   "Transversus Abdominis",
+   "Transverse Abdominal",
+   "Abdominals, Transverse",
+   "Abdominal, Transverse"
+  ],
+  "tree": [
+   "A02.633.567.050"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Abdominal Oblique Muscles": {
+  "ui": "D000071596",
+  "heading": "Abdominal Oblique Muscles",
+  "scope": "Muscles of the anterolateral abdominal wall consisting of the external oblique and the internal oblique muscles. The external abdominal oblique muscle fibers extend from lower thoracic ribs to the linea alba and the iliac crest. The internal abdominal oblique extend superomedially beneath the external oblique muscles.",
+  "entry": [
+   "Abdominal Oblique Muscle",
+   "Muscle, Abdominal Oblique",
+   "Muscles, Abdominal Oblique",
+   "Oblique Muscles, Abdominal",
+   "External Abdominal Oblique Muscle",
+   "External Oblique Muscle",
+   "External Oblique Muscles"
+  ],
+  "tree": [
+   "A02.633.567.050.375"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Abdominal Wall": {
+  "ui": "D034861",
+  "heading": "Abdominal Wall",
+  "scope": "The outer margins of the ABDOMEN, extending from the osteocartilaginous thoracic cage to the PELVIS. Though its major part is muscular, the abdominal wall consists of at least seven layers: the SKIN, subcutaneous fat, deep FASCIA; ABDOMINAL MUSCLES, transversalis fascia, extraperitoneal fat, and the parietal PERITONEUM.",
+  "entry": [
+   "Wall, Abdominal"
+  ],
+  "tree": [
+   "A01.923.047.050",
+   "A01.923.112.125"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Achilles Tendon": {
+  "ui": "D000125",
+  "heading": "Achilles Tendon",
+  "scope": "Tendon that connects the muscles in the back of the calf to the HEEL BONE.",
+  "entry": [
+   "Tendon, Achilles",
+   "Tendo Calcaneus",
+   "Calcaneal Tendon",
+   "Calcaneal Tendons",
+   "Tendon, Calcaneal",
+   "Tendons, Calcaneal"
+  ],
+  "tree": [
+   "A02.880.176"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Adrenal Glands": {
+  "ui": "D000311",
+  "heading": "Adrenal Glands",
+  "scope": "A pair of glands located at the cranial pole of each of the two KIDNEYS. Each adrenal gland is composed of two distinct endocrine tissues with separate embryonic origins, the ADRENAL CORTEX producing STEROIDS and the ADRENAL MEDULLA producing NEUROTRANSMITTERS.",
+  "entry": [
+   "Adrenal Gland",
+   "Gland, Adrenal",
+   "Glands, Adrenal"
+  ],
+  "tree": [
+   "A06.300.071"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Amygdala": {
+  "ui": "D000679",
+  "heading": "Amygdala",
+  "scope": "Almond-shaped group of basal nuclei anterior to the INFERIOR HORN OF THE LATERAL VENTRICLE of the TEMPORAL LOBE. The amygdala is part of the limbic system.",
+  "entry": [
+   "Amygdaloid Body",
+   "Amygdaloid Bodies",
+   "Amygdaloid Nuclear Complex",
+   "Amygdaloid Nuclear Complices",
+   "Complex, Amygdaloid Nuclear",
+   "Complices, Amygdaloid Nuclear",
+   "Nuclear Complex, Amygdaloid"
+  ],
+  "tree": [
+   "A08.186.211.180.090",
+   "A08.186.211.200.885.287.249.152"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Anal Canal": {
+  "ui": "D001003",
+  "heading": "Anal Canal",
+  "scope": "The terminal segment of the LARGE INTESTINE, beginning from the ampulla of the RECTUM and ending at the anus.",
+  "entry": [
+   "Anal Sphincter",
+   "Anal Sphincters",
+   "Sphincter, Anal",
+   "Sphincters, Anal",
+   "Anal Gland, Human",
+   "Human Anal Gland",
+   "Human Anal Glands"
+  ],
+  "tree": [
+   "A03.556.124.526.070",
+   "A03.556.249.249.070"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Aorta, Thoracic": {
+  "ui": "D001013",
+  "heading": "Aorta, Thoracic",
+  "scope": "The portion of the descending aorta proceeding from the arch of the aorta and extending to the DIAPHRAGM, eventually connecting to the ABDOMINAL AORTA.",
+  "entry": [
+   "Thoracic Aorta",
+   "Ascending Aorta",
+   "Ascending Aortas",
+   "Aorta, Ascending",
+   "Aortic Arch",
+   "Arch, Aortic",
+   "Arch of the Aorta"
+  ],
+  "tree": [
+   "A07.015.114.056.372"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Appendix": {
+  "ui": "D001065",
+  "heading": "Appendix",
+  "scope": "A worm-like blind tube extension from the CECUM.",
+  "entry": [
+   "Vermiform Appendix",
+   "Appendix, Vermiform"
+  ],
+  "tree": [
+   "A03.556.124.526.209.290",
+   "A03.556.249.249.209.290"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Arm": {
+  "ui": "D001132",
+  "heading": "Arm",
+  "scope": "The superior part of the upper extremity between the SHOULDER and the ELBOW.",
+  "entry": [
+   "Arms",
+   "Upper Arm",
+   "Arms, Upper",
+   "Arm, Upper",
+   "Upper Arms",
+   "Brachium",
+   "Brachiums"
+  ],
+  "tree": [
+   "A01.378.800.075"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Axis, Cervical Vertebra": {
+  "ui": "D001368",
+  "heading": "Axis, Cervical Vertebra",
+  "scope": "The second cervical vertebra.",
+  "entry": [
+   "Cervical Vertebra Axis",
+   "Vertebra Axis, Cervical",
+   "C2 Vertebra",
+   "C2 Vertebras",
+   "Epistropheus",
+   "Os Odontoideum"
+  ],
+  "tree": [
+   "A02.835.232.834.151.383"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Bicuspid": {
+  "ui": "D001641",
+  "heading": "Bicuspid",
+  "scope": "One of the eight permanent teeth, two on either side in each jaw, between the canines (CUSPID) and the molars (MOLAR), serving for grinding and crushing food. The upper have two cusps (bicuspid) but the lower have one to three. (Jablonski, Dictionary of Dentistry, 1992, p822)",
+  "entry": [
+   "Bicuspids",
+   "Premolar",
+   "Premolars"
+  ],
+  "tree": [
+   "A14.549.167.860.150"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Brachiocephalic Trunk": {
+  "ui": "D016122",
+  "heading": "Brachiocephalic Trunk",
+  "scope": "The first and largest artery branching from the aortic arch. It distributes blood to the right side of the head and neck and to the right arm.",
+  "entry": [
+   "Brachiocephalic Trunks",
+   "Trunk, Brachiocephalic",
+   "Trunks, Brachiocephalic",
+   "Innominate Artery",
+   "Arteries, Innominate",
+   "Artery, Innominate",
+   "Innominate Arteries"
+  ],
+  "tree": [
+   "A07.015.114.145"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Brachiocephalic Veins": {
+  "ui": "D016121",
+  "heading": "Brachiocephalic Veins",
+  "scope": "Large veins on either side of the root of the neck formed by the junction of the internal jugular and subclavian veins. They drain blood from the head, neck, and upper extremities, and unite to form the superior vena cava.",
+  "entry": [
+   "Brachiocephalic Vein",
+   "Vein, Brachiocephalic",
+   "Veins, Brachiocephalic",
+   "Innominate Veins",
+   "Innominate Vein",
+   "Vein, Innominate",
+   "Veins, Innominate"
+  ],
+  "tree": [
+   "A07.015.908.130"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Bronchi": {
+  "ui": "D001980",
+  "heading": "Bronchi",
+  "scope": "The larger air passages of the lungs arising from the terminal bifurcation of the TRACHEA. They include the largest two primary bronchi which branch out into secondary bronchi, and tertiary bronchi which extend into BRONCHIOLES and PULMONARY ALVEOLI.",
+  "entry": [
+   "Bronchus",
+   "Primary Bronchi",
+   "Bronchi, Primary",
+   "Bronchus, Primary",
+   "Primary Bronchus",
+   "Secondary Bronchi",
+   "Bronchi, Secondary"
+  ],
+  "tree": [
+   "A04.411.125"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Buttocks": {
+  "ui": "D002081",
+  "heading": "Buttocks",
+  "scope": "Either of two fleshy protuberances at the lower posterior section of the trunk or HIP in humans and primate on which a person or animal sits, consisting of gluteal MUSCLES and fat.",
+  "entry": [
+   "Buttock",
+   "Gluteal Region",
+   "Gluteal Regions",
+   "Region, Gluteal",
+   "Regions, Gluteal"
+  ],
+  "tree": [
+   "A01.378.610.100"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Calcaneus": {
+  "ui": "D002111",
+  "heading": "Calcaneus",
+  "scope": "The largest of the TARSAL BONES which is situated at the lower and back part of the FOOT, forming the HEEL.",
+  "entry": [
+   "Heel Bone",
+   "Bone, Heel"
+  ],
+  "tree": [
+   "A02.835.232.043.300.710.300"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Carotid Artery, Common": {
+  "ui": "D017536",
+  "heading": "Carotid Artery, Common",
+  "scope": "The two principal arteries supplying the structures of the head and neck. They ascend in the neck, one on each side, and at the level of the upper border of the thyroid cartilage, each divides into two branches, the external (CAROTID ARTERY, EXTERNAL) and internal (CAROTID ARTERY, INTERNAL) carotid arteries.",
+  "entry": [
+   "Arteries, Common Carotid",
+   "Artery, Common Carotid",
+   "Carotid Arteries, Common",
+   "Common Carotid Arteries",
+   "Common Carotid Artery"
+  ],
+  "tree": [
+   "A07.015.114.186.200"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Carpal Bones": {
+  "ui": "D002348",
+  "heading": "Carpal Bones",
+  "scope": "The eight bones of the wrist: SCAPHOID BONE; LUNATE BONE; TRIQUETRUM BONE; PISIFORM BONE; TRAPEZIUM BONE; TRAPEZOID BONE; CAPITATE BONE; and HAMATE BONE.",
+  "entry": [
+   "Bone, Carpal",
+   "Bones, Carpal",
+   "Carpal Bone"
+  ],
+  "tree": [
+   "A02.835.232.087.319.150"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Caudate Nucleus": {
+  "ui": "D002421",
+  "heading": "Caudate Nucleus",
+  "scope": "Elongated gray mass of the neostriatum located adjacent to the lateral ventricle of the brain.",
+  "entry": [
+   "Nucleus, Caudate",
+   "Caudatus",
+   "Nucleus Caudatus",
+   "Caudatus, Nucleus"
+  ],
+  "tree": [
+   "A08.186.211.200.885.287.249.487.550.184"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Celiac Artery": {
+  "ui": "D002445",
+  "heading": "Celiac Artery",
+  "scope": "The arterial trunk that arises from the abdominal aorta and after a short course divides into the left gastric, common hepatic and splenic arteries.",
+  "entry": [
+   "Arteries, Celiac",
+   "Artery, Celiac",
+   "Celiac Arteries"
+  ],
+  "tree": [
+   "A07.015.114.207"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Cerebellum": {
+  "ui": "D002531",
+  "heading": "Cerebellum",
+  "scope": "The part of brain that lies behind the BRAIN STEM in the posterior base of skull (CRANIAL FOSSA, POSTERIOR). It is also known as the little brain with convolutions similar to those of CEREBRAL CORTEX, inner white matter, and deep cerebellar nuclei. Its function is to coordinate voluntary movements, maintain balance, and learn motor skills.",
+  "entry": [
+   "Cerebellums",
+   "Parencephalon",
+   "Parencephalons",
+   "Corpus Cerebelli",
+   "Cerebella"
+  ],
+  "tree": [
+   "A08.186.211.132.810.428.200"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Cerebral Aqueduct": {
+  "ui": "D002535",
+  "heading": "Cerebral Aqueduct",
+  "scope": "Narrow channel in the MESENCEPHALON that connects the third and fourth CEREBRAL VENTRICLES.",
+  "entry": [
+   "Aqueduct, Cerebral",
+   "Aqueducts, Cerebral",
+   "Cerebral Aqueducts",
+   "Aqueduct of Sylvius",
+   "Sylvius Aqueduct",
+   "Aqueductus Cerebri",
+   "Aqueductus Cerebrus"
+  ],
+  "tree": [
+   "A08.186.211.132.659.413.875.187",
+   "A08.186.211.140.187"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Cervical Atlas": {
+  "ui": "D001270",
+  "heading": "Cervical Atlas",
+  "scope": "The first cervical vertebra.",
+  "entry": [
+   "C1 Vertebra",
+   "C1 Vertebras",
+   "Vertebra, C1",
+   "Vertebras, C1",
+   "Atlas, Cervical",
+   "Arcuate Foramen",
+   "Ponticulus Posterior of the Atlas"
+  ],
+  "tree": [
+   "A02.835.232.834.151.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Cervical Vertebrae": {
+  "ui": "D002574",
+  "heading": "Cervical Vertebrae",
+  "scope": "The first seven VERTEBRAE of the SPINAL COLUMN, which correspond to the VERTEBRAE of the NECK.",
+  "entry": [
+   "Vertebrae, Cervical",
+   "Cervical Spine",
+   "Cervical Spines",
+   "Spine, Cervical"
+  ],
+  "tree": [
+   "A02.835.232.834.151"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Choroid Plexus": {
+  "ui": "D002831",
+  "heading": "Choroid Plexus",
+  "scope": "A villous structure of tangled masses of BLOOD VESSELS contained within the third, lateral, and fourth ventricles of the BRAIN. It regulates part of the production and composition of CEREBROSPINAL FLUID.",
+  "entry": [
+   "Plexus, Choroid",
+   "Chorioid Plexus",
+   "Plexus, Chorioid",
+   "Plexus Choroideus",
+   "Choroideus, Plexus"
+  ],
+  "tree": [
+   "A08.186.211.140.298"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Clavicle": {
+  "ui": "D002968",
+  "heading": "Clavicle",
+  "scope": "A bone on the ventral side of the shoulder girdle, which in humans is commonly called the collar bone.",
+  "entry": [
+   "Clavicles",
+   "Collar Bone",
+   "Bone, Collar",
+   "Bones, Collar",
+   "Collar Bones"
+  ],
+  "tree": [
+   "A02.835.232.087.227"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Colon": {
+  "ui": "D003106",
+  "heading": "Colon",
+  "scope": "The segment of LARGE INTESTINE between the CECUM and the RECTUM. It includes the ASCENDING COLON; the TRANSVERSE COLON; the DESCENDING COLON; and the SIGMOID COLON.",
+  "entry": [
+   "Appendix Epiploica",
+   "Omental Appendices",
+   "Appendices, Omental",
+   "Omental Appendix",
+   "Appendix, Omental",
+   "Taenia Coli"
+  ],
+  "tree": [
+   "A03.556.124.526.356",
+   "A03.556.249.249.356"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Coronary Sinus": {
+  "ui": "D054326",
+  "heading": "Coronary Sinus",
+  "scope": "A short vein that collects about two thirds of the venous blood from the MYOCARDIUM and drains into the RIGHT ATRIUM. Coronary sinus, normally located between the LEFT ATRIUM and LEFT VENTRICLE on the posterior surface of the heart, can serve as an anatomical reference for cardiac procedures.",
+  "entry": [
+   "Sinus, Coronary"
+  ],
+  "tree": [
+   "A07.015.908.194.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Coronary Vessels": {
+  "ui": "D003331",
+  "heading": "Coronary Vessels",
+  "scope": "The veins and arteries of the HEART.",
+  "entry": [
+   "Coronary Vessel",
+   "Vessel, Coronary",
+   "Vessels, Coronary",
+   "Coronary Arteries",
+   "Arteries, Coronary",
+   "Artery, Coronary",
+   "Coronary Artery"
+  ],
+  "tree": [
+   "A07.015.114.269",
+   "A07.015.908.194"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Corpus Callosum": {
+  "ui": "D003337",
+  "heading": "Corpus Callosum",
+  "scope": "Broad plate of dense myelinated fibers that reciprocally interconnect regions of the cortex in all lobes with corresponding regions of the opposite hemisphere. The corpus callosum is located deep in the longitudinal fissure.",
+  "entry": [
+   "Callosum, Corpus",
+   "Callosums, Corpus",
+   "Corpus Callosums",
+   "Interhemispheric Commissure",
+   "Commissure, Interhemispheric",
+   "Commissures, Interhemispheric",
+   "Interhemispheric Commissures"
+  ],
+  "tree": [
+   "A08.186.211.200.885.800.750"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Costal Cartilage": {
+  "ui": "D066186",
+  "heading": "Costal Cartilage",
+  "scope": "Bars of HYALINE CARTILAGE extending from the anterior ends of the upper RIBS. They attach to the STERNUM directly or indirectly by connecting to upper costal cartilage that attaches to the STERNUM. Costal cartilages extend the ribs anteriorly and contribute to the enhanced elasticity of the THORACIC WALL.",
+  "entry": [
+   "Cartilage, Costal",
+   "Cartilages, Costal",
+   "Costal Cartilages",
+   "Sternal Cartilage",
+   "Cartilages, Sternal",
+   "Cartilage, Sternal",
+   "Sternal Cartilages"
+  ],
+  "tree": [
+   "A02.165.407.325"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Cuspid": {
+  "ui": "D003481",
+  "heading": "Cuspid",
+  "scope": "The third tooth to the left and to the right of the midline of either jaw, situated between the second INCISOR and the premolar teeth (BICUSPID). (Jablonski, Dictionary of Dentistry, 1992, p817)",
+  "entry": [
+   "Cuspids",
+   "Canine Teeth",
+   "Teeth, Canine",
+   "Canine Tooth",
+   "Tooth, Canine"
+  ],
+  "tree": [
+   "A14.549.167.860.200"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Deltoid Muscle": {
+  "ui": "D057645",
+  "heading": "Deltoid Muscle",
+  "scope": "Thick triangular muscle in the SHOULDER whose function is to abduct, flex, and extend the arm. It is a common site of INTRAMUSCULAR INJECTIONS.",
+  "entry": [
+   "Deltoid Muscles",
+   "Muscle, Deltoid",
+   "Muscles, Deltoid"
+  ],
+  "tree": [
+   "A02.633.567.300"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Diaphragm": {
+  "ui": "D003964",
+  "heading": "Diaphragm",
+  "scope": "The musculofibrous partition that separates the THORACIC CAVITY from the ABDOMINAL CAVITY. Contraction of the diaphragm increases the volume of the thoracic cavity aiding INHALATION.",
+  "entry": [
+   "Diaphragms",
+   "Respiratory Diaphragm",
+   "Diaphragm, Respiratory",
+   "Diaphragms, Respiratory",
+   "Respiratory Diaphragms"
+  ],
+  "tree": [
+   "A01.923.112.250",
+   "A02.633.567.900.300"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Duodenum": {
+  "ui": "D004386",
+  "heading": "Duodenum",
+  "scope": "The shortest and widest portion of the SMALL INTESTINE adjacent to the PYLORUS of the STOMACH. It is named for having the length equal to about the width of 12 fingers.",
+  "entry": [
+   "Duodenums"
+  ],
+  "tree": [
+   "A03.556.124.684.124",
+   "A03.556.875.249"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Ear": {
+  "ui": "D004423",
+  "heading": "Ear",
+  "scope": "The hearing and equilibrium system of the body. It consists of three parts: the EXTERNAL EAR, the MIDDLE EAR, and the INNER EAR. Sound waves are transmitted through this organ where vibration is transduced to nerve signals that pass through the ACOUSTIC NERVE to the CENTRAL NERVOUS SYSTEM. The inner ear also contains the vestibular organ that maintains equilibrium by transducing signals to the VESTIBULAR NERVE.",
+  "entry": [
+   "Ears",
+   "Vestibulocochlear Apparatus",
+   "Apparatus, Vestibulocochlear",
+   "Vestibulocochlear System",
+   "System, Vestibulocochlear"
+  ],
+  "tree": [
+   "A01.456.313",
+   "A09.246"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Epididymis": {
+  "ui": "D004822",
+  "heading": "Epididymis",
+  "scope": "The convoluted cordlike structure attached to the posterior of the TESTIS. Epididymis consists of the head (caput), the body (corpus), and the tail (cauda). A network of ducts leaving the testis joins into a common epididymal tubule proper which provides the transport, storage, and maturation of SPERMATOZOA.",
+  "entry": [],
+  "tree": [
+   "A05.360.444.371"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Esophagus": {
+  "ui": "D004947",
+  "heading": "Esophagus",
+  "scope": "The muscular membranous segment between the PHARYNX and the STOMACH in the UPPER GASTROINTESTINAL TRACT.",
+  "entry": [],
+  "tree": [
+   "A03.556.875.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Ethmoid Bone": {
+  "ui": "D005004",
+  "heading": "Ethmoid Bone",
+  "scope": "A light and spongy (pneumatized) bone that lies between the orbital part of FRONTAL BONE and the anterior of SPHENOID BONE. Ethmoid bone separates the ORBIT from the ETHMOID SINUS. It consists of a horizontal plate, a perpendicular plate, and two lateral labyrinths.",
+  "entry": [
+   "Bone, Ethmoid",
+   "Bones, Ethmoid",
+   "Ethmoid Bones",
+   "Horizontal Plate of Ethmoid Bone",
+   "Cribriform Plate",
+   "Cribriform Plates",
+   "Plate, Cribriform"
+  ],
+  "tree": [
+   "A02.835.232.781.292"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Eye": {
+  "ui": "D005123",
+  "heading": "Eye",
+  "scope": "The organ of sight constituting a pair of globular organs made up of a three-layered roughly spherical structure specialized for receiving and responding to light.",
+  "entry": [
+   "Eyes"
+  ],
+  "tree": [
+   "A01.456.505.420",
+   "A09.371"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Facial Muscles": {
+  "ui": "D005152",
+  "heading": "Facial Muscles",
+  "scope": "Muscles of facial expression or mimetic muscles that include the numerous muscles supplied by the facial nerve that are attached to and move the skin of the face. (From Stedman, 25th ed)",
+  "entry": [
+   "Facial Muscle",
+   "Muscle, Facial",
+   "Muscles, Facial",
+   "Mimetic Muscles",
+   "Mimetic Muscle",
+   "Muscle, Mimetic",
+   "Muscles, Mimetic"
+  ],
+  "tree": [
+   "A02.633.567.400",
+   "A14.363"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Fascia Lata": {
+  "ui": "D005206",
+  "heading": "Fascia Lata",
+  "scope": "CONNECTIVE TISSUE of the anterior compartment of the THIGH that has its origins on the anterior aspect of the iliac crest and anterior superior iliac spine, and its insertion point on the iliotibial tract. It plays a role in medial rotation of the THIGH, steadying the trunk, and in KNEE extension.",
+  "entry": [
+   "Fascia Latas",
+   "Lata, Fascia",
+   "Latas, Fascia"
+  ],
+  "tree": [
+   "A02.340.424",
+   "A10.165.425.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Femur": {
+  "ui": "D005269",
+  "heading": "Femur",
+  "scope": "The longest and largest bone of the skeleton, it is situated between the hip and the knee.",
+  "entry": [
+   "Femurs",
+   "Trochanter",
+   "Trochanters",
+   "Greater Trochanter",
+   "Greater Trochanters",
+   "Trochanter, Greater",
+   "Trochanters, Greater"
+  ],
+  "tree": [
+   "A02.835.232.043.150"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Fibula": {
+  "ui": "D005360",
+  "heading": "Fibula",
+  "scope": "The bone of the lower leg lateral to and smaller than the tibia. In proportion to its length, it is the most slender of the long bones.",
+  "entry": [
+   "Fibulas"
+  ],
+  "tree": [
+   "A02.835.232.043.650.321"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Finger Phalanges": {
+  "ui": "D050278",
+  "heading": "Finger Phalanges",
+  "scope": "Bones that make up the SKELETON of the FINGERS, consisting of two for the THUMB, and three for each of the other fingers.",
+  "entry": [
+   "Phalanges, Finger",
+   "Finger Bones",
+   "Bones, Finger",
+   "Phalanges of Fingers",
+   "Bones of Fingers",
+   "Fingers Bones"
+  ],
+  "tree": [
+   "A02.835.232.087.319.350"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Forearm": {
+  "ui": "D005542",
+  "heading": "Forearm",
+  "scope": "Part of the upper extremity in humans and primates extending from the ELBOW to the WRIST.",
+  "entry": [
+   "Forearms",
+   "Antebrachium",
+   "Antebrachiums"
+  ],
+  "tree": [
+   "A01.378.800.585"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Fornix, Brain": {
+  "ui": "D020712",
+  "heading": "Fornix, Brain",
+  "scope": "Heavily myelinated fiber bundle of the TELENCEPHALON projecting from the hippocampal formation to the HYPOTHALAMUS. Some authorities consider the fornix part of the LIMBIC SYSTEM. The fimbria starts as a flattened band of axons arising from the subiculum and HIPPOCAMPUS, which then thickens to form the fornix.",
+  "entry": [
+   "Brain Fornices",
+   "Brain Fornix",
+   "Fornices, Brain",
+   "Fornix (Brain)",
+   "Fornices (Brain)",
+   "Fimbria of Hippocampus",
+   "Hippocampus Fimbria"
+  ],
+  "tree": [
+   "A08.186.211.180.405.600",
+   "A08.186.211.200.885.287.500.345.600"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Fourth Ventricle": {
+  "ui": "D020546",
+  "heading": "Fourth Ventricle",
+  "scope": "An irregularly shaped cavity in the RHOMBENCEPHALON, located between the MEDULLA OBLONGATA; the PONS; and the isthmus in front, and the CEREBELLUM behind. It is continuous with the central canal of the cord below and with the CEREBRAL AQUEDUCT above, and through its lateral and median apertures it communicates with the SUBARACHNOID SPACE.",
+  "entry": [
+   "Fourth Ventricles",
+   "Ventricle, Fourth",
+   "Ventricles, Fourth",
+   "4th Ventricle",
+   "4th Ventricles",
+   "Ventricle, 4th",
+   "Ventricles, 4th"
+  ],
+  "tree": [
+   "A08.186.211.140.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Frontal Bone": {
+  "ui": "D005624",
+  "heading": "Frontal Bone",
+  "scope": "The bone that forms the frontal aspect of the skull. Its flat part forms the forehead, articulating inferiorly with the NASAL BONE and the CHEEK BONE on each side of the face.",
+  "entry": [
+   "Bone, Frontal",
+   "Bones, Frontal",
+   "Frontal Bones"
+  ],
+  "tree": [
+   "A02.835.232.781.375"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Frontal Lobe": {
+  "ui": "D005625",
+  "heading": "Frontal Lobe",
+  "scope": "The part of the cerebral hemisphere anterior to the central sulcus, and anterior and superior to the lateral sulcus.",
+  "entry": [
+   "Frontal Lobes",
+   "Lobe, Frontal",
+   "Frontal Cortex",
+   "Cortex, Frontal",
+   "Frontal Cortices",
+   "Lobus Frontalis",
+   "Frontal Eye Fields"
+  ],
+  "tree": [
+   "A08.186.211.200.885.287.500.270"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Gallbladder": {
+  "ui": "D005704",
+  "heading": "Gallbladder",
+  "scope": "A storage reservoir for BILE secretion. Gallbladder allows the delivery of bile acids at a high concentration and in a controlled manner, via the CYSTIC DUCT to the DUODENUM, for degradation of dietary lipid.",
+  "entry": [
+   "Gallbladders"
+  ],
+  "tree": [
+   "A03.159.439"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Geniculate Bodies": {
+  "ui": "D005829",
+  "heading": "Geniculate Bodies",
+  "scope": "Part of the DIENCEPHALON inferior to the caudal end of the dorsal THALAMUS. Includes the lateral geniculate body which relays visual impulses from the OPTIC TRACT to the calcarine cortex, and the medial geniculate body which relays auditory impulses from the lateral lemniscus to the AUDITORY CORTEX.",
+  "entry": [
+   "Bodies, Geniculate",
+   "Geniculate Body",
+   "Metathalamus",
+   "Geniculate Nucleus",
+   "Nucleus, Geniculate",
+   "Lateral Geniculate Body",
+   "Geniculate Bodies, Lateral"
+  ],
+  "tree": [
+   "A08.186.211.200.317.826.701.444"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Globus Pallidus": {
+  "ui": "D005917",
+  "heading": "Globus Pallidus",
+  "scope": "The representation of the phylogenetically oldest part of the corpus striatum called the paleostriatum. It forms the smaller, more medial part of the lentiform nucleus.",
+  "entry": [
+   "Pallidum",
+   "Pallidums",
+   "Paleostriatum"
+  ],
+  "tree": [
+   "A08.186.211.200.885.287.249.487.397"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Gyrus Cinguli": {
+  "ui": "D006179",
+  "heading": "Gyrus Cinguli",
+  "scope": "One of the convolutions on the medial surface of the CEREBRAL HEMISPHERES. It surrounds the rostral part of the brain and CORPUS CALLOSUM and forms part of the LIMBIC SYSTEM.",
+  "entry": [
+   "Cingular Gyrus",
+   "Gyrus, Cingular",
+   "Cingulate Area",
+   "Area, Cingulate",
+   "Cingulate Areas",
+   "Cingulate Body",
+   "Body, Cingulate"
+  ],
+  "tree": [
+   "A08.186.211.180.590.500",
+   "A08.186.211.200.885.287.500.382.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Hamstring Muscles": {
+  "ui": "D000070633",
+  "heading": "Hamstring Muscles",
+  "scope": "A group of muscles in the posterior THIGH area that are involved in connecting the KNEE JOINT and the PELVIS.",
+  "entry": [
+   "Hamstring Muscle",
+   "Muscle, Hamstring",
+   "Muscles, Hamstring",
+   "Semitendinosus",
+   "Semimembranosus",
+   "Biceps Femoris"
+  ],
+  "tree": [
+   "A02.633.567.450",
+   "A10.690.552.500.250"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Heart": {
+  "ui": "D006321",
+  "heading": "Heart",
+  "scope": "The hollow, muscular organ that maintains the circulation of the blood.",
+  "entry": [
+   "Hearts"
+  ],
+  "tree": [
+   "A07.541"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Hepatic Artery": {
+  "ui": "D006499",
+  "heading": "Hepatic Artery",
+  "scope": "A branch of the celiac artery that distributes to the stomach, pancreas, duodenum, liver, gallbladder, and greater omentum.",
+  "entry": [
+   "Arteries, Hepatic",
+   "Artery, Hepatic",
+   "Hepatic Arteries"
+  ],
+  "tree": [
+   "A07.015.114.407"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Hippocampus": {
+  "ui": "D006624",
+  "heading": "Hippocampus",
+  "scope": "A curved elevation of GRAY MATTER extending the entire length of the floor of the TEMPORAL HORN of the LATERAL VENTRICLE (see also TEMPORAL LOBE). The hippocampus proper, subiculum, and DENTATE GYRUS constitute the hippocampal formation. Sometimes authors include the ENTORHINAL CORTEX in the hippocampal formation.",
+  "entry": [
+   "Ammon's Horn",
+   "Ammons Horn",
+   "Horn, Ammon's",
+   "Cornu Ammonis",
+   "Ammon Horn",
+   "Horn, Ammon",
+   "Hippocampus Proper"
+  ],
+  "tree": [
+   "A08.186.211.180.405",
+   "A08.186.211.200.885.287.500.345"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Humerus": {
+  "ui": "D006811",
+  "heading": "Humerus",
+  "scope": "Bone in humans and primates extending from the SHOULDER JOINT to the ELBOW JOINT.",
+  "entry": [
+   "Humeri",
+   "Olecranon Fossa",
+   "Olecranon Fossi",
+   "Lesser Tubercle",
+   "Lesser Tubercles",
+   "Humeral Lesser Tuberosity",
+   "Humeral Lesser Tuberosities"
+  ],
+  "tree": [
+   "A02.835.232.087.090.400"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Hyoid Bone": {
+  "ui": "D006928",
+  "heading": "Hyoid Bone",
+  "scope": "A mobile U-shaped bone that lies in the anterior part of the neck at the level of the third CERVICAL VERTEBRAE. The hyoid bone is suspended from the processes of the TEMPORAL BONES by ligaments, and is firmly bound to the THYROID CARTILAGE by muscles.",
+  "entry": [
+   "Bone, Hyoid",
+   "Bones, Hyoid",
+   "Hyoid Bones",
+   "Lingual Bone",
+   "Bone, Lingual",
+   "Bones, Lingual",
+   "Lingual Bones"
+  ],
+  "tree": [
+   "A02.835.232.409"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Hypothalamus": {
+  "ui": "D007031",
+  "heading": "Hypothalamus",
+  "scope": "Ventral part of the DIENCEPHALON extending from the region of the OPTIC CHIASM to the caudal border of the MAMMILLARY BODIES and forming the inferior and lateral walls of the THIRD VENTRICLE.",
+  "entry": [
+   "Preoptico-Hypothalamic Area",
+   "Area, Preoptico-Hypothalamic",
+   "Areas, Preoptico-Hypothalamic",
+   "Preoptico Hypothalamic Area",
+   "Preoptico-Hypothalamic Areas",
+   "Lamina Terminalis"
+  ],
+  "tree": [
+   "A08.186.211.180.497",
+   "A08.186.211.200.317.357"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Ileum": {
+  "ui": "D007082",
+  "heading": "Ileum",
+  "scope": "The distal and narrowest portion of the SMALL INTESTINE, between the JEJUNUM and the ILEOCECAL VALVE of the LARGE INTESTINE.",
+  "entry": [],
+  "tree": [
+   "A03.556.124.684.249",
+   "A03.556.249.124"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Iliac Artery": {
+  "ui": "D007083",
+  "heading": "Iliac Artery",
+  "scope": "Either of two large arteries originating from the abdominal aorta; they supply blood to the pelvis, abdominal wall and legs.",
+  "entry": [
+   "Arteries, Iliac",
+   "Artery, Iliac",
+   "Iliac Arteries",
+   "Deep Circumflex Iliac Artery"
+  ],
+  "tree": [
+   "A07.015.114.444"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Iliac Vein": {
+  "ui": "D007084",
+  "heading": "Iliac Vein",
+  "scope": "A vein on either side of the body which is formed by the union of the external and internal iliac veins and passes upward to join with its fellow of the opposite side to form the inferior vena cava.",
+  "entry": [
+   "Iliac Veins",
+   "Vein, Iliac",
+   "Veins, Iliac",
+   "Deep Circumflex Iliac Vein"
+  ],
+  "tree": [
+   "A07.015.908.427"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Incisor": {
+  "ui": "D007180",
+  "heading": "Incisor",
+  "scope": "Any of the eight frontal teeth (four maxillary and four mandibular) having a sharp incisal edge for cutting food and a single root, which occurs in man both as a deciduous and a permanent tooth. (Jablonski, Dictionary of Dentistry, 1992, p820)",
+  "entry": [
+   "Incisors"
+  ],
+  "tree": [
+   "A14.549.167.860.425"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Inferior Colliculi": {
+  "ui": "D007245",
+  "heading": "Inferior Colliculi",
+  "scope": "The posterior pair of the quadrigeminal bodies which contain centers for auditory function.",
+  "entry": [
+   "Colliculi, Inferior",
+   "Colliculus Inferior",
+   "Colliculus Inferiors",
+   "Inferior, Colliculus",
+   "Inferiors, Colliculus",
+   "Colliculus, Inferior",
+   "Inferior Colliculus"
+  ],
+  "tree": [
+   "A08.186.211.132.659.800.407"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Insular Cortex": {
+  "ui": "D000087623",
+  "heading": "Insular Cortex",
+  "scope": "A pyramidal shaped region of cerebral cortex located deep below the lateral fissure in PRIMATES. It is surrounded by the SUPERIOR TEMPORAL GYRUS, the rostral PARIETAL LOBE, the INFERIOR FRONTAL GYRUS and the ORBITAL GYRI. It is the primary gustatory cortex and is involved in sensorimotor and somatosensory as well as socioemotional functions.",
+  "entry": [
+   "Cortex, Insular",
+   "Insular Cortices",
+   "Lobus Insularis",
+   "Insular Region",
+   "Insular Regions",
+   "Region, Insular",
+   "Central Lobe"
+  ],
+  "tree": [
+   "A08.186.211.200.885.287.500.364"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Intercostal Muscles": {
+  "ui": "D007366",
+  "heading": "Intercostal Muscles",
+  "scope": "Respiratory muscles that arise from the lower border of one rib and insert into the upper border of the adjoining rib, and contract during inspiration or respiration. (From Stedman, 25th ed)",
+  "entry": [
+   "Intercostal Muscle",
+   "Muscle, Intercostal",
+   "Muscles, Intercostal"
+  ],
+  "tree": [
+   "A02.633.567.900.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Intermediate Back Muscles": {
+  "ui": "D064169",
+  "heading": "Intermediate Back Muscles",
+  "scope": "Two muscles, the serratus posterior superior and serratus posterior inferior, located in between the deep and the superficial back muscle layers. Their function is to control THORAX movement.",
+  "entry": [
+   "Back Muscle, Intermediate",
+   "Back Muscles, Intermediate",
+   "Intermediate Back Muscle",
+   "Muscles, Intermediate Back",
+   "Serratus Posterior Superior",
+   "Posterior Superior, Serratus",
+   "Posterior Superiors, Serratus"
+  ],
+  "tree": [
+   "A02.633.567.175.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Internal Capsule": {
+  "ui": "D020772",
+  "heading": "Internal Capsule",
+  "scope": "WHITE MATTER pathway, flanked by nuclear masses, consisting of both afferent and efferent fibers projecting between the WHITE MATTER and the BRAINSTEM. It consists of three distinct parts: an anterior limb, posterior limb, and genu.",
+  "entry": [
+   "Capsule, Internal",
+   "Capsules, Internal",
+   "Internal Capsules",
+   "Capsula Interna",
+   "Capsula Internas",
+   "Interna, Capsula",
+   "Internas, Capsula"
+  ],
+  "tree": [
+   "A08.186.211.200.885.385",
+   "A08.612.435"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Intervertebral Disc": {
+  "ui": "D007403",
+  "heading": "Intervertebral Disc",
+  "scope": "Any of the 23 plates of fibrocartilage found between the bodies of adjacent VERTEBRAE.",
+  "entry": [
+   "Disk, Intervertebral",
+   "Disks, Intervertebral",
+   "Intervertebral Disks",
+   "Intervertebral Disk",
+   "Disc, Intervertebral",
+   "Discs, Intervertebral",
+   "Intervertebral Discs"
+  ],
+  "tree": [
+   "A02.165.308.410",
+   "A02.835.232.834.432",
+   "A10.165.382.350.050"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Jejunum": {
+  "ui": "D007583",
+  "heading": "Jejunum",
+  "scope": "The middle portion of the SMALL INTESTINE, between DUODENUM and ILEUM. It represents about 2/5 of the remaining portion of the small intestine below duodenum.",
+  "entry": [
+   "Jejunums"
+  ],
+  "tree": [
+   "A03.556.124.684.500",
+   "A03.556.249.750"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Jugular Veins": {
+  "ui": "D007601",
+  "heading": "Jugular Veins",
+  "scope": "Veins in the neck which drain the brain, face, and neck into the brachiocephalic or subclavian veins.",
+  "entry": [
+   "Jugular Vein",
+   "Vein, Jugular",
+   "Veins, Jugular"
+  ],
+  "tree": [
+   "A07.015.908.498"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Kidney": {
+  "ui": "D007668",
+  "heading": "Kidney",
+  "scope": "Body organ that filters blood for the secretion of URINE and that regulates ion concentrations.",
+  "entry": [
+   "Kidneys"
+  ],
+  "tree": [
+   "A05.810.453"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Lateral Ventricles": {
+  "ui": "D020547",
+  "heading": "Lateral Ventricles",
+  "scope": "Cavity in each of the CEREBRAL HEMISPHERES derived from the cavity of the embryonic NEURAL TUBE. They are separated from each other by the SEPTUM PELLUCIDUM, and each communicates with the THIRD VENTRICLE by the foramen of Monro, through which also the choroid plexuses (CHOROID PLEXUS) of the lateral ventricles become continuous with that of the third ventricle.",
+  "entry": [
+   "Lateral Ventricle",
+   "Ventricle, Lateral",
+   "Ventricles, Lateral",
+   "Subventricular Zone",
+   "Subventricular Zones",
+   "Zones, Subventricular",
+   "Zone, Subventricular"
+  ],
+  "tree": [
+   "A08.186.211.140.650"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Leg": {
+  "ui": "D007866",
+  "heading": "Leg",
+  "scope": "The inferior part of the lower extremity between the KNEE and the ANKLE.",
+  "entry": [
+   "Legs"
+  ],
+  "tree": [
+   "A01.378.610.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Liver": {
+  "ui": "D008099",
+  "heading": "Liver",
+  "scope": "A large lobed glandular organ in the abdomen of vertebrates that is responsible for detoxification, metabolism, synthesis and storage of various substances.",
+  "entry": [
+   "Livers"
+  ],
+  "tree": [
+   "A03.620"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Lumbar Vertebrae": {
+  "ui": "D008159",
+  "heading": "Lumbar Vertebrae",
+  "scope": "VERTEBRAE in the region of the lower BACK below the THORACIC VERTEBRAE and above the SACRAL VERTEBRAE.",
+  "entry": [
+   "Vertebrae, Lumbar"
+  ],
+  "tree": [
+   "A02.835.232.834.519"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Lunate Bone": {
+  "ui": "D012667",
+  "heading": "Lunate Bone",
+  "scope": "A moon-shaped carpal bone which is located between the SCAPHOID BONE and TRIQUETRUM BONE.",
+  "entry": [
+   "Bone, Lunate",
+   "Bones, Lunate",
+   "Lunate Bones",
+   "Os Lunatum",
+   "Semilunar Bone",
+   "Bone, Semilunar",
+   "Bones, Semilunar"
+  ],
+  "tree": [
+   "A02.835.232.087.319.150.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Lung": {
+  "ui": "D008168",
+  "heading": "Lung",
+  "scope": "Either of the pair of organs occupying the cavity of the thorax that effect the aeration of the blood.",
+  "entry": [
+   "Lungs"
+  ],
+  "tree": [
+   "A04.411"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Mammillary Bodies": {
+  "ui": "D008326",
+  "heading": "Mammillary Bodies",
+  "scope": "A pair of nuclei and associated GRAY MATTER in the interpeduncular space rostral to the posterior perforated substance in the POSTERIOR HYPOTHALAMUS.",
+  "entry": [
+   "Bodies, Mammillary",
+   "Body, Mammillary",
+   "Mammillary Body",
+   "Mamillary Bodies",
+   "Bodies, Mamillary",
+   "Body, Mamillary",
+   "Mamillary Body"
+  ],
+  "tree": [
+   "A08.186.211.180.497.362.500",
+   "A08.186.211.200.317.357.362.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Mandible": {
+  "ui": "D008334",
+  "heading": "Mandible",
+  "scope": "The largest and strongest bone of the FACE constituting the lower jaw. It supports the lower teeth.",
+  "entry": [
+   "Mandibles",
+   "Mylohyoid Ridge",
+   "Mylohyoid Ridges",
+   "Ridge, Mylohyoid",
+   "Ridges, Mylohyoid",
+   "Mylohyoid Groove",
+   "Groove, Mylohyoid"
+  ],
+  "tree": [
+   "A02.835.232.781.324.502.632",
+   "A14.521.632"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Masseter Muscle": {
+  "ui": "D008406",
+  "heading": "Masseter Muscle",
+  "scope": "A masticatory muscle whose action is closing the jaws.",
+  "entry": [
+   "Masseter Muscles",
+   "Muscle, Masseter",
+   "Muscles, Masseter"
+  ],
+  "tree": [
+   "A02.633.567.600.500",
+   "A14.530.630"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Maxilla": {
+  "ui": "D008437",
+  "heading": "Maxilla",
+  "scope": "One of a pair of irregularly shaped bones that form the upper jaw. A maxillary bone provides tooth sockets for the superior teeth, forms part of the ORBIT, and contains the MAXILLARY SINUS.",
+  "entry": [
+   "Maxillas",
+   "Maxillae",
+   "Maxillary Bone",
+   "Bone, Maxillary",
+   "Bones, Maxillary",
+   "Maxillary Bones"
+  ],
+  "tree": [
+   "A02.835.232.781.324.502.645",
+   "A14.521.645"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Medulla Oblongata": {
+  "ui": "D008526",
+  "heading": "Medulla Oblongata",
+  "scope": "The lower portion of the BRAIN STEM. It is inferior to the PONS and anterior to the CEREBELLUM. Medulla oblongata serves as a relay station between the brain and the spinal cord, and contains centers for regulating respiratory, vasomotor, cardiac, and reflex activities.",
+  "entry": [
+   "Medulla Oblongatas",
+   "Accessory Cuneate Nucleus",
+   "Cuneate Nucleus, Accessory",
+   "Nucleus, Accessory Cuneate",
+   "External Cuneate Nucleus",
+   "Cuneate Nucleus, External",
+   "Nucleus, External Cuneate"
+  ],
+  "tree": [
+   "A08.186.211.132.810.591.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Mesencephalon": {
+  "ui": "D008636",
+  "heading": "Mesencephalon",
+  "scope": "The middle of the three primitive cerebral vesicles of the embryonic brain. Without further subdivision, midbrain develops into a short, constricted portion connecting the PONS and the DIENCEPHALON. Midbrain contains two major parts, the dorsal TECTUM MESENCEPHALI and the ventral TEGMENTUM MESENCEPHALI, housing components of auditory, visual, and other sensorimoter systems.",
+  "entry": [
+   "Mesencephalons",
+   "Midbrain",
+   "Midbrains"
+  ],
+  "tree": [
+   "A08.186.211.132.659"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Mesenteric Artery, Inferior": {
+  "ui": "D017537",
+  "heading": "Mesenteric Artery, Inferior",
+  "scope": "The artery supplying nearly all the left half of the transverse colon, the whole of the descending colon, the sigmoid colon, and the greater part of the rectum. It is smaller than the superior mesenteric artery (MESENTERIC ARTERY, SUPERIOR) and arises from the aorta above its bifurcation into the common iliac arteries.",
+  "entry": [
+   "Arteries, Inferior Mesenteric",
+   "Artery, Inferior Mesenteric",
+   "Inferior Mesenteric Arteries",
+   "Inferior Mesenteric Artery",
+   "Mesenteric Arteries, Inferior"
+  ],
+  "tree": [
+   "A07.015.114.565.510"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Mesenteric Artery, Superior": {
+  "ui": "D017538",
+  "heading": "Mesenteric Artery, Superior",
+  "scope": "A large vessel supplying the whole length of the small intestine except the superior part of the duodenum. It also supplies the cecum and the ascending part of the colon and about half the transverse part of the colon. It arises from the anterior surface of the aorta below the celiac artery at the level of the first lumbar vertebra.",
+  "entry": [
+   "Arteries, Superior Mesenteric",
+   "Artery, Superior Mesenteric",
+   "Mesenteric Arteries, Superior",
+   "Superior Mesenteric Arteries",
+   "Superior Mesenteric Artery"
+  ],
+  "tree": [
+   "A07.015.114.565.755"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Mesenteric Veins": {
+  "ui": "D008642",
+  "heading": "Mesenteric Veins",
+  "scope": "Veins which return blood from the intestines; the inferior mesenteric vein empties into the splenic vein, the superior mesenteric vein joins the splenic vein to form the portal vein.",
+  "entry": [
+   "Mesenteric Vein",
+   "Vein, Mesenteric",
+   "Veins, Mesenteric"
+  ],
+  "tree": [
+   "A07.015.908.670.385"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Metacarpal Bones": {
+  "ui": "D050279",
+  "heading": "Metacarpal Bones",
+  "scope": "The five cylindrical bones of the METACARPUS, articulating with the CARPAL BONES proximally and the PHALANGES OF FINGERS distally.",
+  "entry": [
+   "Bones, Metacarpal",
+   "Metacarpals"
+  ],
+  "tree": [
+   "A02.835.232.087.319.550"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Metatarsal Bones": {
+  "ui": "D008682",
+  "heading": "Metatarsal Bones",
+  "scope": "The five long bones of the METATARSUS, articulating with the TARSAL BONES proximally and the PHALANGES OF TOES distally.",
+  "entry": [
+   "Bone, Metatarsal",
+   "Bones, Metatarsal",
+   "Metatarsal Bone",
+   "Metatarsals",
+   "Metatarsal"
+  ],
+  "tree": [
+   "A02.835.232.043.300.492"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Mitral Valve": {
+  "ui": "D008943",
+  "heading": "Mitral Valve",
+  "scope": "The valve between the left atrium and left ventricle of the heart.",
+  "entry": [
+   "Mitral Valves",
+   "Valve, Mitral",
+   "Valves, Mitral",
+   "Bicuspid Valve",
+   "Bicuspid Valves",
+   "Valve, Bicuspid",
+   "Valves, Bicuspid"
+  ],
+  "tree": [
+   "A07.541.510.507"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Molar": {
+  "ui": "D008963",
+  "heading": "Molar",
+  "scope": "The most posterior teeth on either side of the jaw, totaling eight in the deciduous dentition (2 on each side, upper and lower), and usually 12 in the permanent dentition (three on each side, upper and lower). They are grinding teeth, having large crowns and broad chewing surfaces. (Jablonski, Dictionary of Dentistry, 1992, p821)",
+  "entry": [
+   "Molars"
+  ],
+  "tree": [
+   "A14.549.167.860.525"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Motor Cortex": {
+  "ui": "D009044",
+  "heading": "Motor Cortex",
+  "scope": "Area of the FRONTAL LOBE concerned with primary motor control located in the dorsal PRECENTRAL GYRUS immediately anterior to the central sulcus. It is comprised of three areas: the primary motor cortex located on the anterior paracentral lobule on the medial surface of the brain; the premotor cortex located anterior to the primary motor cortex; and the supplementary motor area located on the midline surface of the hemisphere anterior to the primary motor cortex.",
+  "entry": [
+   "Cortex, Motor",
+   "Motor Area",
+   "Area, Motor",
+   "Motor Areas",
+   "Somatic Motor Areas",
+   "Area, Somatic Motor",
+   "Motor Area, Somatic"
+  ],
+  "tree": [
+   "A08.186.211.200.885.287.500.270.548",
+   "A08.186.211.200.885.287.500.814.624"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Nasal Bone": {
+  "ui": "D009295",
+  "heading": "Nasal Bone",
+  "scope": "Either one of the two small elongated rectangular bones that together form the bridge of the nose.",
+  "entry": [
+   "Bone, Nasal",
+   "Bones, Nasal",
+   "Nasal Bones"
+  ],
+  "tree": [
+   "A02.835.232.781.324.665",
+   "A04.531.378"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Neck Muscles": {
+  "ui": "D009334",
+  "heading": "Neck Muscles",
+  "scope": "The neck muscles consist of the platysma, splenius cervicis, sternocleidomastoid(eus), longus colli, the anterior, medius, and posterior scalenes, digastric(us), stylohyoid(eus), mylohyoid(eus), geniohyoid(eus), sternohyoid(eus), omohyoid(eus), sternothyroid(eus), and thyrohyoid(eus).",
+  "entry": [
+   "Muscle, Neck",
+   "Muscles, Neck",
+   "Neck Muscle"
+  ],
+  "tree": [
+   "A02.633.567.650"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Occipital Bone": {
+  "ui": "D009777",
+  "heading": "Occipital Bone",
+  "scope": "Part of the back and base of the CRANIUM that encloses the FORAMEN MAGNUM.",
+  "entry": [
+   "Bone, Occipital",
+   "Bones, Occipital",
+   "Occipital Bones",
+   "Basilar Bone",
+   "Basilar Bones",
+   "Bone, Basilar",
+   "Bones, Basilar"
+  ],
+  "tree": [
+   "A02.835.232.781.572"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Occipital Lobe": {
+  "ui": "D009778",
+  "heading": "Occipital Lobe",
+  "scope": "Posterior portion of the CEREBRAL HEMISPHERES responsible for processing visual sensory information. It is located posterior to the parieto-occipital sulcus and extends to the preoccipital notch.",
+  "entry": [
+   "Lobe, Occipital",
+   "Lobes, Occipital",
+   "Occipital Lobes",
+   "Occipital Region",
+   "Occipital Regions",
+   "Region, Occipital",
+   "Regions, Occipital"
+  ],
+  "tree": [
+   "A08.186.211.200.885.287.500.571"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Optic Chiasm": {
+  "ui": "D009897",
+  "heading": "Optic Chiasm",
+  "scope": "The X-shaped structure formed by the meeting of the two optic nerves. At the optic chiasm the fibers from the medial part of each retina cross to project to the other side of the brain while the lateral retinal fibers continue on the same side. As a result each half of the brain receives information about the contralateral visual field from both eyes.",
+  "entry": [
+   "Chiasm, Optic",
+   "Chiasms, Optic",
+   "Optic Chiasms",
+   "Optic Decussation",
+   "Decussation, Optic",
+   "Decussations, Optic",
+   "Optic Decussations"
+  ],
+  "tree": [
+   "A08.186.211.200.317.578",
+   "A08.800.800.120.680.600"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Optic Nerve": {
+  "ui": "D009900",
+  "heading": "Optic Nerve",
+  "scope": "The 2nd cranial nerve which conveys visual information from the RETINA to the brain. The nerve carries the axons of the RETINAL GANGLION CELLS which sort at the OPTIC CHIASM and continue via the OPTIC TRACTS to the brain. The largest projection is to the lateral geniculate nuclei; other targets include the SUPERIOR COLLICULI and the SUPRACHIASMATIC NUCLEI. Though known as the second cranial nerve, it is considered part of the CENTRAL NERVOUS SYSTEM.",
+  "entry": [
+   "Nerve, Optic",
+   "Nerves, Optic",
+   "Optic Nerves",
+   "Second Cranial Nerve",
+   "Cranial Nerve, Second",
+   "Cranial Nerves, Second",
+   "Nerve, Second Cranial"
+  ],
+  "tree": [
+   "A08.800.800.120.680"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Optic Tract": {
+  "ui": "D065866",
+  "heading": "Optic Tract",
+  "scope": "Nerve fiber originating from the OPTIC CHIASM that connects predominantly to the LATERAL GENICULATE BODIES. It is the continuation of the VISUAL PATHWAY that conveys the visual information originally from the RETINA to the optic chiasm via the OPTIC NERVES.",
+  "entry": [
+   "Optic Tracts",
+   "Tract, Optic",
+   "Tracts, Optic",
+   "Tractus Opticus",
+   "Opticus, Tractus",
+   "Tractus Optici",
+   "Optici, Tractus"
+  ],
+  "tree": [
+   "A08.186.211.200.317.689"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Pancreas": {
+  "ui": "D010179",
+  "heading": "Pancreas",
+  "scope": "A nodular organ in the ABDOMEN that contains a mixture of ENDOCRINE GLANDS and EXOCRINE GLANDS. The small endocrine portion consists of the ISLETS OF LANGERHANS secreting a number of hormones into the blood stream. The large exocrine portion (EXOCRINE PANCREAS) is a compound acinar gland that secretes several digestive enzymes into the pancreatic ductal system that empties into the DUODENUM.",
+  "entry": [],
+  "tree": [
+   "A03.734"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Pancreatic Ducts": {
+  "ui": "D010183",
+  "heading": "Pancreatic Ducts",
+  "scope": "Ducts that collect PANCREATIC JUICE from the PANCREAS and supply it to the DUODENUM.",
+  "entry": [
+   "Duct, Pancreatic",
+   "Ducts, Pancreatic",
+   "Pancreatic Duct",
+   "Duodenal Papilla, Minor",
+   "Minor Duodenal Papilla",
+   "Minor Duodenal Papillas",
+   "Papilla, Minor Duodenal"
+  ],
+  "tree": [
+   "A03.734.667"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Papillary Muscles": {
+  "ui": "D010210",
+  "heading": "Papillary Muscles",
+  "scope": "Conical muscular projections from the walls of the cardiac ventricles, attached to the cusps of the atrioventricular valves by the chordae tendineae.",
+  "entry": [
+   "Muscle, Papillary",
+   "Muscles, Papillary",
+   "Papillary Muscle"
+  ],
+  "tree": [
+   "A02.633.580.680",
+   "A07.541.510.619",
+   "A07.541.704.750"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Parahippocampal Gyrus": {
+  "ui": "D020534",
+  "heading": "Parahippocampal Gyrus",
+  "scope": "A convolution on the inferior surface of each cerebral hemisphere, lying between the hippocampal and collateral sulci.",
+  "entry": [
+   "Gyrus, Parahippocampal",
+   "Gyrus Hippocampi",
+   "Gyrus Hippocampus",
+   "Gyrus Parahippocampalis",
+   "Parahippocampalis, Gyrus",
+   "Hippocampal Gyrus",
+   "Gyrus, Hippocampal"
+  ],
+  "tree": [
+   "A08.186.211.180.590.750",
+   "A08.186.211.200.885.287.500.382.750"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Paraspinal Muscles": {
+  "ui": "D064170",
+  "heading": "Paraspinal Muscles",
+  "scope": "Deep muscles in the BACK whose function is to extend and rotate the SPINE and maintain POSTURE. It consists splenius, semispinalis, multifidus, rotatores, interspinales, intertransversarii and sacrospinalis.",
+  "entry": [
+   "Muscle, Paraspinal",
+   "Muscles, Paraspinal",
+   "Paraspinal Muscle",
+   "Deep Muscles of the Back",
+   "Intrinsic Muscles of the Back",
+   "Splenius",
+   "Semispinalis"
+  ],
+  "tree": [
+   "A02.633.567.175.750"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Parietal Bone": {
+  "ui": "D010294",
+  "heading": "Parietal Bone",
+  "scope": "One of a pair of irregularly shaped quadrilateral bones situated between the FRONTAL BONE and OCCIPITAL BONE, which together form the sides of the CRANIUM.",
+  "entry": [
+   "Bone, Parietal",
+   "Bones, Parietal",
+   "Parietal Bones"
+  ],
+  "tree": [
+   "A02.835.232.781.651"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Parietal Lobe": {
+  "ui": "D010296",
+  "heading": "Parietal Lobe",
+  "scope": "Upper central part of the cerebral hemisphere. It is located posterior to central sulcus, anterior to the OCCIPITAL LOBE, and superior to the TEMPORAL LOBES.",
+  "entry": [
+   "Lobe, Parietal",
+   "Parietal Lobes",
+   "Parietal Cortex",
+   "Cortex, Parietal",
+   "Parietal Cortices",
+   "Parietal Region",
+   "Parietal Regions"
+  ],
+  "tree": [
+   "A08.186.211.200.885.287.500.670"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Patella": {
+  "ui": "D010329",
+  "heading": "Patella",
+  "scope": "The flat, triangular bone situated at the anterior part of the KNEE.",
+  "entry": [
+   "Patellas",
+   "Knee Cap",
+   "Knee Caps",
+   "Kneecap",
+   "Kneecaps"
+  ],
+  "tree": [
+   "A02.835.232.043.650.624",
+   "A02.835.232.730.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Pectoralis Muscles": {
+  "ui": "D010369",
+  "heading": "Pectoralis Muscles",
+  "scope": "The pectoralis major and pectoralis minor muscles that make up the upper and fore part of the chest in front of the AXILLA.",
+  "entry": [
+   "Muscle, Pectoralis",
+   "Pectoralis Muscle",
+   "Pectoral Muscle",
+   "Muscle, Pectoral",
+   "Pectoral Muscles",
+   "Pectoralis Major",
+   "Pectoralis Majors"
+  ],
+  "tree": [
+   "A02.633.567.775"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Pelvic Bones": {
+  "ui": "D010384",
+  "heading": "Pelvic Bones",
+  "scope": "Bones that constitute each half of the pelvic girdle in VERTEBRATES, formed by fusion of the ILIUM; ISCHIUM; and PUBIC BONE.",
+  "entry": [
+   "Bone, Pelvic",
+   "Bones, Pelvic",
+   "Pelvic Bone",
+   "Coxal Bone",
+   "Bone, Coxal",
+   "Bones, Coxal",
+   "Coxal Bones"
+  ],
+  "tree": [
+   "A02.835.232.043.825"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Pelvic Floor": {
+  "ui": "D017773",
+  "heading": "Pelvic Floor",
+  "scope": "Soft tissue formed mainly by the pelvic diaphragm, which is composed of the two levator ani and two coccygeus muscles. The pelvic diaphragm lies just below the pelvic aperture (outlet) and separates the pelvic cavity from the PERINEUM. It extends between the PUBIC BONE anteriorly and the COCCYX posteriorly.",
+  "entry": [
+   "Floor, Pelvic",
+   "Pelvic Diaphragm",
+   "Diaphragm, Pelvic",
+   "Diaphragms, Pelvic",
+   "Pelvic Diaphragms"
+  ],
+  "tree": [
+   "A01.923.112.500",
+   "A01.923.600.600",
+   "A02.633.567.050.750"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Penis": {
+  "ui": "D010413",
+  "heading": "Penis",
+  "scope": "The external reproductive organ of males. It is composed of a mass of erectile tissue enclosed in three cylindrical fibrous compartments. Two of the three compartments, the corpus cavernosa, are placed side-by-side along the upper part of the organ. The third compartment below, the corpus spongiosum, houses the urethra.",
+  "entry": [
+   "Glans Penis",
+   "Penis, Glans"
+  ],
+  "tree": [
+   "A05.360.444.492"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Pineal Gland": {
+  "ui": "D010870",
+  "heading": "Pineal Gland",
+  "scope": "A light-sensitive neuroendocrine organ attached to the roof of the THIRD VENTRICLE of the brain. The pineal gland secretes MELATONIN, other BIOGENIC AMINES and NEUROPEPTIDES.",
+  "entry": [
+   "Gland, Pineal",
+   "Pineal Glands",
+   "Epiphysis Cerebri",
+   "Pineal Body",
+   "Pineal Bodies",
+   "Corpus Pineale"
+  ],
+  "tree": [
+   "A06.300.635",
+   "A06.688.733",
+   "A08.186.211.180.200.680",
+   "A08.186.211.200.317.200.620",
+   "A08.713.733"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Pituitary Gland": {
+  "ui": "D010902",
+  "heading": "Pituitary Gland",
+  "scope": "A small, unpaired gland situated in the SELLA TURCICA. It is connected to the HYPOTHALAMUS by a short stalk which is called the INFUNDIBULUM.",
+  "entry": [
+   "Gland, Pituitary",
+   "Glands, Pituitary",
+   "Pituitary Glands",
+   "Hypophysis",
+   "Hypophyses",
+   "Hypophysis Cerebri",
+   "Cerebri, Hypophysis"
+  ],
+  "tree": [
+   "A06.300.747",
+   "A06.688.357.750",
+   "A08.186.211.180.497.352.435.500",
+   "A08.186.211.200.317.357.352.435.500",
+   "A08.713.357.750"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Pons": {
+  "ui": "D011149",
+  "heading": "Pons",
+  "scope": "The front part of the hindbrain (RHOMBENCEPHALON) that lies between the MEDULLA and the midbrain (MESENCEPHALON) ventral to the cerebellum. It is composed of two parts, the dorsal and the ventral. The pons serves as a relay station for neural pathways between the CEREBELLUM to the CEREBRUM.",
+  "entry": [
+   "Pons Varolii",
+   "Pons Varolius",
+   "Varolii, Pons",
+   "Varolius, Pons",
+   "Ponte",
+   "Pontes"
+  ],
+  "tree": [
+   "A08.186.211.132.810.428.600"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Prostate": {
+  "ui": "D011467",
+  "heading": "Prostate",
+  "scope": "A gland in males that surrounds the neck of the URINARY BLADDER and the URETHRA. It secretes a substance that liquefies coagulated semen. It is situated in the pelvic cavity behind the lower part of the PUBIC SYMPHYSIS, above the deep layer of the triangular ligament, and rests upon the RECTUM.",
+  "entry": [
+   "Prostates"
+  ],
+  "tree": [
+   "A05.360.444.575",
+   "A10.336.707"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Psoas Muscles": {
+  "ui": "D016658",
+  "heading": "Psoas Muscles",
+  "scope": "A powerful flexor of the thigh at the hip joint (psoas major) and a weak flexor of the trunk and lumbar spinal column (psoas minor). Psoas is derived from the Greek psoa, the plural meaning muscles of the loin. It is a common site of infection manifesting as abscess (PSOAS ABSCESS). The psoas muscles and their fibers are also used frequently in experiments in muscle physiology.",
+  "entry": [
+   "Muscle, Psoas",
+   "Muscles, Psoas",
+   "Psoas Muscle"
+  ],
+  "tree": [
+   "A02.633.567.825"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Pterygoid Muscles": {
+  "ui": "D011626",
+  "heading": "Pterygoid Muscles",
+  "scope": "Two of the masticatory muscles: the internal, or medial, pterygoid muscle and external, or lateral, pterygoid muscle. Action of the former is closing the jaws and that of the latter is opening the jaws, protruding the mandible, and moving the mandible from side to side.",
+  "entry": [
+   "Muscle, Pterygoid",
+   "Muscles, Pterygoid",
+   "Pterygoid Muscle"
+  ],
+  "tree": [
+   "A02.633.567.600.700",
+   "A14.530.790"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Pulmonary Artery": {
+  "ui": "D011651",
+  "heading": "Pulmonary Artery",
+  "scope": "The short wide vessel arising from the conus arteriosus of the right ventricle and conveying unaerated blood to the lungs.",
+  "entry": [
+   "Arteries, Pulmonary",
+   "Artery, Pulmonary",
+   "Pulmonary Arteries"
+  ],
+  "tree": [
+   "A07.015.114.715"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Pulmonary Valve": {
+  "ui": "D011664",
+  "heading": "Pulmonary Valve",
+  "scope": "A valve situated at the entrance to the pulmonary trunk from the right ventricle.",
+  "entry": [
+   "Pulmonary Valves",
+   "Valve, Pulmonary",
+   "Valves, Pulmonary"
+  ],
+  "tree": [
+   "A07.541.510.738"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Pulmonary Veins": {
+  "ui": "D011667",
+  "heading": "Pulmonary Veins",
+  "scope": "The veins that return the oxygenated blood from the lungs to the left atrium of the heart.",
+  "entry": [
+   "Pulmonary Vein",
+   "Vein, Pulmonary",
+   "Veins, Pulmonary"
+  ],
+  "tree": [
+   "A07.015.908.713"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Putamen": {
+  "ui": "D011699",
+  "heading": "Putamen",
+  "scope": "The largest and most lateral of the BASAL GANGLIA lying between the lateral medullary lamina of the GLOBUS PALLIDUS and the EXTERNAL CAPSULE. It is part of the neostriatum and forms part of the LENTIFORM NUCLEUS along with the GLOBUS PALLIDUS.",
+  "entry": [
+   "Putamens",
+   "Nucleus Putamen",
+   "Nucleus Putamens",
+   "Putamen, Nucleus",
+   "Putamens, Nucleus"
+  ],
+  "tree": [
+   "A08.186.211.200.885.287.249.487.550.784"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Quadriceps Muscle": {
+  "ui": "D052097",
+  "heading": "Quadriceps Muscle",
+  "scope": "The quadriceps femoris. A collective name of the four-headed skeletal muscle of the thigh, comprised of the rectus femoris, vastus intermedius, vastus lateralis, and vastus medialis.",
+  "entry": [
+   "Muscle, Quadriceps",
+   "Muscles, Quadriceps",
+   "Quadriceps Muscles",
+   "Quadriceps Femoris",
+   "Rectus Femoris",
+   "Vastus Intermedius",
+   "Vastus Lateralis"
+  ],
+  "tree": [
+   "A02.633.567.850"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Radius": {
+  "ui": "D011884",
+  "heading": "Radius",
+  "scope": "The outer shorter of the two bones of the FOREARM, lying parallel to the ULNA and partially revolving around it.",
+  "entry": [
+   "Radial Tuberosity",
+   "Radial Tuberosities",
+   "Tuberosities, Radial",
+   "Tuberosity, Radial"
+  ],
+  "tree": [
+   "A02.835.232.087.090.700"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Rectum": {
+  "ui": "D012007",
+  "heading": "Rectum",
+  "scope": "The distal segment of the LARGE INTESTINE, between the SIGMOID COLON and the ANAL CANAL.",
+  "entry": [
+   "Rectums"
+  ],
+  "tree": [
+   "A03.556.124.526.767",
+   "A03.556.249.249.767"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Rectus Abdominis": {
+  "ui": "D017568",
+  "heading": "Rectus Abdominis",
+  "scope": "A long flat muscle that extends along the whole length of both sides of the abdomen. It flexes the vertebral column, particularly the lumbar portion; it also tenses the anterior abdominal wall and assists in compressing the abdominal contents. It is frequently the site of hematomas. In PLASTIC SURGERY PROCEDURES it is often used for the creation of MYOCUTANEOUS FLAP. (From Gray's Anatomy, 30th American ed, p491)",
+  "entry": [
+   "Rectus Abdominus",
+   "Abdominus, Rectus",
+   "Recti Abdominis",
+   "Rectus Muscle of Abdomen",
+   "Abdomen Rectus Muscle",
+   "Abdomen Rectus Muscles"
+  ],
+  "tree": [
+   "A02.633.567.050.800"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Renal Artery": {
+  "ui": "D012077",
+  "heading": "Renal Artery",
+  "scope": "A branch of the abdominal aorta which supplies the kidneys, adrenal glands and ureters.",
+  "entry": [
+   "Arteries, Renal",
+   "Artery, Renal",
+   "Renal Arteries"
+  ],
+  "tree": [
+   "A07.015.114.745"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Renal Veins": {
+  "ui": "D012082",
+  "heading": "Renal Veins",
+  "scope": "Short thick veins which return blood from the kidneys to the vena cava.",
+  "entry": [
+   "Renal Vein",
+   "Vein, Renal",
+   "Veins, Renal"
+  ],
+  "tree": [
+   "A07.015.908.752"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Ribs": {
+  "ui": "D012272",
+  "heading": "Ribs",
+  "scope": "A set of twelve curved bones which connect to the vertebral column posteriorly, and terminate anteriorly as costal cartilage. Together, they form a protective cage around the internal thoracic organs.",
+  "entry": [
+   "Rib"
+  ],
+  "tree": [
+   "A02.835.232.570.500"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Rotator Cuff": {
+  "ui": "D017006",
+  "heading": "Rotator Cuff",
+  "scope": "The musculotendinous sheath formed by the supraspinatus, infraspinatus, subscapularis, and teres minor muscles. These help stabilize the HUMERAL HEAD in the GLENOID CAVITY of the SCAPULA and allow for rotation of the SHOULDER JOINT about its longitudinal axis.",
+  "entry": [
+   "Cuff, Rotator",
+   "Rotator Cuffs",
+   "Supraspinatus",
+   "Infraspinatus",
+   "Subscapularis",
+   "Teres Minor"
+  ],
+  "tree": [
+   "A02.633.567.912",
+   "A02.880.700"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Sacrum": {
+  "ui": "D012447",
+  "heading": "Sacrum",
+  "scope": "Five fused VERTEBRAE forming a triangle-shaped structure at the back of the PELVIS. It articulates superiorly with the LUMBAR VERTEBRAE, inferiorly with the COCCYX, and anteriorly with the ILIUM of the PELVIS. The sacrum strengthens and stabilizes the PELVIS.",
+  "entry": [
+   "Sacrums",
+   "Sacra",
+   "Sacral Vertebrae",
+   "Vertebrae, Sacral",
+   "Sacral Vertebra",
+   "Vertebra, Sacral"
+  ],
+  "tree": [
+   "A02.835.232.834.717"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Scaphoid Bone": {
+  "ui": "D021361",
+  "heading": "Scaphoid Bone",
+  "scope": "The bone which is located most lateral in the proximal row of CARPAL BONES.",
+  "entry": [
+   "Bone, Scaphoid",
+   "Bones, Scaphoid",
+   "Scaphoid Bones",
+   "Navicular Bone of Hand",
+   "Hand Navicular Bone",
+   "Hand Navicular Bones",
+   "Os Naviculare Manus"
+  ],
+  "tree": [
+   "A02.835.232.087.319.150.750"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Scapula": {
+  "ui": "D012540",
+  "heading": "Scapula",
+  "scope": "Also called the shoulder blade, it is a flat triangular bone, a pair of which form the back part of the shoulder girdle.",
+  "entry": [
+   "Shoulder Blade",
+   "Shoulder Blades",
+   "Scapulae"
+  ],
+  "tree": [
+   "A02.835.232.087.783"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Seminal Vesicles": {
+  "ui": "D012669",
+  "heading": "Seminal Vesicles",
+  "scope": "A saclike, glandular diverticulum on each ductus deferens in male vertebrates. It is united with the excretory duct and serves for temporary storage of semen. (From McGraw-Hill Dictionary of Scientific and Technical Terms, 4th ed)",
+  "entry": [
+   "Seminal Vesicle",
+   "Vesicle, Seminal",
+   "Vesicles, Seminal"
+  ],
+  "tree": [
+   "A05.360.444.713"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Septum Pellucidum": {
+  "ui": "D012688",
+  "heading": "Septum Pellucidum",
+  "scope": "A triangular double membrane separating the anterior horns of the LATERAL VENTRICLES of the brain. It is situated in the median plane and bounded by the CORPUS CALLOSUM and the body and columns of the FORNIX (BRAIN).",
+  "entry": [
+   "Pellucidum, Septum",
+   "Septum Lucidum",
+   "Lucidum, Septum",
+   "Lucidums, Septum",
+   "Septum Lucidums",
+   "Septum Pelusidum",
+   "Pelusidum, Septum"
+  ],
+  "tree": [
+   "A08.186.211.140.814",
+   "A08.186.211.180.750.900",
+   "A08.186.211.200.885.750.814"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Skin": {
+  "ui": "D012867",
+  "heading": "Skin",
+  "scope": "The outer covering of the body that protects it from the environment. It is composed of the DERMIS and the EPIDERMIS.",
+  "entry": [],
+  "tree": [
+   "A17.815"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Somatosensory Cortex": {
+  "ui": "D013003",
+  "heading": "Somatosensory Cortex",
+  "scope": "Area of the parietal lobe concerned with receiving sensations such as movement, pain, pressure, position, temperature, touch, and vibration. It lies posterior to the central sulcus.",
+  "entry": [
+   "Cortex, Somatosensory",
+   "Primary Somatosensory Cortex",
+   "Cortex, Primary Somatosensory",
+   "Primary Somatosensory Cortices",
+   "Somatosensory Cortex, Primary",
+   "Anterior Parietal Cortex",
+   "Cortex, Anterior Parietal"
+  ],
+  "tree": [
+   "A08.186.211.200.885.287.500.670.675",
+   "A08.186.211.200.885.287.500.814.906"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Sphenoid Bone": {
+  "ui": "D013100",
+  "heading": "Sphenoid Bone",
+  "scope": "An irregular unpaired bone situated at the SKULL BASE and wedged between the frontal, temporal, and occipital bones (FRONTAL BONE; TEMPORAL BONE; OCCIPITAL BONE). Sphenoid bone consists of a median body and three pairs of processes resembling a bat with spread wings. The body is hollowed out in its inferior to form two large cavities (SPHENOID SINUS).",
+  "entry": [
+   "Bone, Sphenoid",
+   "Sphenoid Bones",
+   "Greater Sphenoid Wing",
+   "Greater Sphenoid Wings",
+   "Sphenoid Wing, Greater"
+  ],
+  "tree": [
+   "A02.835.232.781.802"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Spleen": {
+  "ui": "D013154",
+  "heading": "Spleen",
+  "scope": "An encapsulated lymphatic organ through which venous blood filters.",
+  "entry": [],
+  "tree": [
+   "A10.549.700",
+   "A15.382.520.604.700"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Splenic Artery": {
+  "ui": "D013157",
+  "heading": "Splenic Artery",
+  "scope": "The largest branch of the celiac trunk with distribution to the spleen, pancreas, stomach and greater omentum.",
+  "entry": [
+   "Arteries, Splenic",
+   "Artery, Splenic",
+   "Splenic Arteries"
+  ],
+  "tree": [
+   "A07.015.114.814"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Splenic Vein": {
+  "ui": "D013162",
+  "heading": "Splenic Vein",
+  "scope": "Vein formed by the union (at the hilus of the spleen) of several small veins from the stomach, pancreas, spleen and mesentery.",
+  "entry": [
+   "Splenic Veins",
+   "Vein, Splenic",
+   "Veins, Splenic"
+  ],
+  "tree": [
+   "A07.015.908.670.730"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Sternum": {
+  "ui": "D013249",
+  "heading": "Sternum",
+  "scope": "A long, narrow, and flat bone commonly known as BREASTBONE occurring in the midsection of the anterior thoracic segment or chest region, which stabilizes the rib cage and serves as the point of origin for several muscles that move the arms, head, and neck.",
+  "entry": [],
+  "tree": [
+   "A02.835.232.570.750"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Stomach": {
+  "ui": "D013270",
+  "heading": "Stomach",
+  "scope": "An organ of digestion situated in the left upper quadrant of the abdomen between the termination of the ESOPHAGUS and the beginning of the DUODENUM.",
+  "entry": [
+   "Stomachs"
+  ],
+  "tree": [
+   "A03.556.875.875"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Subclavian Artery": {
+  "ui": "D013348",
+  "heading": "Subclavian Artery",
+  "scope": "Artery arising from the brachiocephalic trunk on the right side and from the arch of the aorta on the left side. It distributes to the neck, thoracic wall, spinal cord, brain, meninges, and upper limb.",
+  "entry": [
+   "Arteries, Subclavian",
+   "Artery, Subclavian",
+   "Subclavian Arteries"
+  ],
+  "tree": [
+   "A07.015.114.839"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Subclavian Vein": {
+  "ui": "D013350",
+  "heading": "Subclavian Vein",
+  "scope": "The continuation of the axillary vein which follows the subclavian artery and then joins the internal jugular vein to form the brachiocephalic vein.",
+  "entry": [
+   "Subclavian Veins",
+   "Veins, Subclavian",
+   "Vein, Subclavian"
+  ],
+  "tree": [
+   "A07.015.908.877"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Superficial Back Muscles": {
+  "ui": "D064171",
+  "heading": "Superficial Back Muscles",
+  "scope": "The top layer of the back muscles whose function is to move the SCAPULA. This group of muscles consists of the trapezius, latissimus dorsi, rhomboid major, rhomboid minor and levator scapulae.",
+  "entry": [
+   "Back Muscles, Superficial",
+   "Back Muscle, Superficial",
+   "Muscles, Superficial Back",
+   "Muscle, Superficial Back",
+   "Superficial Back Muscle",
+   "Trapezius",
+   "Trapezius Muscle"
+  ],
+  "tree": [
+   "A02.633.567.175.875"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Superior Colliculi": {
+  "ui": "D013477",
+  "heading": "Superior Colliculi",
+  "scope": "The anterior pair of the quadrigeminal bodies which coordinate the general behavioral orienting responses to visual stimuli, such as whole-body turning, and reaching.",
+  "entry": [
+   "Colliculi, Superior",
+   "Anterior Colliculus",
+   "Colliculus, Anterior",
+   "Colliculus, Superior",
+   "Optic Lobe, Mammalian",
+   "Mammalian Optic Lobe",
+   "Mammalian Optic Lobes"
+  ],
+  "tree": [
+   "A08.186.211.132.659.800.816"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Talus": {
+  "ui": "D013628",
+  "heading": "Talus",
+  "scope": "The second largest of the TARSAL BONES. It articulates with the TIBIA and FIBULA to form the ANKLE JOINT.",
+  "entry": [
+   "Astragalus Bone",
+   "Astragalus Bones",
+   "Bone, Astragalus",
+   "Bones, Astragalus",
+   "Os Trigonum"
+  ],
+  "tree": [
+   "A02.835.232.043.300.710.780"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Tarsal Bones": {
+  "ui": "D013639",
+  "heading": "Tarsal Bones",
+  "scope": "The seven bones which form the tarsus - namely, CALCANEUS; TALUS; cuboid, navicular, and the internal, middle, and external cuneiforms.",
+  "entry": [
+   "Bones, Tarsal",
+   "Bone, Tarsal",
+   "Tarsal Bone",
+   "Tarsus Osseus",
+   "Ankle Bones",
+   "Bones, Ankle",
+   "Navicular Bone of Foot"
+  ],
+  "tree": [
+   "A02.835.232.043.300.710"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Temporal Bone": {
+  "ui": "D013701",
+  "heading": "Temporal Bone",
+  "scope": "Either of a pair of compound bones forming the lateral (left and right) surfaces and base of the skull which contains the organs of hearing. It is a large bone formed by the fusion of parts: the squamous (the flattened anterior-superior part), the tympanic (the curved anterior-inferior part), the mastoid (the irregular posterior portion), and the petrous (the part at the base of the skull).",
+  "entry": [
+   "Bone, Temporal",
+   "Temporal Bones",
+   "Stylomastoid Foramen"
+  ],
+  "tree": [
+   "A02.835.232.781.885"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Temporal Lobe": {
+  "ui": "D013702",
+  "heading": "Temporal Lobe",
+  "scope": "Lower lateral part of the cerebral hemisphere responsible for auditory, olfactory, and semantic processing. It is located inferior to the lateral fissure and anterior to the OCCIPITAL LOBE.",
+  "entry": [
+   "Lobe, Temporal",
+   "Temporal Lobes",
+   "Temporal Cortex",
+   "Cortex, Temporal",
+   "Temporal Cortices",
+   "Temporal Region",
+   "Region, Temporal"
+  ],
+  "tree": [
+   "A08.186.211.200.885.287.500.863"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Temporal Muscle": {
+  "ui": "D013703",
+  "heading": "Temporal Muscle",
+  "scope": "A masticatory muscle whose action is closing the jaws; its posterior portion retracts the mandible.",
+  "entry": [
+   "Muscles, Temporal",
+   "Muscle, Temporal",
+   "Temporal Muscles"
+  ],
+  "tree": [
+   "A02.633.567.600.850",
+   "A14.530.940"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Testis": {
+  "ui": "D013737",
+  "heading": "Testis",
+  "scope": "The male gonad containing two functional parts: the SEMINIFEROUS TUBULES for the production and transport of male germ cells (SPERMATOGENESIS) and the interstitial compartment containing LEYDIG CELLS that produce ANDROGENS.",
+  "entry": [
+   "Testes",
+   "Testicles",
+   "Testicle"
+  ],
+  "tree": [
+   "A05.360.444.849",
+   "A05.360.576.782",
+   "A06.300.312.782"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Thalamus": {
+  "ui": "D013788",
+  "heading": "Thalamus",
+  "scope": "Paired bodies containing mostly GRAY MATTER and forming part of the lateral wall of the THIRD VENTRICLE of the brain.",
+  "entry": [
+   "Thalamencephalon",
+   "Thalamencephalons"
+  ],
+  "tree": [
+   "A08.186.211.200.317.826"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Thigh": {
+  "ui": "D013848",
+  "heading": "Thigh",
+  "scope": "The superior part of the lower extremity between the HIP and the KNEE.",
+  "entry": [
+   "Thighs"
+  ],
+  "tree": [
+   "A01.378.610.750"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Third Ventricle": {
+  "ui": "D020542",
+  "heading": "Third Ventricle",
+  "scope": "A narrow cleft inferior to the CORPUS CALLOSUM, within the DIENCEPHALON, between the paired thalami. Its floor is formed by the HYPOTHALAMUS, its anterior wall by the lamina terminalis, and its roof by EPENDYMA. It communicates with the FOURTH VENTRICLE by the CEREBRAL AQUEDUCT, and with the LATERAL VENTRICLES by the interventricular foramina.",
+  "entry": [
+   "Third Ventricles",
+   "Ventricles, Third",
+   "Ventricle, Third",
+   "3rd Ventricle",
+   "3rd Ventricles",
+   "Ventricle, 3rd",
+   "Ventricles, 3rd"
+  ],
+  "tree": [
+   "A08.186.211.140.840"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Thoracic Vertebrae": {
+  "ui": "D013904",
+  "heading": "Thoracic Vertebrae",
+  "scope": "A group of twelve VERTEBRAE connected to the ribs that support the upper trunk region.",
+  "entry": [
+   "Vertebrae, Thoracic"
+  ],
+  "tree": [
+   "A02.835.232.834.892"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Thymus Gland": {
+  "ui": "D013950",
+  "heading": "Thymus Gland",
+  "scope": "A single, unpaired primary lymphoid organ situated in the MEDIASTINUM, extending superiorly into the neck to the lower edge of the THYROID GLAND and inferiorly to the fourth costal cartilage. It is necessary for normal development of immunologic function early in life. By puberty, it begins to involute and much of the tissue is replaced by fat.",
+  "entry": [
+   "Glands, Thymus",
+   "Gland, Thymus",
+   "Thymus Glands",
+   "Thymus"
+  ],
+  "tree": [
+   "A10.549.750",
+   "A15.382.520.604.750"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Thyroid Cartilage": {
+  "ui": "D013957",
+  "heading": "Thyroid Cartilage",
+  "scope": "The largest cartilage of the larynx consisting of two laminae fusing anteriorly at an acute angle in the midline of the neck. The point of fusion forms a subcutaneous projection known as the Adam's apple.",
+  "entry": [
+   "Cartilages, Thyroid",
+   "Cartilage, Thyroid",
+   "Thyroid Cartilages"
+  ],
+  "tree": [
+   "A02.165.257.625.870",
+   "A02.165.407.500.870",
+   "A04.329.591.870"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Tibia": {
+  "ui": "D013977",
+  "heading": "Tibia",
+  "scope": "The second longest bone of the skeleton. It is located on the medial side of the lower leg, articulating with the FIBULA laterally, the TALUS distally, and the FEMUR proximally.",
+  "entry": [
+   "Tibias"
+  ],
+  "tree": [
+   "A02.835.232.043.650.883"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Toe Phalanges": {
+  "ui": "D050277",
+  "heading": "Toe Phalanges",
+  "scope": "Bones that make up the SKELETON of the TOES, consisting of two for the great toe, and three for each of the other toes.",
+  "entry": [
+   "Phalanges, Toe",
+   "Bones of Toes",
+   "Toes Bones",
+   "Phalanges of Toes",
+   "Toe Bones",
+   "Bones, Toe"
+  ],
+  "tree": [
+   "A02.835.232.043.300.800"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Trachea": {
+  "ui": "D014132",
+  "heading": "Trachea",
+  "scope": "The cartilaginous and membranous tube descending from the larynx and branching into the right and left main bronchi.",
+  "entry": [
+   "Tracheas"
+  ],
+  "tree": [
+   "A04.889"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Tricuspid Valve": {
+  "ui": "D014261",
+  "heading": "Tricuspid Valve",
+  "scope": "The valve consisting of three cusps situated between the right atrium and right ventricle of the heart.",
+  "entry": [
+   "Tricuspid Valves",
+   "Valves, Tricuspid",
+   "Valve, Tricuspid"
+  ],
+  "tree": [
+   "A07.541.510.893"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Ulna": {
+  "ui": "D014457",
+  "heading": "Ulna",
+  "scope": "The inner and longer bone of the FOREARM.",
+  "entry": [
+   "Ulnas",
+   "Trochlear Notch",
+   "Trochlear Notchs",
+   "Semilunar Notch",
+   "Semilunar Notchs",
+   "Ulnar Trochlear Groove",
+   "Trochlear Groove, Ulnar"
+  ],
+  "tree": [
+   "A02.835.232.087.090.850"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Ureter": {
+  "ui": "D014513",
+  "heading": "Ureter",
+  "scope": "One of a pair of thick-walled tubes that transports urine from the KIDNEY PELVIS to the URINARY BLADDER.",
+  "entry": [
+   "Ureters"
+  ],
+  "tree": [
+   "A05.810.776"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Urethra": {
+  "ui": "D014521",
+  "heading": "Urethra",
+  "scope": "A tube that transports URINE from the URINARY BLADDER to the outside of the body in both the sexes. It also has a reproductive function in the male by providing a passage for SPERM.",
+  "entry": [
+   "Urethras",
+   "Urethral Sphincters",
+   "Sphincter, Urethral",
+   "Urethral Sphincter",
+   "External Urinary Sphincter",
+   "External Urinary Sphincters",
+   "Sphincter, External Urinary"
+  ],
+  "tree": [
+   "A05.360.444.492.726",
+   "A05.810.876"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Urinary Bladder": {
+  "ui": "D001743",
+  "heading": "Urinary Bladder",
+  "scope": "A musculomembranous sac along the URINARY TRACT. URINE flows from the KIDNEYS into the bladder via the ureters (URETER), and is held there until URINATION.",
+  "entry": [
+   "Bladder, Urinary",
+   "Bladder",
+   "Bladder Detrusor Muscle",
+   "Bladder Detrusor Muscles",
+   "Detrusor Muscle, Bladder",
+   "Detrusor Muscles, Bladder",
+   "Detrusor Urinae"
+  ],
+  "tree": [
+   "A05.810.890"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Vas Deferens": {
+  "ui": "D014649",
+  "heading": "Vas Deferens",
+  "scope": "The excretory duct of the testes that carries SPERMATOZOA. It rises from the SCROTUM and joins the SEMINAL VESICLES to form the ejaculatory duct.",
+  "entry": [
+   "Deferens, Vas",
+   "Ductus Deferens",
+   "Deferens, Ductus"
+  ],
+  "tree": [
+   "A05.360.444.930"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Vena Cava, Inferior": {
+  "ui": "D014682",
+  "heading": "Vena Cava, Inferior",
+  "scope": "The venous trunk which receives blood from the lower extremities and from the pelvic and abdominal organs.",
+  "entry": [
+   "Inferior Vena Cavas",
+   "Vena Cavas, Inferior",
+   "Inferior Vena Cava"
+  ],
+  "tree": [
+   "A07.015.908.949.648"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Vena Cava, Superior": {
+  "ui": "D014683",
+  "heading": "Vena Cava, Superior",
+  "scope": "The venous trunk which returns blood from the head, neck, upper extremities and chest.",
+  "entry": [
+   "Superior Vena Cavas",
+   "Vena Cavas, Superior",
+   "Superior Vena Cava"
+  ],
+  "tree": [
+   "A07.015.908.949.815"
+  ],
+  "retrieved": "2026-12-24"
+ },
+ "Zygoma": {
+  "ui": "D015050",
+  "heading": "Zygoma",
+  "scope": "Either of a pair of bones that form the prominent part of the CHEEK and contribute to the ORBIT on each side of the SKULL.",
+  "entry": [
+   "Zygomas",
+   "Cheek Bone",
+   "Bone, Cheek",
+   "Bones, Cheek",
+   "Cheek Bones",
+   "Jugal Bone",
+   "Bone, Jugal"
+  ],
+  "tree": [
+   "A02.835.232.781.324.995"
+  ],
+  "retrieved": "2026-12-24"
+ }
+}
