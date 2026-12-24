@@ -2,7 +2,7 @@
 
 An open, browser-based 3D atlas of human anatomy for study: click any structure to name and measure it, show or hide organ systems, cut the body with sliding planes, separate the parts, and fly through regions on guided tours. Built on **BodyParts3D**, an MRI-segmented whole-body dataset with about 2,000 structures labelled with Foundational Model of Anatomy (FMA) terms, so shapes, sizes and positions are those of a real adult body and names come from a controlled vocabulary rather than from the author.
 
-**Status: v0.5.** All 934 BodyParts3D meshes in twelve systems, four peelable layers (skin, muscles, organs, bones) and seven body regions, two detail levels, meshopt-compressed, loaded by layer and region. Cut planes show solid cut faces. Each region has a guided tour. Two structures can be compared side by side. Search understands common and Latin synonyms. 199 notes cover 684 structures: a verified one-sentence definition from MeSH and an unverified teaching paragraph, each keyed, with a sources and licences page (`viewer/sources.html`). The whole view is in the URL, so a link reproduces it. The interface passes an axe-core scan and is fully keyboard-operable ([ACCESSIBILITY.md](ACCESSIBILITY.md)). Open `viewer/index.html` over HTTP (`python3 -m http.server --directory viewer`) or see the hosted copy once the site integration lands.
+**Status: v1.0.** All 934 BodyParts3D meshes in twelve systems, four peelable layers (skin, muscles, organs, bones) and seven body regions, two detail levels, meshopt-compressed, loaded by layer and region. Cut planes show solid cut faces. Each region has a guided tour. Two structures can be compared side by side. Search understands common and Latin synonyms. Every structure has a note: a verified one-sentence definition from MeSH and an unverified teaching paragraph, each keyed, with a sources and licences page (`viewer/sources.html`). The whole view is in the URL, so a link reproduces it. The interface passes an axe-core scan and is fully keyboard-operable ([ACCESSIBILITY.md](ACCESSIBILITY.md)). three.js is vendored, so the page loads nothing from a third-party server and runs under a `script-src 'self'` policy. Open `viewer/index.html` over HTTP (`python3 -m http.server --directory viewer`); the hosted copy at collinbgeorge.com/anatomy follows the site release.
 
 Educational tool. Not clinical guidance, not a medical device, and not a substitute for a dissection course or a reviewed textbook. One male subject; see *Limits*.
 
@@ -81,7 +81,7 @@ Meshopt compression and vertex quantisation take the glTF files to roughly a thi
 
 ## 5. Viewer architecture (`viewer/`)
 
-Plain ES modules, no bundler; three.js is loaded from a CDN in the repository copy and will be vendored into the site so the page runs under a `script-src 'self'` policy. `viewer/app.js` is the entry point; the modules in `viewer/js/`:
+Plain ES modules, no bundler. three.js r170 is vendored in `viewer/vendor/three/` (the core module, `OrbitControls`, `GLTFLoader` with `BufferGeometryUtils`, the meshopt decoder and the MIT licence file), imported by relative path, so the page has no import map and loads nothing from a third-party server. The meshopt decoder is WebAssembly, so the hosting policy must allow `'wasm-unsafe-eval'` in `script-src`. `viewer/app.js` is the entry point; the modules in `viewer/js/`:
 
 - `state`: constants (palette, layers, region labels), the shared mutable state object, and helpers such as the detail-level rule
 - `scene`: renderer (stencil buffer on), lights, camera, orbit controls, camera tweens, keyboard orbit, resize and the frame loop with before- and after-render hooks
@@ -105,16 +105,16 @@ Palette and type follow collinbgeorge.com (navy, gold, Georgia headings, Inter t
 
 Names and identifiers come from the FMA labels shipped with the data and are shown as given. Each note has two parts, each with its own verification key, (P) checked against the bibliographic record, (F) checked against the full text or the record itself, (U) unverified:
 
-- **Definition (F).** The scope note of the matching Medical Subject Headings (MeSH) descriptor, quoted verbatim from the National Library of Medicine record retrieved through NCBI E-utilities (`tools/fetch-mesh.py`, results in `tools/notes/mesh.json` with the descriptor id and retrieval date). Of the 199 notes, 116 use the descriptor for the structure itself, 10 a descriptor that lists the structure as an entry term, 59 the descriptor for the group the structure belongs to (hamstring muscles, carpal bones) and 14 a broader heading (forearm, buttocks); the panel says which. Tour captions show the definition only in the first two cases.
-- **Note (U).** A teaching paragraph written for the atlas: what the structure is, where it lies, what it does and the points most often examined. These have not yet been checked against a reference text and are labelled unverified in the panel and on the sources page. The reference against which they are to be checked is Standring S, ed. Gray's Anatomy, 42nd ed., Elsevier, 2020 (bibliographic record verified in the NLM Catalog, ID 9918646086806676; key P). Checking a note against the text raises its key to F.
+- **Definition (F).** The scope note of the matching Medical Subject Headings (MeSH) descriptor, quoted verbatim from the National Library of Medicine record retrieved through NCBI E-utilities (`tools/fetch-mesh.py`, results in `tools/notes/mesh.json` with the descriptor id and retrieval date). Of the 249 notes, 148 use the descriptor for the structure itself, 11 a descriptor that lists the structure as an entry term, 71 the descriptor for the group the structure belongs to (hamstring muscles, facial muscles, carpal bones) and 19 a broader heading (forearm, wrist, buttocks); the panel says which. Tour captions show the definition only in the first two cases.
+- **Note (U).** A teaching paragraph written for the atlas: what the structure is, where it lies, what it does and the points most often examined. These have not yet been checked against a reference text and are labelled unverified in the panel and on the sources page; the reference text could not be retrieved from the build environment, so the check is scheduled for a later release. The reference against which they are to be checked is Standring S, ed. Gray's Anatomy, 42nd ed., Elsevier, 2020 (bibliographic record verified in the NLM Catalog, ID 9918646086806676; key P). Checking a note against the text raises its key to F.
 
-The map from structures to descriptors is `tools/notes/map.json`, the note text is `tools/notes/notes.txt`, and `tools/build-notes.py` assembles `viewer/models/notes.json` and generates `viewer/sources.html`. Bilateral structures and the named parts of one muscle share a note. A structure without a note shows its name, systems and measurements only; the atlas never fills a gap with generated text presented as sourced.
+The map from structures to descriptors is `tools/notes/map.json`, the note text is `tools/notes/notes.txt`, and `tools/build-notes.py` assembles `viewer/models/notes.json` and generates `viewer/sources.html`. Bilateral structures and the named parts of one muscle share a note; the small muscles of the hand, of the foot and of facial expression share one note per group. Since v1.0 every structure has a note; the atlas never presents generated text as sourced.
 
 StatPearls (NCBI Bookshelf) and the FMA's own definitions were considered as sources; neither could be retrieved from the build environment, so they remain options for a later release.
 
 ## 7. Site integration
 
-The atlas is its own repository, pinned by the CM-2026 site builder like the other projects, and served at `/anatomy` on collinbgeorge.com. Constraints inherited from the site: no inline scripts or styles, all assets same-origin, 25 MB per file. The attribution line in `LICENSE-DATA.md` appears in the page footer and on the project card.
+The atlas is its own repository, pinned by the CM-2026 site builder like the other projects, and served at `/anatomy` on collinbgeorge.com: the builder copies `viewer/` to `/anatomy/`, rewrites page links to clean URLs and adds canonical links; the Markdown files at the repository root become reading pages under the project. Constraints inherited from the site: no inline scripts, all assets same-origin, 25 MB per file (the largest model file is under 5 MB). The site policy adds `'wasm-unsafe-eval'` for the meshopt decoder. The attribution line in `LICENSE-DATA.md` appears in the page footer and on the project card. The site build fetches pinned sources from GitHub without credentials, so the repository must be public for the build to succeed.
 
 ## 8. Milestones
 
@@ -125,7 +125,8 @@ The atlas is its own repository, pinned by the CM-2026 site builder like the oth
 | 0.3 | Muscular, nervous and sense systems, skin; layers with a peel slider; search with synonyms and keyboard | Done: all 934 mirror meshes in; every system and layer toggles; search matches synonyms and spellings |
 | 0.4 | Module split, cut caps, tours per region, compare mode, keyboard and screen-reader pass | Done: tours for all seven regions plus the fly-through; axe-core 0 violations in light, dark and phone layouts; checklist in ACCESSIBILITY.md |
 | 0.5 | Sourced notes for the first 150 structures; licence and citation pages | Done: 199 notes over 684 structures, MeSH definitions keyed F, teaching notes keyed U, sources page, full view state in the URL |
-| 1.0 | Site launch at /anatomy; vendored three.js; notes checked against the reference text, remaining structures scheduled by region | Live, budgets met, render tests green |
+| 1.0 | Site launch at /anatomy; vendored three.js; notes for the remaining structures | Done in the atlas: three.js vendored, 249 notes over all 934 structures, render test green; site pull request prepared. Not done: notes checked against the reference text (text not reachable from the build environment) |
+| 1.1 | Teaching notes checked against Gray's Anatomy and raised to F; StatPearls or FMA definitions if they become retrievable | Every note keyed F or withdrawn |
 
 ## 9. Limits
 
@@ -159,11 +160,11 @@ python3 tools/build.py /path/to/BodyParts3D_data classes.json tools/stl-ids.txt 
 
 `tools/stl-ids.txt` lists the mesh ids in the mirror's `stl/` folder and is also the v0.3 selection (every mesh); `tools/select-0.2.txt` is the v0.2 subset. `tools/synonyms.json` is the synonym table the build attaches to parts.
 
-Headless render test (needs Playwright and an extracted copy of the `three@0.170.0` npm package, served in place of the CDN; `@axe-core/playwright` on the module path adds the accessibility scan, otherwise it is skipped with a note):
+Headless render test (needs Playwright; `@axe-core/playwright` on the module path adds the accessibility scan, otherwise it is skipped with a note). It fails if the page requests anything from another origin:
 
 ```bash
 python3 -m http.server 8765 --directory viewer &
-THREE_DIR=vendor/three node tools/render-test.js
+node tools/render-test.js
 ```
 
 The test walks regions, layers, peel, systems, cut planes with and without caps, explode, selection, search, a region tour, compare, keyboard control of the model and dark mode, screenshots each state, runs axe on three layouts and fails on any console error, page error or serious axe violation. `window.atlas` exposes the state object and cap statistics for debugging.

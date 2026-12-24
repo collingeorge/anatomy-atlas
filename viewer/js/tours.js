@@ -1,5 +1,5 @@
 // Guided tours: a whole-body fly-through, and per-region stops that frame, label and describe structures.
-import * as THREE from 'three';
+import * as THREE from '../vendor/three/three.module.js';
 import { S, LAYERS, LAYER_OF, byName, shownMesh, activeLod, reducedMotion, $ } from './state.js';
 import { camera, controls, moveCamera, cancelTween, frameDistance, onFrame } from './scene.js';
 import { regionBox, setRegion } from './regions.js';

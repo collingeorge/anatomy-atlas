@@ -1,10 +1,10 @@
-// Headless render test for the viewer. Serves the CDN modules from a local copy of the
-// three@0.170.0 npm package so the test runs offline, loads the page, exercises region,
-// system, cut, explode and selection controls, screenshots each state and fails on any
-// console error or page error.
+// Headless render test for the viewer. Loads the page (three.js is vendored, so the test
+// runs offline and fails on any request to another origin), exercises region, system, cut,
+// explode and selection controls, screenshots each state and fails on any console error
+// or page error.
 //
 //   python3 -m http.server 8765 --directory viewer &
-//   THREE_DIR=vendor/three node tools/render-test.js
+//   node tools/render-test.js
 const { chromium } = require('playwright');
 let AxeBuilder = null; try { AxeBuilder = require('@axe-core/playwright').default; } catch { console.log('axe-core not installed: accessibility scan skipped (npm install @axe-core/playwright)'); }
 async function axe(page, label, errs) {
@@ -16,18 +16,16 @@ async function axe(page, label, errs) {
   if (bad.length) errs.push(`axe ${label}: ${bad.map(v => v.id).join(', ')}`);
 }
 const fs = require('fs'), path = require('path');
-const V = process.env.THREE_DIR || 'vendor/three/';  // extracted npm package three@0.170.0
 const BASE = process.env.VIEWER_URL || 'http://localhost:8765/index.html';
 const OUT = process.env.SHOT_DIR || 'test-output';
 fs.mkdirSync(OUT, { recursive: true });
 
+// 1.0: three.js is vendored, so any request to another origin is a failure.
 function routeCdn(page) {
-  return page.route('https://cdn.jsdelivr.net/**', r => {
-    const u = new URL(r.request().url()); const f = path.join(V, u.pathname.replace(/^\/npm\/three@0\.170\.0\//, ''));
-    if (fs.existsSync(f)) r.fulfill({ status: 200, contentType: 'application/javascript', body: fs.readFileSync(f) });
-    else r.fulfill({ status: 404, body: 'not found: ' + f });
-  });
+  page.on('request', r => { const u = new URL(r.request ? r.request().url() : r.url()); if (!/^(localhost|127\.0\.0\.1)$/.test(u.hostname)) errs.push('third-party request: ' + u.href); });
+  return Promise.resolve();
 }
+const errs = [];
 const settled = (p) => p.waitForFunction(() => /structures/.test(document.getElementById('status').textContent), null, { timeout: 120000 });
 // wait until the structure count has stopped changing (files arrive in stages), at most 90 s
 async function stable(p) {
@@ -36,7 +34,7 @@ async function stable(p) {
 }
 
 (async () => {
-  const b = await chromium.launch(); const errs = [];
+  const b = await chromium.launch();
   const ctx = await b.newContext({ viewport: { width: 1400, height: 900 }, deviceScaleFactor: 1 });
   const p = await ctx.newPage();
   p.on('console', m => { if (m.type() === 'error') errs.push('console: ' + m.text().slice(0, 300)); });

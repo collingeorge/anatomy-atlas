@@ -1,7 +1,7 @@
 // Manifest, part registry and glTF files on demand, staged by layer and detail.
-import * as THREE from 'three';
-import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import * as THREE from '../vendor/three/three.module.js';
+import { GLTFLoader } from '../vendor/three/GLTFLoader.js';
+import { MeshoptDecoder } from '../vendor/three/meshopt_decoder.module.js';
 import { S, LAYERS, LAYER_OF, colorFor, wanted, activeLod, prefersLow } from './state.js';
 import { root } from './scene.js';
 import { applyVisibility } from './visibility.js';

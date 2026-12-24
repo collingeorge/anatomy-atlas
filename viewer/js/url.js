@@ -1,5 +1,5 @@
 // The whole view in the URL hash, so a link reproduces region, layers, peel, cut, explode, selection and camera.
-import * as THREE from 'three';
+import * as THREE from '../vendor/three/three.module.js';
 import { S, LAYERS, $ } from './state.js';
 import { camera, controls } from './scene.js';
 import { setRegion, validRegion } from './regions.js';

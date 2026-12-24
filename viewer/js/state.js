@@ -1,5 +1,5 @@
 // Shared constants and mutable viewer state. Every module imports from here; nothing here imports a module.
-import * as THREE from 'three';
+import * as THREE from '../vendor/three/three.module.js';
 
 export const SYSTEM_COLOR = {
   skeletal: 0xe6dcc3, cardiovascular: 0xb0413e, respiratory: 0xd99a94, alimentary: 0xa5634d,
