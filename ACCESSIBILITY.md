@@ -1,6 +1,6 @@
-# Accessibility checklist (v1.0)
+# Accessibility checklist (v1.1)
 
-Checked on 2026-12-24 against the viewer at milestone 1.0 with headless Chromium, `tools/render-test.js` and axe-core 4 (`@axe-core/playwright`, rule sets wcag2a, wcag2aa, wcag21aa, best-practice). "Passes" below means the automated check passed or the behaviour was exercised by the test; a 3D canvas has limits that no checklist removes, and they are listed at the end.
+Checked on 2026-12-27 against the viewer at milestone 1.1 with headless Chromium, `tools/render-test.js` and axe-core 4 (`@axe-core/playwright`, rule sets wcag2a, wcag2aa, wcag21aa, best-practice). "Passes" below means the automated check passed or the behaviour was exercised by the test; a 3D canvas has limits that no checklist removes, and they are listed at the end.
 
 | Item | Status | How it is met |
 |---|---|---|

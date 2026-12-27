@@ -12,13 +12,27 @@ for line in open(os.path.join(N, 'notes.txt'), encoding='utf-8'):
     if line.startswith('== '): cur = line[3:].strip(); notes[cur] = ''
     elif cur: notes[cur] += line
 notes = {k: ' '.join(v.split()) for k, v in notes.items()}
+# review.json: the verification ledger for the teaching notes (tools/notes/REVIEW.md describes the procedure)
+review = json.load(open(os.path.join(N, 'review.json')))
+REV = review['reviews']
+def check_review():
+    ids = {e['id'] for e in mp}
+    missing = sorted(ids - set(REV)); extra = sorted(set(REV) - ids)
+    if missing or extra: raise SystemExit(f'review.json out of step with map.json: missing {missing[:5]}, extra {extra[:5]}')
+    for k, r in REV.items():
+        if r['status'] not in ('pending', 'confirmed', 'withdrawn'): raise SystemExit(f'review.json: {k}: unknown status {r["status"]!r}')
+        if r['status'] != 'pending' and not (r.get('reviewer') and r.get('date')): raise SystemExit(f'review.json: {k}: {r["status"]} needs reviewer and date')
+        if r['status'] == 'confirmed' and not r.get('pages'): raise SystemExit(f'review.json: {k}: confirmed needs the pages read')
+check_review()
+nConfirmed = sum(1 for r in REV.values() if r['status'] == 'confirmed'); nWithdrawn = sum(1 for r in REV.values() if r['status'] == 'withdrawn')
 BROADER = {'Arm', 'Forearm', 'Leg', 'Thigh', 'Buttocks', 'Fascia Lata', 'Stomach', 'Abdominal Wall', 'Anal Canal', 'Colon', 'Intermediate Back Muscles'}
 LABEL = {'obliques': 'abdominal oblique muscles', 'forearm-flexors': 'flexor muscles of the forearm', 'forearm-extensors': 'extensor muscles of the forearm', 'carpal': 'carpal bones', 'tarsal': 'tarsal bones', 'phalanx-hand': 'phalanges of the hand', 'phalanx-foot': 'phalanges of the foot', 'intercostals': 'intercostal muscles', 'colliculi': 'superior and inferior colliculi', 'geniculate': 'geniculate bodies', 'taeniae': 'taeniae coli', 'penis': 'penis', 'heart': 'heart', 'lung': 'lung', 'thoracic-aorta': 'thoracic aorta', 'iliac-arteries': 'iliac arteries', 'iliac-veins': 'iliac veins', 'coronary-arteries': 'coronary arteries', 'rib': 'ribs', 'sternum': 'sternum', 'fibularis': 'fibularis muscles', 'adductors': 'adductor muscles of the thigh', 'hamstrings': 'hamstring muscles', 'quadriceps': 'quadriceps femoris', 'erector-spinae': 'erector spinae', 'rotator-cuff': 'rotator cuff muscles', 'pelvic-floor': 'pelvic floor muscles', 'gluteus-medius-minimus': 'gluteus medius and minimus', 'scalenes': 'scalene muscles', 'rhomboids': 'rhomboid muscles', 'papillary-muscles': 'papillary muscles', 'frontal-gyri': 'frontal gyri', 'temporal-gyri': 'temporal gyri', 'parietal-lobe': 'parietal lobe', 'internal-capsule': 'internal capsule', 'choroid-plexus': 'choroid plexus', 'mesenteric-veins': 'superior mesenteric vein', 'gastric-artery': 'gastric arteries', 'cervical-vertebra': 'cervical vertebrae (C3 to C7)', 'thoracic-vertebra': 'thoracic vertebrae', 'lumbar-vertebra': 'lumbar vertebrae', 'intervertebral-disk': 'intervertebral discs', 'costal-cartilage': 'costal cartilages', 'metacarpal': 'metacarpal bones', 'metatarsal': 'metatarsal bones', 'incisor': 'incisor teeth', 'canine': 'canine teeth', 'premolar': 'premolar teeth', 'molar': 'molar teeth'}
 today = datetime.date.today().isoformat()
 out = {
   'generated': today,
   'key': {'P': 'checked against the bibliographic record', 'F': 'checked against the full text or record itself', 'U': 'unverified: written for the atlas and not yet checked against a reference text'},
-  'ref': {'text': "Standring S, editor-in-chief. Gray's anatomy: the anatomical basis of clinical practice. 42nd ed. Amsterdam: Elsevier; 2020. ISBN 9780702077050.", 'nlmid': '9918646086806676', 'key': 'P', 'note': 'Bibliographic record verified in the NLM Catalog on ' + today + '. The teaching notes have not yet been checked against this text.'},
+  'ref': {'text': review['reference']['text'], 'short': "Gray's Anatomy, 42nd ed. (Standring, 2020)", 'nlmid': review['reference']['nlmid'], 'key': 'P', 'note': 'Bibliographic record verified in the NLM Catalog. ' + (f'{nConfirmed} of {len(REV)} teaching notes have been checked against this text.' if nConfirmed else 'The teaching notes have not yet been checked against this text.')},
+  'review': {'confirmed': nConfirmed, 'withdrawn': nWithdrawn, 'pending': len(REV) - nConfirmed - nWithdrawn},
   'mesh': {'source': 'Medical Subject Headings (MeSH), U.S. National Library of Medicine, Bethesda (MD). Descriptor scope notes retrieved through NCBI E-utilities (db=mesh).', 'retrieved': max(v['retrieved'] for v in mesh.values()), 'key': 'F'},
   'entries': {}, 'byPart': {}}
 parts = manifest['parts']
@@ -36,11 +50,12 @@ for e in mp:
       'label': LABEL.get(e['id'], e['id'].replace('-', ' ')), 'parts': [p['id'] for p in hit],
       'mesh': ({'ui': m['ui'], 'heading': m['heading'], 'scope': m['scope'], 'rel': rel} if m.get('ui') else None),
       'meshExtra': [{'ui': x['ui'], 'heading': x['heading'], 'scope': x['scope']} for x in extra],
-      'note': notes[e['id']], 'key': 'U'}
+      'note': None if REV[e['id']]['status'] == 'withdrawn' else notes[e['id']], 'key': 'F' if REV[e['id']]['status'] == 'confirmed' else ('W' if REV[e['id']]['status'] == 'withdrawn' else 'U'),
+      'review': ({'pages': REV[e['id']]['pages'], 'date': REV[e['id']]['date']} if REV[e['id']]['status'] == 'confirmed' else None)}
     for p in hit: out['byPart'][p['id']] = e['id']
 json.dump(out, open(os.path.join(ROOT, 'viewer/models/notes.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 nE, nP = len(out['entries']), len(out['byPart']); nSame = sum(1 for v in out['entries'].values() if v['mesh'] and v['mesh']['rel'] == 'same')
-print(f'notes.json: {nE} notes covering {nP} of {len(parts)} structures; MeSH definitions: {sum(1 for v in out["entries"].values() if v["mesh"])} ({nSame} for the structure itself)')
+print(f'notes.json: {nE} notes covering {nP} of {len(parts)} structures; MeSH definitions: {sum(1 for v in out["entries"].values() if v["mesh"])} ({nSame} for the structure itself); review: {nConfirmed} confirmed (F), {nWithdrawn} withdrawn, {len(REV) - nConfirmed - nWithdrawn} pending (U)')
 
 # ---- sources.html ----
 def esc(s): return html.escape(s, quote=True)
@@ -52,7 +67,9 @@ for sysname in manifest['systems']:
         mh = v['mesh']
         rel = {'same': 'descriptor for this structure', 'entry': 'descriptor listing this structure as an entry term', 'group': 'group descriptor', 'broader': 'broader heading'}[mh['rel']] if mh else ''
         link = f'<a href="https://meshb.nlm.nih.gov/record/ui?ui={mh["ui"]}">{esc(mh["heading"])}</a> ({mh["ui"]}, {rel})' if mh else '—'
-        rows.append(f'<tr><th scope="row">{esc(v["label"])}</th><td>{esc(sysname)}</td><td>{len(v["parts"])}</td><td>{link}</td><td><span class="key key--u">U</span></td></tr>')
+        rv = REV[eid]
+        keycell = {'confirmed': f'<span class="key key--f">F</span> pp. {esc(rv["pages"])}, {esc(rv["date"])}', 'withdrawn': f'withdrawn {esc(rv["date"])}', 'pending': '<span class="key key--u">U</span>'}[rv['status']]
+        rows.append(f'<tr><th scope="row">{esc(v["label"])}</th><td>{esc(sysname)}</td><td>{len(v["parts"])}</td><td>{link}</td><td>{keycell}</td></tr>')
 page = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -65,7 +82,7 @@ page = f'''<!DOCTYPE html>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div>
-    <span class="eyebrow">Anatomy atlas · 1.0</span>
+    <span class="eyebrow">Anatomy atlas · 1.1</span>
     <h1>Sources and licences</h1>
   </div>
   <nav class="chips" aria-label="Pages"><a class="chip" href="index.html">Back to the atlas</a></nav>
@@ -90,9 +107,9 @@ page = f'''<!DOCTYPE html>
 <p class="cite">Medical Subject Headings. Bethesda (MD): National Library of Medicine. MeSH descriptor data retrieved {out['mesh']['retrieved']}. NLM asks that MeSH be cited as the source of the data; it does not endorse this atlas.</p>
 
 <h2>Teaching notes</h2>
-<p>The paragraphs shown under <em>Note</em> were written for the atlas as study text: what the structure is, where it lies, what it does and the points most often examined. They have <strong>not yet been checked</strong> against a reference text and every one carries the key <span class="key key--u">U</span>. The reference against which they are to be verified in a later release is:</p>
+<p>The paragraphs shown under <em>Note</em> were written for the atlas as study text: what the structure is, where it lies, what it does and the points most often examined. Each is checked, claim by claim, against one reference text; a note that has been read against it carries the key <span class="key key--f">F</span> with the pages, a note not yet checked carries <span class="key key--u">U</span>, and a note that could not be supported is withdrawn (its definition stays). The reference is:</p>
 <p class="cite"><span class="key key--p">P</span> {esc(out['ref']['text'])} NLM Catalog ID {out['ref']['nlmid']}.</p>
-<p>{nE} notes cover {nP} of the {len(parts)} structures (bilateral structures and the parts of one muscle share a note). A structure without a note shows its name, systems and measurements only; the atlas does not fill a gap with generated text presented as sourced.</p>
+<p><strong>Review status:</strong> {nConfirmed} of {nE} notes checked and keyed F, {nWithdrawn} withdrawn, {nE - nConfirmed - nWithdrawn} pending (U). The ledger is <code>tools/notes/review.json</code> in the repository and the procedure is <code>tools/notes/REVIEW.md</code>. {nE} notes cover {nP} of the {len(parts)} structures (bilateral structures and the parts of one muscle share a note). The atlas does not fill a gap with generated text presented as sourced.</p>
 <table class="srcs">
   <caption>Notes and their MeSH descriptors</caption>
   <thead><tr><th scope="col">Note</th><th scope="col">System</th><th scope="col">Structures</th><th scope="col">MeSH descriptor</th><th scope="col">Note key</th></tr></thead>
@@ -105,7 +122,7 @@ page = f'''<!DOCTYPE html>
 <p><a href="https://threejs.org/">three.js</a> r170 (MIT licence; the renderer, orbit controls and glTF loader are vendored in <code>viewer/vendor/three/</code> with its licence file) renders the models; <a href="https://github.com/zeux/meshoptimizer">meshoptimizer</a> (MIT licence) compressed them, and its decoder is vendored alongside. No script is loaded from a third-party server. The atlas code is released under the MIT licence; see the repository.</p>
 
 <h2>How to cite the atlas</h2>
-<p class="cite">George CB. Anatomy atlas, version 1.0 [interactive atlas]. 2026. Models: BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Definitions: MeSH (NLM). Available from the author.</p>
+<p class="cite">George CB. Anatomy atlas, version 1.1 [interactive atlas]. 2026. Models: BodyParts3D (DBCLS, CC BY-SA 2.1 JP). Definitions: MeSH (NLM). Available from the author.</p>
 <p>Educational demonstration, not clinical guidance. The models represent one individual; sizes and positions vary between people.</p>
 </main>
 <footer class="foot"><p>Meshes: <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/">BodyParts3D</a>, © The Database Center for Life Science, licensed under <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en">CC Attribution-Share Alike 2.1 Japan</a>. Definitions: MeSH, U.S. National Library of Medicine. Educational demonstration, not clinical guidance.</p></footer>

@@ -1,0 +1,1757 @@
+{
+ "reference": {
+  "id": "standring-2020",
+  "text": "Standring S, editor-in-chief. Gray's anatomy: the anatomical basis of clinical practice. 42nd ed. Amsterdam: Elsevier; 2020. ISBN 9780702077050.",
+  "nlmid": "9918646086806676"
+ },
+ "statuses": {
+  "pending": "not yet checked; the note is shown keyed U",
+  "confirmed": "every claim in the note was read in the reference at the pages given (after any correction to notes.txt); the note is shown keyed F with the pages",
+  "withdrawn": "the note could not be supported and is removed from the atlas; the MeSH definition stays"
+ },
+ "reviews": {
+  "frontal-bone": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "parietal-bone": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "temporal-bone": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "occipital-bone": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "sphenoid-bone": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "ethmoid": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "maxilla": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "mandible": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "zygomatic-bone": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "nasal-bone": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "hyoid-bone": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "atlas": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "axis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "cervical-vertebra": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "thoracic-vertebra": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "lumbar-vertebra": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "intervertebral-disk": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "sacrum": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "sternum": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "rib": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "costal-cartilage": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "clavicle": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "scapula": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "humerus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "radius": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "ulna": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "scaphoid": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "lunate": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "carpal": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "metacarpal": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "phalanx-hand": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "hip-bone": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "femur": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "patella": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "tibia": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "fibula": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "talus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "calcaneus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "tarsal": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "metatarsal": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "phalanx-foot": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "incisor": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "canine": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "premolar": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "molar": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "thyroid-cartilage": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "temporalis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "masseter": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "lateral-pterygoid": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "medial-pterygoid": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "orbicularis-oculi": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "orbicularis-oris": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "buccinator": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "sternocleidomastoid": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "platysma": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "scalenes": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "trapezius": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "latissimus-dorsi": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "rhomboids": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "levator-scapulae": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "erector-spinae": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "multifidus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "deltoid": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "pectoralis-major": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "pectoralis-minor": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "serratus-anterior": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "rotator-cuff": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "teres-major": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "biceps-brachii": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "triceps-brachii": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "brachialis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "brachioradialis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "forearm-flexors": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "forearm-extensors": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "intercostals": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "diaphragm": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "rectus-abdominis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "obliques": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "transversus-abdominis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "linea-alba": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "quadratus-lumborum": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "psoas-major": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "iliacus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "gluteus-maximus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "gluteus-medius-minimus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "piriformis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "tensor-fasciae-latae": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "iliotibial-tract": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "quadriceps": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "sartorius": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "adductors": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "hamstrings": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "gastrocnemius": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "soleus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "calcaneal-tendon": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "tibialis-anterior": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "tibialis-posterior": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "fibularis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "pelvic-floor": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "external-anal-sphincter": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "heart": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "mitral-valve": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "tricuspid-valve": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "pulmonary-valve": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "papillary-muscles": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "thoracic-aorta": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "brachiocephalic-artery": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "common-carotid": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "subclavian-artery": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "coronary-arteries": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "coronary-sinus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "pulmonary-artery": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "pulmonary-vein": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "superior-vena-cava": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "inferior-vena-cava": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "brachiocephalic-vein": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "internal-jugular": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "subclavian-vein": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "celiac-artery": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "superior-mesenteric-artery": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "inferior-mesenteric-artery": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "splenic-artery": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "hepatic-artery": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "gastric-artery": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "renal-artery": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "renal-vein": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "splenic-vein": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "mesenteric-veins": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "iliac-arteries": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "iliac-veins": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "trachea": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "bronchus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "lung": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "esophagus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "stomach": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "duodenum": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "jejunum": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "ileum": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "colon": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "taeniae": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "appendix": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "rectum": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "liver": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "gallbladder": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "pancreas": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "pancreatic-duct": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "kidney": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "ureter": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "urinary-bladder": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "urethra": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "prostate": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "testis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "epididymis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "deferent-duct": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "seminal-vesicle": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "penis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "adrenal-gland": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "pituitary-gland": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "pineal-body": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "thymus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "spleen": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "cerebellum": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "medulla-oblongata": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "pons": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "midbrain": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "thalamus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "hypothalamus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "corpus-callosum": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "hippocampus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "amygdala": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "caudate-nucleus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "putamen": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "globus-pallidus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "precentral-gyrus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "postcentral-gyrus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "frontal-gyri": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "temporal-gyri": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "parietal-lobe": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "occipital-lobe": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "insula": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "cingulate-gyrus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "parahippocampal-gyrus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "fornix": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "septum-pellucidum": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "optic-nerve": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "optic-chiasm": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "optic-tract": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "lateral-ventricle": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "third-ventricle": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "fourth-ventricle": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "cerebral-aqueduct": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "internal-capsule": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "colliculi": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "geniculate": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "mammillary-body": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "choroid-plexus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "eyeball": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "ear": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "skin": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "hand-intrinsics": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "foot-intrinsics": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "epicranius": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "facial-expression": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "suprahyoid": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "infrahyoid": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "prevertebral": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "suboccipital": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "splenius": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "transversospinales": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "segmental-back": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "serratus-posterior": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "hip-rotators": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "leg-extensors": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "leg-deep-flexors": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "plantaris": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "coracobrachialis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "subclavius": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "transversus-thoracis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "pyramidalis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "flexor-retinaculum": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "inguinal-ligament": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "interosseous-membrane": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "long-plantar-ligament": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "gingiva": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "inferior-nasal-concha": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "lacrimal-bone": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "palatine-bone": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "vomer": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "sesamoid-foot": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "cardiac-veins": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "lips": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "nasal-cartilages": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "eyebrows": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "hair": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "commissures": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "habenula": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "stria-medullaris": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "stria-terminalis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "tuber-cinereum": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "lamina-terminalis": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "interventricular-foramen": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "central-canal": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "cerebral-peduncle": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "brachia": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "interpeduncular-fossa": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "fusiform-gyrus": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "orbital-gyri": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "insular-gyri": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  },
+  "white-matter": {
+   "status": "pending",
+   "pages": "",
+   "reviewer": "",
+   "date": "",
+   "comment": ""
+  }
+ }
+}
