@@ -4,9 +4,61 @@
   "text": "Standring S, editor-in-chief. Gray's anatomy: the anatomical basis of clinical practice. 42nd ed. Amsterdam: Elsevier; 2020. ISBN 9780702077050.",
   "nlmid": "9918646086806676"
  },
+ "openSources": {
+  "openstax-8-2": {
+   "text": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston (TX): OpenStax; 2022. Section 8.2, Bones of the upper limb.",
+   "short": "OpenStax Anatomy and Physiology 2e, section 8.2",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+  },
+  "statpearls-carpal-bones": {
+   "text": "Tang A, Varacallo MA. Anatomy, Shoulder and Upper Limb, Hand Carpal Bones. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; updated 2022 Nov 28. PMID 30571003.",
+   "short": "StatPearls: Anatomy, Shoulder and Upper Limb, Hand Carpal Bones",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535382/"
+  },
+  "statpearls-snuffbox": {
+   "text": "Reid SH, Jozsa F, Ashurst JV. Anatomy, Shoulder and Upper Limb: Hand Anatomical Snuff Box. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; updated 2025 Jul 26. PMID 29489241.",
+   "short": "StatPearls: Anatomy, Shoulder and Upper Limb: Hand Anatomical Snuff Box",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482228/"
+  },
+  "statpearls-wrist-dislocation": {
+   "text": "Bentley TP, Hope N, Mabrouk A, Journey JD. Wrist Dislocation. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; updated 2023 Aug 14. PMID 29939534.",
+   "short": "StatPearls: Wrist Dislocation",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507712/"
+  },
+  "statpearls-perilunate": {
+   "text": "Frane N, Goldenberg W. Perilunate Dislocation. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; updated 2023 Aug 14. PMID 32491641.",
+   "short": "StatPearls: Perilunate Dislocation",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557709/"
+  },
+  "statpearls-flexor-retinaculum": {
+   "text": "Deak N, Black AC, Bordoni B. Anatomy, Shoulder and Upper Limb, Wrist Flexor Retinaculum. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; updated 2023 Oct 24. PMID 31424782.",
+   "short": "StatPearls: Anatomy, Shoulder and Upper Limb, Wrist Flexor Retinaculum",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545198/"
+  },
+  "statpearls-carpal-tunnel": {
+   "text": "Sevy JO, Sina RE, Varacallo MA. Carpal Tunnel Syndrome. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; updated 2023 Oct 29. PMID 28846321.",
+   "short": "StatPearls: Carpal Tunnel Syndrome",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448179/"
+  },
+  "dylevsky-2001": {
+   "text": "Dylevský I, Mrzena V. [Os scaphoideum: functional and clinical anatomy]. Acta Chir Orthop Traumatol Cech. 2001;68(5):327-30. PMID 11759478. Read in abstract only.",
+   "short": "Dylevský and Mrzena 2001 (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11759478/"
+  },
+  "petrou-2017": {
+   "text": "Petrou IG, Savioz-Leissing C, Gray A. Traumatic Dislocation of the Pisiform Bone. J Hand Microsurg. 2017;10(1):37. doi:10.1055/s-0037-1606206. PMID 29706735.",
+   "short": "Petrou et al. 2017",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5919795/"
+  },
+  "chen-2009": {
+   "text": "Chen NC, Jupiter JB, Jebson PJL. Sports-Related Wrist Injuries in Adults. Sports Health. 2009;1(6):469. doi:10.1177/1941738109347981. PMID 23015908.",
+   "short": "Chen et al. 2009",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3445150/"
+  }
+ },
  "statuses": {
-  "pending": "not yet checked; the note is shown keyed U",
-  "confirmed": "every claim in the note was read in the reference at the pages given (after any correction to notes.txt); the note is shown keyed F with the pages",
+  "pending": "not yet checked; the note is shown keyed U in the repository viewer and withheld on the hosted site",
+  "confirmed": "every claim in the note was read in the reference at the pages given (after any correction to notes.txt); the note is shown keyed F with the pages. A record with basis \"open\" was instead checked, with AI assistance, against the open sources it lists; it has no pages and the note names those sources",
   "withdrawn": "the note could not be supported and is removed from the atlas; the MeSH definition stays"
  },
  "reviews": {
@@ -194,24 +246,43 @@
   },
   "scaphoid": {
    "status": "confirmed",
-   "pages": "862-864",
-   "reviewer": "CBG",
+   "basis": "open",
+   "pages": "",
+   "sources": [
+    "dylevsky-2001",
+    "statpearls-snuffbox",
+    "statpearls-carpal-bones"
+   ],
+   "reviewer": "AI-assisted",
    "date": "2026-12-27",
-   "comment": "Batch 1 (skeletal). Confirmed as written."
+   "comment": "Text unchanged. Replaces the earlier record, which cited Gray's Anatomy pp. 862-864; the note now rests on the open sources listed."
   },
   "lunate": {
-   "status": "pending",
+   "status": "confirmed",
+   "basis": "open",
    "pages": "",
-   "reviewer": "",
-   "date": "",
-   "comment": ""
+   "sources": [
+    "statpearls-wrist-dislocation",
+    "statpearls-perilunate",
+    "statpearls-carpal-bones"
+   ],
+   "reviewer": "AI-assisted",
+   "date": "2026-12-27",
+   "comment": "Removed \"the carpal bone most often dislocated\": the sources call lunate dislocation rare and perilunate dislocation the commoner pattern."
   },
   "carpal": {
-   "status": "pending",
+   "status": "confirmed",
+   "basis": "open",
    "pages": "",
-   "reviewer": "",
-   "date": "",
-   "comment": ""
+   "sources": [
+    "openstax-8-2",
+    "statpearls-carpal-bones",
+    "petrou-2017",
+    "chen-2009"
+   ],
+   "reviewer": "AI-assisted",
+   "date": "2026-12-27",
+   "comment": "Sesamoid claim softened; the trapezium tubercle removed from the palpable landmarks (no source found) and the pisiform added."
   },
   "metacarpal": {
    "status": "pending",
@@ -1544,11 +1615,17 @@
    "comment": ""
   },
   "flexor-retinaculum": {
-   "status": "pending",
+   "status": "confirmed",
+   "basis": "open",
    "pages": "",
-   "reviewer": "",
-   "date": "",
-   "comment": ""
+   "sources": [
+    "openstax-8-2",
+    "statpearls-flexor-retinaculum",
+    "statpearls-carpal-tunnel"
+   ],
+   "reviewer": "AI-assisted",
+   "date": "2026-12-27",
+   "comment": "\"Swelling compresses\" changed to \"raised pressure can compress\"."
   },
   "inguinal-ligament": {
    "status": "pending",

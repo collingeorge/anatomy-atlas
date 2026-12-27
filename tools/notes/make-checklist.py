@@ -34,7 +34,7 @@ for sysname in manifest['systems']:
         r = st[eid]; tot[r['status']] += 1
         names = sorted({re.sub(r'^(left|right) ', '', byid[p]['name']) for p in v['parts'] if p in byid})
         sec.append(f"### {v['label']}  `{eid}`")
-        sec.append(f"Status: **{r['status']}**" + (f" · pp. {r['pages']} · {r['reviewer']} {r['date']}" if r['status'] != 'pending' else '') + (f" · {r['comment']}" if r.get('comment') else ''))
+        sec.append(f"Status: **{r['status']}**" + (f" · {'open sources: ' + ', '.join(r['sources']) if r.get('basis') == 'open' else 'pp. ' + r['pages']} · {r['reviewer']} {r['date']}" if r['status'] != 'pending' else '') + (f" · {r['comment']}" if r.get('comment') else ''))
         sec.append(f"Structures ({len(v['parts'])}): {', '.join(names[:12])}{' …' if len(names) > 12 else ''}")
         if v.get('mesh'): sec.append(f"MeSH ({v['mesh']['rel']}): {v['mesh']['heading']} {v['mesh']['ui']}")
         if eid in flags: sec.append('Author flags: ' + ' / '.join(flags[eid]))
