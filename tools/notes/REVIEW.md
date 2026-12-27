@@ -8,7 +8,7 @@ One text, cited once: Standring S, editor-in-chief. *Gray's anatomy: the anatomi
 
 ## What "checked" means
 
-A note is **confirmed** only when the reviewer has read, in the reference, support for **every claim** in it: each attachment, relation, action, nerve supply, variation, percentage and clinical point. The checklist splits each note into numbered claims for this purpose, and marks with ⚑ the claims most often wrong (numbers, percentages, eponyms, nerve roots). A note is not confirmed on general familiarity, on another textbook, or because most of it is right.
+A note is **confirmed** only when the reviewer has read, in the reference, support for **every claim** in it: each attachment, relation, action, nerve supply, variation, percentage and clinical point. The checklist splits each note into numbered claims for this purpose, and marks with ⚑ the claims most often wrong (numbers, percentages, eponyms, nerve roots). A note is not confirmed on general familiarity or because most of it is right. The one alternative to the reference is the open-source check described below.
 
 - A claim the reference supports as written: tick it.
 - A claim the reference states differently: correct the note in `notes.txt` (keep it short and in the atlas's voice), then tick it. Note the change in the record's `comment`.
@@ -16,6 +16,17 @@ A note is **confirmed** only when the reviewer has read, in the reference, suppo
 - A claim the reference contradicts and the correction would change the note's point: withdraw the note and say why in `comment`.
 
 The MeSH definition shown above the note is separate: it is quoted from the National Library of Medicine record and is already keyed F. The review does not touch it.
+
+## Open sources
+
+A note may instead be checked against open sources: published texts that anyone can read online, such as OpenStax, StatPearls and articles in PubMed Central. The rule is the same, support for every claim, with these differences:
+
+- The check may be done with AI assistance, and the note says so. It is never described as read in the reference.
+- Each source is read at its own page, not in a search summary, and is listed under `openSources` in `review.json` with its citation and address. A source read only in abstract says so.
+- The record has `"basis": "open"`, the `sources` that support the note, `"reviewer": "AI-assisted"` and no pages.
+- A claim no source supports is reworded or cut, and the change goes in `comment`.
+
+A note checked this way can later be read against the reference; its record is then replaced by one with pages.
 
 ## Recording a verdict
 
@@ -30,7 +41,7 @@ Edit the note's record in `review.json`:
 - `reviewer`: initials. `date`: ISO date of the reading. Both required for anything but `pending`.
 - `comment`: what was corrected or why the note was withdrawn. Free text.
 
-Then run `python3 tools/build-notes.py`. It refuses a ledger that is out of step with `map.json`, a `confirmed` record without pages, or any record without reviewer and date. The panel shows a confirmed note with the key F and the pages; a withdrawn note disappears from the panel and the definition stands; the sources page lists every note with its status, and the summary line counts them.
+Then run `python3 tools/build-notes.py`. It refuses a ledger that is out of step with `map.json`, a `confirmed` record without pages (or, with basis `open`, without listed sources), or any record without reviewer and date. The panel shows a confirmed note with the key F and the pages; a withdrawn note disappears from the panel and the definition stands; the sources page lists every note with its status, and the summary line counts them.
 
 ## Working in batches
 
@@ -38,4 +49,4 @@ Notes are grouped by system in the checklist, in the order the sources page uses
 
 ## What this review does not do
 
-It does not check the geometry, names or measurements, which come from the source dataset and are documented in the README. It does not raise the key of the MeSH definitions, which are already F. It does not make a note clinical guidance: a confirmed note is a study text that agrees with one reference, nothing more.
+It does not check the geometry, names or measurements, which come from the source dataset and are documented in the README. It does not raise the key of the MeSH definitions, which are already F. It does not make a note clinical guidance: a confirmed note is a study text that agrees with the reference or the sources it names, nothing more.

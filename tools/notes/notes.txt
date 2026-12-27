@@ -53,9 +53,9 @@ The medial bone of the forearm, larger proximally where the olecranon and corono
 == scaphoid
 The largest bone of the proximal carpal row, lying in the floor of the anatomical snuffbox. It is the most commonly fractured carpal bone; because its blood supply enters distally, fractures of the waist risk avascular necrosis of the proximal fragment.
 == lunate
-The crescent-shaped bone in the middle of the proximal carpal row, articulating with the radius above and the capitate below. It is the carpal bone most often dislocated, usually anteriorly, where it may compress the median nerve in the carpal tunnel.
+The crescent-shaped bone in the middle of the proximal carpal row, articulating with the radius above and the capitate below. Dislocation is uncommon; when it occurs the lunate usually moves anteriorly, where it may compress the median nerve in the carpal tunnel.
 == carpal
-The eight carpal bones lie in two rows: scaphoid, lunate, triquetral and pisiform proximally; trapezium, trapezoid, capitate and hamate distally. Together they form an arch whose concavity, roofed by the flexor retinaculum, is the carpal tunnel. The pisiform is a sesamoid bone in the tendon of flexor carpi ulnaris; the hook of the hamate and the tubercles of the scaphoid and trapezium are palpable landmarks.
+The eight carpal bones lie in two rows: scaphoid, lunate, triquetral and pisiform proximally; trapezium, trapezoid, capitate and hamate distally. Together they form an arch whose concavity, roofed by the flexor retinaculum, is the carpal tunnel. The pisiform is usually regarded as a sesamoid bone associated with the tendon of flexor carpi ulnaris; the pisiform, the hook of the hamate and the tubercle of the scaphoid can be felt through the skin.
 == metacarpal
 Five miniature long bones in the palm, numbered from the thumb. Each has a base articulating with the distal carpal row, a shaft and a rounded head forming the knuckle. The first metacarpal has a saddle joint with the trapezium that permits opposition of the thumb.
 == phalanx-hand
@@ -437,7 +437,7 @@ A thin sheet on the inner surface of the front of the thoracic cage, from the ba
 == pyramidalis
 A small triangular muscle in front of the lower rectus abdominis, from the pubis to the linea alba, within the rectus sheath. It tenses the linea alba and is absent in about one person in five.
 == flexor-retinaculum
-A strong band of deep fascia across the front of the wrist, attached to the scaphoid and trapezium on the lateral side and the pisiform and hook of the hamate on the medial side. With the carpal arch beneath it, it forms the carpal tunnel, through which pass the median nerve and the nine long flexor tendons of the fingers and thumb. Swelling in the tunnel compresses the median nerve, causing carpal tunnel syndrome. The ulnar nerve and artery pass superficial to it.
+A strong band of deep fascia across the front of the wrist, attached to the scaphoid and trapezium on the lateral side and the pisiform and hook of the hamate on the medial side. With the carpal arch beneath it, it forms the carpal tunnel, through which pass the median nerve and the nine long flexor tendons of the fingers and thumb. Raised pressure in the tunnel can compress the median nerve, causing carpal tunnel syndrome. The ulnar nerve and artery pass superficial to it.
 == inguinal-ligament
 The folded lower border of the aponeurosis of external oblique, stretching from the anterior superior iliac spine to the pubic tubercle. It forms the floor of the inguinal canal above and the upper boundary of the femoral triangle below; the femoral vessels and nerve and iliopsoas pass beneath it. The femoral artery enters the thigh at the mid-inguinal point, midway between the anterior superior iliac spine and the pubic symphysis; the deep inguinal ring lies just above the midpoint of the ligament itself.
 == interosseous-membrane

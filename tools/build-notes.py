@@ -14,7 +14,7 @@ for line in open(os.path.join(N, 'notes.txt'), encoding='utf-8'):
 notes = {k: ' '.join(v.split()) for k, v in notes.items()}
 # review.json: the verification ledger for the teaching notes (tools/notes/REVIEW.md describes the procedure)
 review = json.load(open(os.path.join(N, 'review.json')))
-REV = review['reviews']
+REV = review['reviews']; OPEN = review.get('openSources', {})
 def check_review():
     ids = {e['id'] for e in mp}
     missing = sorted(ids - set(REV)); extra = sorted(set(REV) - ids)
@@ -22,17 +22,21 @@ def check_review():
     for k, r in REV.items():
         if r['status'] not in ('pending', 'confirmed', 'withdrawn'): raise SystemExit(f'review.json: {k}: unknown status {r["status"]!r}')
         if r['status'] != 'pending' and not (r.get('reviewer') and r.get('date')): raise SystemExit(f'review.json: {k}: {r["status"]} needs reviewer and date')
-        if r['status'] == 'confirmed' and not r.get('pages'): raise SystemExit(f'review.json: {k}: confirmed needs the pages read')
+        if r.get('basis') not in (None, 'open'): raise SystemExit(f'review.json: {k}: unknown basis {r["basis"]!r}')
+        if r['status'] == 'confirmed' and r.get('basis') == 'open':
+            if r.get('pages') or not r.get('sources') or any(s not in OPEN for s in r['sources']): raise SystemExit(f'review.json: {k}: an open-source record needs sources listed in openSources, and no pages')
+        elif r['status'] == 'confirmed' and not r.get('pages'): raise SystemExit(f'review.json: {k}: confirmed needs the pages read')
 check_review()
-nConfirmed = sum(1 for r in REV.values() if r['status'] == 'confirmed'); nWithdrawn = sum(1 for r in REV.values() if r['status'] == 'withdrawn')
+nConfirmed = sum(1 for r in REV.values() if r['status'] == 'confirmed'); nOpen = sum(1 for r in REV.values() if r['status'] == 'confirmed' and r.get('basis') == 'open'); nRef = nConfirmed - nOpen; nWithdrawn = sum(1 for r in REV.values() if r['status'] == 'withdrawn')
 BROADER = {'Arm', 'Forearm', 'Leg', 'Thigh', 'Buttocks', 'Fascia Lata', 'Stomach', 'Abdominal Wall', 'Anal Canal', 'Colon', 'Intermediate Back Muscles'}
 LABEL = {'obliques': 'abdominal oblique muscles', 'forearm-flexors': 'flexor muscles of the forearm', 'forearm-extensors': 'extensor muscles of the forearm', 'carpal': 'carpal bones', 'tarsal': 'tarsal bones', 'phalanx-hand': 'phalanges of the hand', 'phalanx-foot': 'phalanges of the foot', 'intercostals': 'intercostal muscles', 'colliculi': 'superior and inferior colliculi', 'geniculate': 'geniculate bodies', 'taeniae': 'taeniae coli', 'penis': 'penis', 'heart': 'heart', 'lung': 'lung', 'thoracic-aorta': 'thoracic aorta', 'iliac-arteries': 'iliac arteries', 'iliac-veins': 'iliac veins', 'coronary-arteries': 'coronary arteries', 'rib': 'ribs', 'sternum': 'sternum', 'fibularis': 'fibularis muscles', 'adductors': 'adductor muscles of the thigh', 'hamstrings': 'hamstring muscles', 'quadriceps': 'quadriceps femoris', 'erector-spinae': 'erector spinae', 'rotator-cuff': 'rotator cuff muscles', 'pelvic-floor': 'pelvic floor muscles', 'gluteus-medius-minimus': 'gluteus medius and minimus', 'scalenes': 'scalene muscles', 'rhomboids': 'rhomboid muscles', 'papillary-muscles': 'papillary muscles', 'frontal-gyri': 'frontal gyri', 'temporal-gyri': 'temporal gyri', 'parietal-lobe': 'parietal lobe', 'internal-capsule': 'internal capsule', 'choroid-plexus': 'choroid plexus', 'mesenteric-veins': 'superior mesenteric vein', 'gastric-artery': 'gastric arteries', 'cervical-vertebra': 'cervical vertebrae (C3 to C7)', 'thoracic-vertebra': 'thoracic vertebrae', 'lumbar-vertebra': 'lumbar vertebrae', 'intervertebral-disk': 'intervertebral discs', 'costal-cartilage': 'costal cartilages', 'metacarpal': 'metacarpal bones', 'metatarsal': 'metatarsal bones', 'incisor': 'incisor teeth', 'canine': 'canine teeth', 'premolar': 'premolar teeth', 'molar': 'molar teeth'}
 today = datetime.date.today().isoformat()
 out = {
   'generated': today,
   'key': {'P': 'checked against the bibliographic record', 'F': 'checked against the full text or record itself', 'U': 'unverified: written for the atlas and not yet checked against a reference text'},
-  'ref': {'text': review['reference']['text'], 'short': "Gray's Anatomy, 42nd ed. (Standring, 2020)", 'nlmid': review['reference']['nlmid'], 'key': 'P', 'note': 'Bibliographic record verified in the NLM Catalog. ' + (f'{nConfirmed} of {len(REV)} teaching notes have been checked against this text.' if nConfirmed else 'The teaching notes have not yet been checked against this text.')},
-  'review': {'confirmed': nConfirmed, 'withdrawn': nWithdrawn, 'pending': len(REV) - nConfirmed - nWithdrawn},
+  'ref': {'text': review['reference']['text'], 'short': "Gray's Anatomy, 42nd ed. (Standring, 2020)", 'nlmid': review['reference']['nlmid'], 'key': 'P', 'note': 'Bibliographic record verified in the NLM Catalog. ' + (f'{nRef} of {len(REV)} teaching notes have been checked against this text.' if nRef else 'The teaching notes have not yet been checked against this text.')},
+  'openSources': {k: {'short': v['short'], 'url': v['url']} for k, v in OPEN.items()},
+  'review': {'confirmed': nConfirmed, 'open': nOpen, 'withdrawn': nWithdrawn, 'pending': len(REV) - nConfirmed - nWithdrawn},
   'mesh': {'source': 'Medical Subject Headings (MeSH), U.S. National Library of Medicine, Bethesda (MD). Descriptor scope notes retrieved through NCBI E-utilities (db=mesh).', 'retrieved': max(v['retrieved'] for v in mesh.values()), 'key': 'F'},
   'entries': {}, 'byPart': {}}
 parts = manifest['parts']
@@ -51,7 +55,7 @@ for e in mp:
       'mesh': ({'ui': m['ui'], 'heading': m['heading'], 'scope': m['scope'], 'rel': rel} if m.get('ui') else None),
       'meshExtra': [{'ui': x['ui'], 'heading': x['heading'], 'scope': x['scope']} for x in extra],
       'note': None if REV[e['id']]['status'] == 'withdrawn' else notes[e['id']], 'key': 'F' if REV[e['id']]['status'] == 'confirmed' else ('W' if REV[e['id']]['status'] == 'withdrawn' else 'U'),
-      'review': ({'pages': REV[e['id']]['pages'], 'date': REV[e['id']]['date']} if REV[e['id']]['status'] == 'confirmed' else None)}
+      'review': ({'basis': 'open', 'sources': REV[e['id']]['sources'], 'date': REV[e['id']]['date']} if REV[e['id']]['status'] == 'confirmed' and REV[e['id']].get('basis') == 'open' else {'pages': REV[e['id']]['pages'], 'date': REV[e['id']]['date']} if REV[e['id']]['status'] == 'confirmed' else None)}
     for p in hit: out['byPart'][p['id']] = e['id']
 json.dump(out, open(os.path.join(ROOT, 'viewer/models/notes.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 nE, nP = len(out['entries']), len(out['byPart']); nSame = sum(1 for v in out['entries'].values() if v['mesh'] and v['mesh']['rel'] == 'same')
@@ -68,8 +72,10 @@ for sysname in manifest['systems']:
         rel = {'same': 'descriptor for this structure', 'entry': 'descriptor listing this structure as an entry term', 'group': 'group descriptor', 'broader': 'broader heading'}[mh['rel']] if mh else ''
         link = f'<a href="https://meshb.nlm.nih.gov/record/ui?ui={mh["ui"]}">{esc(mh["heading"])}</a> ({mh["ui"]}, {rel})' if mh else '—'
         rv = REV[eid]
-        keycell = {'confirmed': f'<span class="key key--f">F</span> pp. {esc(rv["pages"])}, {esc(rv["date"])}', 'withdrawn': f'withdrawn {esc(rv["date"])}', 'pending': '<span class="key key--u">U</span>'}[rv['status']]
+        where = 'open sources ' + ', '.join(f'<a href="#src-{s}">{list(OPEN).index(s) + 1}</a>' for s in rv['sources']) if rv.get('basis') == 'open' else f'pp. {esc(rv["pages"])}'
+        keycell = {'confirmed': f'<span class="key key--f">F</span> {where}, {esc(rv["date"])}', 'withdrawn': f'withdrawn {esc(rv["date"])}', 'pending': '<span class="key key--u">U</span>'}[rv['status']]
         rows.append(f'<tr><th scope="row">{esc(v["label"])}</th><td>{esc(sysname)}</td><td>{len(v["parts"])}</td><td>{link}</td><td>{keycell}</td></tr>')
+openlist = chr(10).join(f'  <li class="cite" id="src-{k}">{esc(v["text"])} <a href="{esc(v["url"])}">Read the source</a></li>' for k, v in OPEN.items())
 page = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -107,9 +113,13 @@ page = f'''<!DOCTYPE html>
 <p class="cite">Medical Subject Headings. Bethesda (MD): National Library of Medicine. MeSH descriptor data retrieved {out['mesh']['retrieved']}. NLM asks that MeSH be cited as the source of the data; it does not endorse this atlas.</p>
 
 <h2>Teaching notes</h2>
-<p>The paragraphs shown under <em>Note</em> were written for the atlas as study text: what the structure is, where it lies, what it does and the points most often examined. Each is checked, claim by claim, against one reference text; a note that has been read against it carries the key <span class="key key--f">F</span> with the pages, a note not yet checked carries <span class="key key--u">U</span>, and a note that could not be supported is withdrawn (its definition stays). The reference is:</p>
+<p>The paragraphs shown under <em>Note</em> were written for the atlas as study text: what the structure is, where it lies, what it does and the points most often examined. Each is checked, claim by claim, in one of two ways: read against the reference text below, or checked with AI assistance against open sources that anyone can read. A checked note carries the key <span class="key key--f">F</span> and says which way it was checked, with the pages or the sources; a note not yet checked carries <span class="key key--u">U</span>, and a note that could not be supported is withdrawn (its definition stays). The reference is:</p>
 <p class="cite"><span class="key key--p">P</span> {esc(out['ref']['text'])} NLM Catalog ID {out['ref']['nlmid']}.</p>
-<p><strong>Review status:</strong> {nConfirmed} of {nE} notes checked and keyed F, {nWithdrawn} withdrawn, {nE - nConfirmed - nWithdrawn} pending (U). The ledger is <code>tools/notes/review.json</code> in the repository and the procedure is <code>tools/notes/REVIEW.md</code>. {nE} notes cover {nP} of the {len(parts)} structures (bilateral structures and the parts of one muscle share a note). The atlas does not fill a gap with generated text presented as sourced.</p>
+<p>The open sources used so far are:</p>
+<ol>
+{openlist}
+</ol>
+<p><strong>Review status:</strong> {nConfirmed} of {nE} notes checked and keyed F, {nWithdrawn} withdrawn, {nE - nConfirmed - nWithdrawn} pending (U). Of the checked notes, {nRef} were read against the reference text and {nOpen} were checked against open sources with AI assistance. The ledger is <code>tools/notes/review.json</code> in the repository and the procedure is <code>tools/notes/REVIEW.md</code>. {nE} notes cover {nP} of the {len(parts)} structures (bilateral structures and the parts of one muscle share a note). The atlas does not fill a gap with generated text presented as sourced.</p>
 <table class="srcs">
   <caption>Notes and their MeSH descriptors</caption>
   <thead><tr><th scope="col">Note</th><th scope="col">System</th><th scope="col">Structures</th><th scope="col">MeSH descriptor</th><th scope="col">Note key</th></tr></thead>
