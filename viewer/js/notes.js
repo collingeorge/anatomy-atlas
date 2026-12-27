@@ -26,7 +26,10 @@ export function renderNotes(p) {
     h += `<section class="note"><h3><span class="key key--f" title="Checked against the record itself">F</span> Definition</h3><p>${n.mesh.scope}</p><p class="note__src">${REL[n.mesh.rel]}: ${meshLink(n.mesh)}${n.mesh.rel !== 'same' ? ' (covers this structure within a wider heading)' : ''}</p></section>`;
     for (const x of n.meshExtra || []) h += `<section class="note"><p>${x.scope}</p><p class="note__src">MeSH descriptor: ${meshLink(x)}</p></section>`;
   }
-  h += `<section class="note"><h3><span class="key key--u" title="Unverified: not yet checked against a reference text">U</span> Note${n.parts.length > 1 ? ` · ${n.label}` : ''}</h3><p>${n.note}</p><p class="note__src">Atlas text, unverified. To be checked against ${DATA.ref.text.split('.')[0]}, Gray's Anatomy, 42nd ed. <a href="sources.html">Sources and key</a></p></section>`;
+  const title = n.parts.length > 1 ? ` · ${n.label}` : '';
+  if (n.key === 'F') h += `<section class="note"><h3><span class="key key--f" title="Checked against the reference text">F</span> Note${title}</h3><p>${n.note}</p><p class="note__src">Checked against ${DATA.ref.short}, pp. ${n.review.pages}, on ${n.review.date}. <a href="sources.html">Sources and key</a></p></section>`;
+  else if (n.key === 'W') h += `<section class="note"><p class="note__none">The teaching note for this structure was withdrawn after review; the definition above stands. <a href="sources.html">Sources and key</a></p></section>`;
+  else h += `<section class="note"><h3><span class="key key--u" title="Unverified: not yet checked against a reference text">U</span> Note${title}</h3><p>${n.note}</p><p class="note__src">Atlas text, unverified. To be checked against ${DATA.ref.short}. <a href="sources.html">Sources and key</a></p></section>`;
   box.hidden = false; box.innerHTML = h;
 }
 export function initNotes() {

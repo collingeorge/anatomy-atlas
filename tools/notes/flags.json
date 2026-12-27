@@ -1,0 +1,92 @@
+{
+ "clavicle": [
+  "'most commonly fractured long bone' is often said of children; check whether the reference states it for adults or at all"
+ ],
+ "scapula": [
+  "'Seventeen muscles attach to it': confirm the count the reference gives"
+ ],
+ "deltoid": [
+  "'beyond the first fifteen degrees' is a teaching figure; check whether the reference gives a number"
+ ],
+ "pectoralis-major": [
+  "'upper six costal cartilages': the reference may say six or seven"
+ ],
+ "triceps-brachii": [
+  "Root values C7, C8 and the reflex segment: check the reference's values (radial nerve C6 to C8)"
+ ],
+ "gluteus-maximus": [
+  "Upper-outer-quadrant injection is clinical practice, not anatomy; the ventrogluteal site is now preferred in many guides. Consider deleting the sentence"
+ ],
+ "pelvic-floor": [
+  "Nerve to levator ani given as S3, S4: check the roots the reference gives (some sources S4 alone, some S3 to S5)"
+ ],
+ "trachea": [
+  "'15 to 20 cartilages' and '10 to 12 cm': the reference may give 16 to 20 and 10 to 11 cm"
+ ],
+ "appendix": [
+  "'6 to 10 cm': the reference gives a range and a mean; use its figures"
+ ],
+ "urinary-bladder": [
+  "'400 to 500 ml comfortably': capacity figures vary widely between sources"
+ ],
+ "spleen": [
+  "'twice its size to be felt': some sources say two to three times"
+ ],
+ "epididymis": [
+  "'about 6 metres': the reference may give 6 to 7 m"
+ ],
+ "hepatic-artery": [
+  "'about a quarter of the liver's blood': the reference may give 25 to 30 per cent"
+ ],
+ "plantaris": [
+  "Absence 'in about one person in ten': the reference may give 7 to 10 per cent"
+ ],
+ "pyramidalis": [
+  "Absence 'in about one person in five': the reference gives its own figure"
+ ],
+ "optic-nerve": [
+  "'about a million axons': the reference may give 1.2 million"
+ ],
+ "incisor": [
+  "Eruption ages given as a single range for central and lateral incisors; the reference gives them separately"
+ ],
+ "canine": [
+  "Eruption ages combine upper and lower canines, which differ by about two years"
+ ],
+ "molar": [
+  "Root numbers 'usually three/two' and eruption ages: check the reference's table"
+ ],
+ "lumbar-vertebra": [
+  "Level of the cord's end and the interspaces used for lumbar puncture: confirm the reference's wording"
+ ],
+ "intervertebral-disk": [
+  "'about a quarter of the length': confirm the fraction the reference gives"
+ ],
+ "femur": [
+  "Neck-shaft angle 'about 125 degrees': confirm the reference's value and range"
+ ],
+ "choroid-plexus": [
+  "'about half a litre a day': confirm the daily CSF production figure"
+ ],
+ "eyeball": [
+  "'about 24 millimetres': confirm the axial length the reference gives"
+ ],
+ "skin": [
+  "'1.5 to 2 square metres': confirm the surface-area figure"
+ ],
+ "inguinal-ligament": [
+  "Corrected before review: the femoral artery lies at the mid-inguinal point (ASIS to pubic symphysis), not at the midpoint of the ligament (ASIS to pubic tubercle), which marks the deep inguinal ring. Confirm both landmarks"
+ ],
+ "common-carotid": [
+  "Division 'at the upper border of the thyroid cartilage': the reference may give the level of C3/C4 and note variation"
+ ],
+ "coronary-arteries": [
+  "'in most people' for right dominance: confirm the proportion the reference gives"
+ ],
+ "kidney": [
+  "'about a fifth of the cardiac output' appears under renal artery; T12 to L3 extent: confirm"
+ ],
+ "renal-artery": [
+  "'about a fifth of the cardiac output': the reference may give 20 to 25 per cent"
+ ]
+}
