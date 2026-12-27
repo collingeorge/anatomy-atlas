@@ -193,11 +193,11 @@
    "comment": ""
   },
   "scaphoid": {
-   "status": "pending",
-   "pages": "",
-   "reviewer": "",
-   "date": "",
-   "comment": ""
+   "status": "confirmed",
+   "pages": "862-864",
+   "reviewer": "CBG",
+   "date": "2026-12-27",
+   "comment": "Batch 1 (skeletal). Confirmed as written."
   },
   "lunate": {
    "status": "pending",
